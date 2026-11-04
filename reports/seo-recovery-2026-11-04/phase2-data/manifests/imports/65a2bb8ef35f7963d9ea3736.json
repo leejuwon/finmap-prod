@@ -1,0 +1,32 @@
+{
+  "importId": "65a2bb8ef35f7963d9ea3736",
+  "searchType": "web",
+  "coverage": "ALL_OBSERVED_DAILY_ROWS",
+  "historical": false,
+  "engine": "naver",
+  "dataset": "daily",
+  "start": "2026-08-06",
+  "end": "2026-11-03",
+  "property": "https://www.finmaphub.com/",
+  "filterScope": "DEVICE_SELECTION_NOT_IN_CSV",
+  "filterVerification": "FILTER_UNVERIFIED",
+  "finality": "unknown",
+  "periodVerification": "CSV_ENDPOINTS_AND_FULL_SEQUENCE_VERIFIED_WITH_USER_YEAR",
+  "sourceFileName": "daily-original.csv",
+  "sourceSha256": "132620722d4f63ca07ad9b5acde695dba2565a6f52ce8dd2787fae2b26d10cc8",
+  "raw": "raw/imports/naver/2026-08-06_2026-11-03/daily/65a2bb8ef35f7963d9ea3736/export.csv",
+  "normalized": "normalized/imports/naver/2026-08-06_2026-11-03/daily/65a2bb8ef35f7963d9ea3736/rows.csv",
+  "rowCount": 90,
+  "encoding": "CP949/EUC-KR",
+  "dateReconstructed": true,
+  "missingCalendarDates": [],
+  "status": "IMPORTED_WITH_DECLARED_METADATA",
+  "importedAt": "2026-11-04T14:48:08.019Z",
+  "apiVerified": false,
+  "finalityVerifiedByApi": false,
+  "warnings": [
+    "EXPORTED_ROWS_MAY_OMIT_ANONYMOUS_OR_LOW_VOLUME_QUERIES",
+    "NO_ZERO_FILL",
+    "SOURCE_PERIOD_AND_FILTERS_ARE_USER_DECLARED"
+  ]
+}

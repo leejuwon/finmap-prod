@@ -1,0 +1,30 @@
+{
+  "importId": "c576dc109869a0d72ae2e309",
+  "searchType": "web",
+  "coverage": "TOP_30_EXPORTED_ROWS",
+  "historical": true,
+  "engine": "naver",
+  "dataset": "pages",
+  "start": "2026-04-23",
+  "end": "2026-07-19",
+  "property": "HISTORICAL_PROPERTY_UNVERIFIED",
+  "filterScope": "UNKNOWN_LEGACY_FILTERS",
+  "finality": "unknown",
+  "sourceFileName": "naver-pages-top30-2026-04-23_2026-07-19.csv",
+  "sourceSha256": "01d4f3e7089dc6307d721e9360702ffa06c4ece2ff110f106b8a4f65ee4860e4",
+  "raw": "raw/imports/naver/2026-04-23_2026-07-19/pages/c576dc109869a0d72ae2e309/export.csv",
+  "normalized": "normalized/imports/naver/2026-04-23_2026-07-19/pages/c576dc109869a0d72ae2e309/rows.csv",
+  "rowCount": 30,
+  "encoding": "CP949/EUC-KR",
+  "dateReconstructed": false,
+  "missingCalendarDates": [],
+  "status": "IMPORTED_WITH_DECLARED_METADATA",
+  "importedAt": "2026-11-04T13:44:41.864Z",
+  "apiVerified": false,
+  "finalityVerifiedByApi": false,
+  "warnings": [
+    "EXPORTED_ROWS_MAY_OMIT_ANONYMOUS_OR_LOW_VOLUME_QUERIES",
+    "NO_ZERO_FILL",
+    "SOURCE_PERIOD_AND_FILTERS_ARE_USER_DECLARED"
+  ]
+}

@@ -1,0 +1,4 @@
+import_id,engine,property,dataset,period_start,period_end,search_type,filter_scope,evidence_type,finality,coverage,date,page,page_path,query,country,device,locale,brand,clicks,impressions,ctr,reported_ctr,position,metric_status,warnings
+a38500a497b20a15b6b3d74b,gsc,FINMAP_PROPERTY_UNVERIFIED,devices,2026-09-01,2026-09-30,web,"{""검색 유형"":""웹(텍스트 기반)""}",USER_PROVIDED_EXPORT,unknown,EXPORTED_ROWS_WITH_QUERY_PRIVACY_LIMITS,,,,,,태블릿,UNKNOWN,UNKNOWN,1,1,1,1,1,OBSERVED,
+a38500a497b20a15b6b3d74b,gsc,FINMAP_PROPERTY_UNVERIFIED,devices,2026-09-01,2026-09-30,web,"{""검색 유형"":""웹(텍스트 기반)""}",USER_PROVIDED_EXPORT,unknown,EXPORTED_ROWS_WITH_QUERY_PRIVACY_LIMITS,,,,,,데스크톱,UNKNOWN,UNKNOWN,0,315,0,0,11.59,OBSERVED_ZERO_CLICKS,
+a38500a497b20a15b6b3d74b,gsc,FINMAP_PROPERTY_UNVERIFIED,devices,2026-09-01,2026-09-30,web,"{""검색 유형"":""웹(텍스트 기반)""}",USER_PROVIDED_EXPORT,unknown,EXPORTED_ROWS_WITH_QUERY_PRIVACY_LIMITS,,,,,,모바일,UNKNOWN,UNKNOWN,0,6,0,0,60.67,OBSERVED_ZERO_CLICKS,

@@ -1,0 +1,357 @@
+{
+  "asOfDate": "2026-11-04",
+  "inputPreference": "MANUAL_CSV_EXPORT",
+  "datasets": [
+    {
+      "engine": "gsc",
+      "dataset": "daily",
+      "id": "2026-08",
+      "start": "2026-08-01",
+      "end": "2026-08-31",
+      "status": "MISSING_DATA",
+      "finality": "NOT_COLLECTED"
+    },
+    {
+      "engine": "gsc",
+      "dataset": "pages",
+      "id": "2026-08",
+      "start": "2026-08-01",
+      "end": "2026-08-31",
+      "status": "MISSING_DATA",
+      "finality": "NOT_COLLECTED"
+    },
+    {
+      "engine": "gsc",
+      "dataset": "queries",
+      "id": "2026-08",
+      "start": "2026-08-01",
+      "end": "2026-08-31",
+      "status": "MISSING_DATA",
+      "finality": "NOT_COLLECTED"
+    },
+    {
+      "engine": "gsc",
+      "dataset": "page-query",
+      "id": "2026-08",
+      "start": "2026-08-01",
+      "end": "2026-08-31",
+      "status": "MISSING_DATA",
+      "finality": "NOT_COLLECTED"
+    },
+    {
+      "engine": "gsc",
+      "dataset": "devices",
+      "id": "2026-08",
+      "start": "2026-08-01",
+      "end": "2026-08-31",
+      "status": "MISSING_DATA",
+      "finality": "NOT_COLLECTED"
+    },
+    {
+      "engine": "gsc",
+      "dataset": "countries",
+      "id": "2026-08",
+      "start": "2026-08-01",
+      "end": "2026-08-31",
+      "status": "MISSING_DATA",
+      "finality": "NOT_COLLECTED"
+    },
+    {
+      "engine": "naver",
+      "dataset": "daily",
+      "id": "2026-08",
+      "start": "2026-08-01",
+      "end": "2026-08-31",
+      "status": "MISSING_DATA",
+      "finality": "NOT_COLLECTED"
+    },
+    {
+      "engine": "naver",
+      "dataset": "pages",
+      "id": "2026-08",
+      "start": "2026-08-01",
+      "end": "2026-08-31",
+      "status": "MISSING_DATA",
+      "finality": "NOT_COLLECTED"
+    },
+    {
+      "engine": "naver",
+      "dataset": "queries",
+      "id": "2026-08",
+      "start": "2026-08-01",
+      "end": "2026-08-31",
+      "status": "MISSING_DATA",
+      "finality": "NOT_COLLECTED"
+    },
+    {
+      "engine": "gsc",
+      "dataset": "daily",
+      "id": "2026-09",
+      "start": "2026-09-01",
+      "end": "2026-09-30",
+      "status": "MISSING_DATA",
+      "finality": "NOT_COLLECTED"
+    },
+    {
+      "engine": "gsc",
+      "dataset": "pages",
+      "id": "2026-09",
+      "start": "2026-09-01",
+      "end": "2026-09-30",
+      "status": "MISSING_DATA",
+      "finality": "NOT_COLLECTED"
+    },
+    {
+      "engine": "gsc",
+      "dataset": "queries",
+      "id": "2026-09",
+      "start": "2026-09-01",
+      "end": "2026-09-30",
+      "status": "MISSING_DATA",
+      "finality": "NOT_COLLECTED"
+    },
+    {
+      "engine": "gsc",
+      "dataset": "page-query",
+      "id": "2026-09",
+      "start": "2026-09-01",
+      "end": "2026-09-30",
+      "status": "MISSING_DATA",
+      "finality": "NOT_COLLECTED"
+    },
+    {
+      "engine": "gsc",
+      "dataset": "devices",
+      "id": "2026-09",
+      "start": "2026-09-01",
+      "end": "2026-09-30",
+      "status": "MISSING_DATA",
+      "finality": "NOT_COLLECTED"
+    },
+    {
+      "engine": "gsc",
+      "dataset": "countries",
+      "id": "2026-09",
+      "start": "2026-09-01",
+      "end": "2026-09-30",
+      "status": "MISSING_DATA",
+      "finality": "NOT_COLLECTED"
+    },
+    {
+      "engine": "naver",
+      "dataset": "daily",
+      "id": "2026-09",
+      "start": "2026-09-01",
+      "end": "2026-09-30",
+      "status": "MISSING_DATA",
+      "finality": "NOT_COLLECTED"
+    },
+    {
+      "engine": "naver",
+      "dataset": "pages",
+      "id": "2026-09",
+      "start": "2026-09-01",
+      "end": "2026-09-30",
+      "status": "MISSING_DATA",
+      "finality": "NOT_COLLECTED"
+    },
+    {
+      "engine": "naver",
+      "dataset": "queries",
+      "id": "2026-09",
+      "start": "2026-09-01",
+      "end": "2026-09-30",
+      "status": "MISSING_DATA",
+      "finality": "NOT_COLLECTED"
+    },
+    {
+      "engine": "gsc",
+      "dataset": "daily",
+      "id": "2026-10",
+      "start": "2026-10-01",
+      "end": "2026-10-31",
+      "status": "MISSING_DATA",
+      "finality": "NOT_COLLECTED"
+    },
+    {
+      "engine": "gsc",
+      "dataset": "pages",
+      "id": "2026-10",
+      "start": "2026-10-01",
+      "end": "2026-10-31",
+      "status": "MISSING_DATA",
+      "finality": "NOT_COLLECTED"
+    },
+    {
+      "engine": "gsc",
+      "dataset": "queries",
+      "id": "2026-10",
+      "start": "2026-10-01",
+      "end": "2026-10-31",
+      "status": "MISSING_DATA",
+      "finality": "NOT_COLLECTED"
+    },
+    {
+      "engine": "gsc",
+      "dataset": "page-query",
+      "id": "2026-10",
+      "start": "2026-10-01",
+      "end": "2026-10-31",
+      "status": "MISSING_DATA",
+      "finality": "NOT_COLLECTED"
+    },
+    {
+      "engine": "gsc",
+      "dataset": "devices",
+      "id": "2026-10",
+      "start": "2026-10-01",
+      "end": "2026-10-31",
+      "status": "MISSING_DATA",
+      "finality": "NOT_COLLECTED"
+    },
+    {
+      "engine": "gsc",
+      "dataset": "countries",
+      "id": "2026-10",
+      "start": "2026-10-01",
+      "end": "2026-10-31",
+      "status": "MISSING_DATA",
+      "finality": "NOT_COLLECTED"
+    },
+    {
+      "engine": "naver",
+      "dataset": "daily",
+      "id": "2026-10",
+      "start": "2026-10-01",
+      "end": "2026-10-31",
+      "status": "MISSING_DATA",
+      "finality": "NOT_COLLECTED"
+    },
+    {
+      "engine": "naver",
+      "dataset": "pages",
+      "id": "2026-10",
+      "start": "2026-10-01",
+      "end": "2026-10-31",
+      "status": "MISSING_DATA",
+      "finality": "NOT_COLLECTED"
+    },
+    {
+      "engine": "naver",
+      "dataset": "queries",
+      "id": "2026-10",
+      "start": "2026-10-01",
+      "end": "2026-10-31",
+      "status": "MISSING_DATA",
+      "finality": "NOT_COLLECTED"
+    },
+    {
+      "engine": "gsc",
+      "dataset": "daily",
+      "id": "2026-11-latest",
+      "start": "2026-11-01",
+      "end": null,
+      "status": "MISSING_DATA",
+      "finality": "NOT_COLLECTED"
+    },
+    {
+      "engine": "gsc",
+      "dataset": "pages",
+      "id": "2026-11-latest",
+      "start": "2026-11-01",
+      "end": null,
+      "status": "MISSING_DATA",
+      "finality": "NOT_COLLECTED"
+    },
+    {
+      "engine": "gsc",
+      "dataset": "queries",
+      "id": "2026-11-latest",
+      "start": "2026-11-01",
+      "end": null,
+      "status": "MISSING_DATA",
+      "finality": "NOT_COLLECTED"
+    },
+    {
+      "engine": "gsc",
+      "dataset": "page-query",
+      "id": "2026-11-latest",
+      "start": "2026-11-01",
+      "end": null,
+      "status": "MISSING_DATA",
+      "finality": "NOT_COLLECTED"
+    },
+    {
+      "engine": "gsc",
+      "dataset": "devices",
+      "id": "2026-11-latest",
+      "start": "2026-11-01",
+      "end": null,
+      "status": "MISSING_DATA",
+      "finality": "NOT_COLLECTED"
+    },
+    {
+      "engine": "gsc",
+      "dataset": "countries",
+      "id": "2026-11-latest",
+      "start": "2026-11-01",
+      "end": null,
+      "status": "MISSING_DATA",
+      "finality": "NOT_COLLECTED"
+    },
+    {
+      "engine": "naver",
+      "dataset": "daily",
+      "id": "2026-11-latest",
+      "start": "2026-11-01",
+      "end": null,
+      "status": "MISSING_DATA",
+      "finality": "NOT_COLLECTED"
+    },
+    {
+      "engine": "naver",
+      "dataset": "pages",
+      "id": "2026-11-latest",
+      "start": "2026-11-01",
+      "end": null,
+      "status": "MISSING_DATA",
+      "finality": "NOT_COLLECTED"
+    },
+    {
+      "engine": "naver",
+      "dataset": "queries",
+      "id": "2026-11-latest",
+      "start": "2026-11-01",
+      "end": null,
+      "status": "MISSING_DATA",
+      "finality": "NOT_COLLECTED"
+    }
+  ],
+  "comparisonWindows": [
+    {
+      "id": "before-sep03",
+      "start": "2026-08-06",
+      "end": "2026-09-02"
+    },
+    {
+      "id": "sep03-to-sep14",
+      "start": "2026-09-03",
+      "end": "2026-09-14"
+    },
+    {
+      "id": "sep15-to-sep17-transition",
+      "start": "2026-09-15",
+      "end": "2026-09-17"
+    },
+    {
+      "id": "after-sep17",
+      "start": "2026-09-18",
+      "end": "2026-10-15"
+    }
+  ],
+  "optionalDatasets": [
+    "daily-pages",
+    "daily-page-query"
+  ],
+  "indexing": "LATEST_URL_INSPECTION_OR_PAGE_INDEXING_EXPORT_REQUIRED"
+}

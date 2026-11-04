@@ -1,0 +1,33 @@
+{
+  "importId": "e5b6c30cfb6d9b31c9df9509",
+  "searchType": "web",
+  "coverage": "EXPORTED_ROWS_WITH_QUERY_PRIVACY_LIMITS",
+  "historical": false,
+  "engine": "gsc",
+  "dataset": "queries",
+  "start": "2026-10-01",
+  "end": "2026-10-31",
+  "property": "FINMAP_PROPERTY_UNVERIFIED",
+  "propertyVerification": "FINMAP_URLS_VERIFIED_PROPERTY_ID_NOT_EXPORTED",
+  "periodVerification": "FILTER_CSV_CONFIRMED",
+  "filterScope": "{\"검색 유형\":\"웹(텍스트 기반)\"}",
+  "filterVerification": "EXPORTED_WEB_AND_DATE_FILTERS",
+  "finality": "unknown",
+  "sourceFileName": "검색어 수.csv",
+  "sourceSha256": "a669ae12b10e36925afecb6be5d5e311986c8faf5a095c8f0b57470fc0851873",
+  "raw": "raw/imports/gsc/2026-10-01_2026-10-31/queries/e5b6c30cfb6d9b31c9df9509/export.csv",
+  "normalized": "normalized/imports/gsc/2026-10-01_2026-10-31/queries/e5b6c30cfb6d9b31c9df9509/rows.csv",
+  "rowCount": 5,
+  "encoding": "UTF-8",
+  "dateReconstructed": false,
+  "missingCalendarDates": [],
+  "status": "IMPORTED_WITH_DECLARED_METADATA",
+  "importedAt": "2026-11-04T14:48:07.993Z",
+  "apiVerified": false,
+  "finalityVerifiedByApi": false,
+  "warnings": [
+    "EXPORTED_ROWS_MAY_OMIT_ANONYMOUS_OR_LOW_VOLUME_QUERIES",
+    "NO_ZERO_FILL",
+    "SOURCE_PERIOD_AND_FILTERS_ARE_USER_DECLARED"
+  ]
+}

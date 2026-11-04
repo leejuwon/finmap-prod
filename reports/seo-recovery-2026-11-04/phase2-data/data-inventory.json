@@ -1,0 +1,189 @@
+{
+  "asOfDate": "2026-11-04",
+  "newExternalCollections": 0,
+  "historicalNormalizedRows": 372,
+  "inventory": [
+    {
+      "kind": "HISTORICAL_REAL_EXPORT",
+      "engine": "naver",
+      "dataset": "daily",
+      "start": "2026-04-23",
+      "end": "2026-07-19",
+      "rows": 88,
+      "encoding": "CP949/EUC-KR",
+      "originalSha256": "b043bbde0d3341d69309dc94f20a028b44a2573f9d088eff4507d7e66f857c9b",
+      "raw": "raw/imports/naver/2026-04-23_2026-07-19/daily/28f59614e9d52fa5db28cae0/export.csv",
+      "normalized": "normalized/imports/naver/2026-04-23_2026-07-19/daily/28f59614e9d52fa5db28cae0/rows.csv",
+      "finality": "unknown",
+      "property": "HISTORICAL_PROPERTY_UNVERIFIED"
+    },
+    {
+      "kind": "HISTORICAL_REAL_EXPORT",
+      "engine": "gsc",
+      "dataset": "pages",
+      "start": "2026-04-23",
+      "end": "2026-07-19",
+      "rows": 33,
+      "encoding": "UTF-8",
+      "originalSha256": "94228cfe9914924c8c5b2b1ed38992537efc8d93d20a2afa3b575075973c9a74",
+      "raw": "raw/imports/gsc/2026-04-23_2026-07-19/pages/3ea4c01bc068a1091666391e/export.csv",
+      "normalized": "normalized/imports/gsc/2026-04-23_2026-07-19/pages/3ea4c01bc068a1091666391e/rows.csv",
+      "finality": "unknown",
+      "property": "HISTORICAL_PROPERTY_UNVERIFIED"
+    },
+    {
+      "kind": "HISTORICAL_REAL_EXPORT",
+      "engine": "gsc",
+      "dataset": "pages",
+      "start": "2026-07-22",
+      "end": "2026-07-28",
+      "rows": 59,
+      "encoding": "UTF-8",
+      "originalSha256": "3f405353140ef69ec0220b778ff2090795a77ce0c57f38429293dd3fff7b4e14",
+      "raw": "raw/imports/gsc/2026-07-22_2026-07-28/pages/3fad5987148db79b4562a9b3/export.csv",
+      "normalized": "normalized/imports/gsc/2026-07-22_2026-07-28/pages/3fad5987148db79b4562a9b3/rows.csv",
+      "finality": "unknown",
+      "property": "HISTORICAL_PROPERTY_UNVERIFIED"
+    },
+    {
+      "kind": "HISTORICAL_REAL_EXPORT",
+      "engine": "gsc",
+      "dataset": "daily",
+      "start": "2026-06-17",
+      "end": "2026-07-19",
+      "rows": 33,
+      "encoding": "UTF-8",
+      "originalSha256": "d3a4644fe5c4a91d74367bb061700c75943d6b84dad807ab705410dfe77a896d",
+      "raw": "raw/imports/gsc/2026-06-17_2026-07-19/daily/73bd5ba3da9c8451e1cc45d8/export.csv",
+      "normalized": "normalized/imports/gsc/2026-06-17_2026-07-19/daily/73bd5ba3da9c8451e1cc45d8/rows.csv",
+      "finality": "unknown",
+      "property": "HISTORICAL_PROPERTY_UNVERIFIED"
+    },
+    {
+      "kind": "HISTORICAL_REAL_EXPORT",
+      "engine": "gsc",
+      "dataset": "queries",
+      "start": "2026-07-22",
+      "end": "2026-07-28",
+      "rows": 2,
+      "encoding": "UTF-8",
+      "originalSha256": "6f2569c549d1f50c289f1666147330bf68f8efc37fe209cbe8ee1fc7503eba56",
+      "raw": "raw/imports/gsc/2026-07-22_2026-07-28/queries/bc9f2d7dfc8e1de4578ff6f1/export.csv",
+      "normalized": "normalized/imports/gsc/2026-07-22_2026-07-28/queries/bc9f2d7dfc8e1de4578ff6f1/rows.csv",
+      "finality": "unknown",
+      "property": "HISTORICAL_PROPERTY_UNVERIFIED"
+    },
+    {
+      "kind": "HISTORICAL_REAL_EXPORT",
+      "engine": "naver",
+      "dataset": "queries",
+      "start": "2026-04-23",
+      "end": "2026-07-19",
+      "rows": 30,
+      "encoding": "CP949/EUC-KR",
+      "originalSha256": "ea0bde1000f23acaee966ece23f1e4aead41da5494675b634d13babdeecb37f9",
+      "raw": "raw/imports/naver/2026-04-23_2026-07-19/queries/c4c5661207b63831999482fb/export.csv",
+      "normalized": "normalized/imports/naver/2026-04-23_2026-07-19/queries/c4c5661207b63831999482fb/rows.csv",
+      "finality": "unknown",
+      "property": "HISTORICAL_PROPERTY_UNVERIFIED"
+    },
+    {
+      "kind": "HISTORICAL_REAL_EXPORT",
+      "engine": "naver",
+      "dataset": "pages",
+      "start": "2026-04-23",
+      "end": "2026-07-19",
+      "rows": 30,
+      "encoding": "CP949/EUC-KR",
+      "originalSha256": "01d4f3e7089dc6307d721e9360702ffa06c4ece2ff110f106b8a4f65ee4860e4",
+      "raw": "raw/imports/naver/2026-04-23_2026-07-19/pages/c576dc109869a0d72ae2e309/export.csv",
+      "normalized": "normalized/imports/naver/2026-04-23_2026-07-19/pages/c576dc109869a0d72ae2e309/rows.csv",
+      "finality": "unknown",
+      "property": "HISTORICAL_PROPERTY_UNVERIFIED"
+    },
+    {
+      "kind": "HISTORICAL_REAL_EXPORT",
+      "engine": "gsc",
+      "dataset": "queries",
+      "start": "2026-04-23",
+      "end": "2026-07-19",
+      "rows": 5,
+      "encoding": "UTF-8",
+      "originalSha256": "816858e7adc43f04551a04df843590b2262a002baec355bbadbbac4f8eb148e7",
+      "raw": "raw/imports/gsc/2026-04-23_2026-07-19/queries/d6f318fafee0f0d9aa753e8c/export.csv",
+      "normalized": "normalized/imports/gsc/2026-04-23_2026-07-19/queries/d6f318fafee0f0d9aa753e8c/rows.csv",
+      "finality": "unknown",
+      "property": "HISTORICAL_PROPERTY_UNVERIFIED"
+    },
+    {
+      "kind": "HISTORICAL_REAL_EXPORT",
+      "engine": "gsc",
+      "dataset": "queries",
+      "start": "2026-07-15",
+      "end": "2026-07-21",
+      "rows": 25,
+      "encoding": "UTF-8",
+      "originalSha256": "6065a7c6e71e4e3d7f7cd8c4e1a3230543c3538b4f185cb2f280a083b30eacf1",
+      "raw": "raw/imports/gsc/2026-07-15_2026-07-21/queries/ed8ab76a048bf127a1074b38/export.csv",
+      "normalized": "normalized/imports/gsc/2026-07-15_2026-07-21/queries/ed8ab76a048bf127a1074b38/rows.csv",
+      "finality": "unknown",
+      "property": "HISTORICAL_PROPERTY_UNVERIFIED"
+    },
+    {
+      "kind": "HISTORICAL_REAL_EXPORT",
+      "engine": "gsc",
+      "dataset": "pages",
+      "start": "2026-07-15",
+      "end": "2026-07-21",
+      "rows": 67,
+      "encoding": "UTF-8",
+      "originalSha256": "dcfd3d26054d88822045d3cadfb3b941bcda9ebad89ed06bdccb9ce88f16227b",
+      "raw": "raw/imports/gsc/2026-07-15_2026-07-21/pages/eef77297c6cb26c239c62d03/export.csv",
+      "normalized": "normalized/imports/gsc/2026-07-15_2026-07-21/pages/eef77297c6cb26c239c62d03/rows.csv",
+      "finality": "unknown",
+      "property": "HISTORICAL_PROPERTY_UNVERIFIED"
+    },
+    {
+      "kind": "FIXTURE_EXCLUDED",
+      "engine": "gsc",
+      "dataset": "gsc-countries.csv",
+      "source": "reports/search-performance/normalized/2026-08-06/gsc-countries.csv",
+      "reason": "EXAMPLE_COM_FIXTURE"
+    },
+    {
+      "kind": "FIXTURE_EXCLUDED",
+      "engine": "gsc",
+      "dataset": "gsc-daily.csv",
+      "source": "reports/search-performance/normalized/2026-08-06/gsc-daily.csv",
+      "reason": "EXAMPLE_COM_FIXTURE"
+    },
+    {
+      "kind": "FIXTURE_EXCLUDED",
+      "engine": "gsc",
+      "dataset": "gsc-devices.csv",
+      "source": "reports/search-performance/normalized/2026-08-06/gsc-devices.csv",
+      "reason": "EXAMPLE_COM_FIXTURE"
+    },
+    {
+      "kind": "FIXTURE_EXCLUDED",
+      "engine": "gsc",
+      "dataset": "gsc-page-query.csv",
+      "source": "reports/search-performance/normalized/2026-08-06/gsc-page-query.csv",
+      "reason": "EXAMPLE_COM_FIXTURE"
+    },
+    {
+      "kind": "FIXTURE_EXCLUDED",
+      "engine": "gsc",
+      "dataset": "gsc-pages.csv",
+      "source": "reports/search-performance/normalized/2026-08-06/gsc-pages.csv",
+      "reason": "EXAMPLE_COM_FIXTURE"
+    },
+    {
+      "kind": "FIXTURE_EXCLUDED",
+      "engine": "gsc",
+      "dataset": "gsc-queries.csv",
+      "source": "reports/search-performance/normalized/2026-08-06/gsc-queries.csv",
+      "reason": "EXAMPLE_COM_FIXTURE"
+    }
+  ]
+}

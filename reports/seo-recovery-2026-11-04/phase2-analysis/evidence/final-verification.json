@@ -1,0 +1,74 @@
+{
+  "checkedAt": "2026-11-04T15:17:44.506Z",
+  "verdict": "PASS",
+  "analysisVerdict": "PARTIAL_ANALYSIS_WITH_DATA_GAPS",
+  "checks": [
+    {
+      "name": "pre-existing report/source/snapshot immutability",
+      "status": "PASS",
+      "checked": 111,
+      "excludedLocks": 1
+    },
+    {
+      "name": "raw copies preserve all 24 data files",
+      "status": "PASS",
+      "files": 24
+    },
+    {
+      "name": "18 real imports, no duplicate import writes, correct provenance",
+      "status": "PASS",
+      "imports": 18,
+      "normalizedRows": 540,
+      "duplicateImportsCreated": 0
+    },
+    {
+      "name": "Naver dates, counts, zero handling and independent totals",
+      "status": "PASS",
+      "observedDays": 90,
+      "clicks": 795,
+      "impressions": 126348,
+      "sheetsVerified": 2
+    },
+    {
+      "name": "GSC months and separate aggregation units",
+      "status": "PASS",
+      "observedDays": 92,
+      "clicks": 5,
+      "impressions": 489,
+      "queryVariantRowsPreserved": 4
+    },
+    {
+      "name": "protected 33 unchanged, new 9 separate, missing is not zero",
+      "status": "PASS",
+      "original": 33,
+      "additional": 9,
+      "protectedUnion": 42,
+      "ownershipPreserved": 80,
+      "currentIndexConfirmedRows": 0
+    },
+    {
+      "name": "priorities remain plans and new posts are not labeled failures",
+      "status": "PASS",
+      "topPriorityUrls": 10,
+      "observedAndProtectedUrlUnion": 111,
+      "newPosts": 16
+    },
+    {
+      "name": "eight reports, local links, SVG and whitespace",
+      "status": "PASS",
+      "reports": 8,
+      "checkedLocalLinks": 45,
+      "validStandaloneSvgs": 2
+    }
+  ],
+  "tests": {
+    "command": "node --test scripts/search-analytics/phase2-data.test.js scripts/search-analytics/phase2-excel.test.js",
+    "existing": 20,
+    "added": 14,
+    "passed": 34,
+    "failed": 0,
+    "evidence": "Observed successful TAP run during this task; existing test file unchanged"
+  },
+  "operationalSeoContentDbDeploymentIndexRequests": "NOT_PERFORMED",
+  "scope": "Local supplied data only; no current indexing or search rank assertion"
+}

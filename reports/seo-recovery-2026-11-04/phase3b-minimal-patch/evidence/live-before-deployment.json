@@ -1,0 +1,60 @@
+[
+  {
+    "target": "/posts/personalFinance/four-account-salary-automation",
+    "checkedAt": "2026-11-04T22:38:19.287Z",
+    "status": 200,
+    "url": "https://www.finmaphub.com/posts/personalFinance/four-account-salary-automation",
+    "location": null,
+    "contentType": "text/html; charset=utf-8",
+    "xRobotsTag": null,
+    "bodyFile": "live-source-before-deployment.html",
+    "sha256": "f8a71c80593cb2e75263f5bf6e1056743b4271b7b4e44e959a4d687ed996e098",
+    "title": "통장 쪼개기, 아직도 감으로 하나요: 월급일 하루 만에 끝내는 4통장 자동화 설계 | FinMap",
+    "h1": [
+      "통장 쪼개기, 아직도 감으로 하나요: 월급일 하루 만에 끝내는 4통장 자동화 설계"
+    ],
+    "canonicals": [
+      "https://www.finmaphub.com/posts/personalFinance/four-account-salary-automation"
+    ],
+    "hreflang": [
+      {
+        "lang": "ko",
+        "href": "https://www.finmaphub.com/posts/personalFinance/four-account-salary-automation"
+      },
+      {
+        "lang": "en",
+        "href": "https://www.finmaphub.com/en/posts/personalFinance/four-account-salary-automation"
+      }
+    ],
+    "metaRobots": [],
+    "sourceToTargetLinks": 0,
+    "evidence": "CURRENT_DEPLOYED_RESPONSE_BEFORE_PATCH_DEPLOYMENT_NOT_INDEX_INSPECTION"
+  },
+  {
+    "target": "/posts/personalFinance/home-price-by-monthly-mortgage-payment",
+    "checkedAt": "2026-11-04T22:38:20.257Z",
+    "status": 200,
+    "url": "https://www.finmaphub.com/posts/personalFinance/home-price-by-monthly-mortgage-payment",
+    "location": null,
+    "contentType": "text/html; charset=utf-8",
+    "xRobotsTag": null,
+    "bodyFile": "live-target-before-deployment.html",
+    "sha256": "58a0df255fb68320bd0b6475b17cb62d9214eb6a4c32499ec5bf3c9f18978b4a",
+    "title": "내 소득이면 아파트를 얼마까지 봐야 할까: 집값이 아니라 월 상환 가능액부터 정하는 법 | FinMap",
+    "h1": [
+      "내 소득이면 아파트를 얼마까지 봐야 할까: 집값이 아니라 월 상환 가능액부터 정하는 법"
+    ],
+    "canonicals": [
+      "https://www.finmaphub.com/posts/personalFinance/home-price-by-monthly-mortgage-payment"
+    ],
+    "hreflang": [
+      {
+        "lang": "ko",
+        "href": "https://www.finmaphub.com/posts/personalFinance/home-price-by-monthly-mortgage-payment"
+      }
+    ],
+    "metaRobots": [],
+    "sourceToTargetLinks": 0,
+    "evidence": "CURRENT_DEPLOYED_RESPONSE_BEFORE_PATCH_DEPLOYMENT_NOT_INDEX_INSPECTION"
+  }
+]

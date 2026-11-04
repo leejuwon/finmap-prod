@@ -1,0 +1,3 @@
+import_id,engine,property,dataset,period_start,period_end,search_type,filter_scope,evidence_type,finality,coverage,date,page,page_path,query,country,device,locale,brand,clicks,impressions,ctr,reported_ctr,position,metric_status,warnings
+6c405baf11fc51d01c935c42,gsc,FINMAP_PROPERTY_UNVERIFIED,devices,2026-08-01,2026-08-31,web,"{""검색 유형"":""웹(텍스트 기반)""}",USER_PROVIDED_EXPORT,unknown,EXPORTED_ROWS_WITH_QUERY_PRIVACY_LIMITS,,,,,,데스크톱,UNKNOWN,UNKNOWN,2,119,0.01680672268907563,0.0168,13.74,OBSERVED,
+6c405baf11fc51d01c935c42,gsc,FINMAP_PROPERTY_UNVERIFIED,devices,2026-08-01,2026-08-31,web,"{""검색 유형"":""웹(텍스트 기반)""}",USER_PROVIDED_EXPORT,unknown,EXPORTED_ROWS_WITH_QUERY_PRIVACY_LIMITS,,,,,,모바일,UNKNOWN,UNKNOWN,0,6,0,0,21.67,OBSERVED_ZERO_CLICKS,

@@ -1,0 +1,33 @@
+{
+  "importId": "6c405baf11fc51d01c935c42",
+  "searchType": "web",
+  "coverage": "EXPORTED_ROWS_WITH_QUERY_PRIVACY_LIMITS",
+  "historical": false,
+  "engine": "gsc",
+  "dataset": "devices",
+  "start": "2026-08-01",
+  "end": "2026-08-31",
+  "property": "FINMAP_PROPERTY_UNVERIFIED",
+  "propertyVerification": "FINMAP_URLS_VERIFIED_PROPERTY_ID_NOT_EXPORTED",
+  "periodVerification": "FILTER_CSV_CONFIRMED",
+  "filterScope": "{\"검색 유형\":\"웹(텍스트 기반)\"}",
+  "filterVerification": "EXPORTED_WEB_AND_DATE_FILTERS",
+  "finality": "unknown",
+  "sourceFileName": "기기.csv",
+  "sourceSha256": "767c3003bce331d092e77f0b93cc9bafc046049a9b65fd0875d5ca0e11042b85",
+  "raw": "raw/imports/gsc/2026-08-01_2026-08-31/devices/6c405baf11fc51d01c935c42/export.csv",
+  "normalized": "normalized/imports/gsc/2026-08-01_2026-08-31/devices/6c405baf11fc51d01c935c42/rows.csv",
+  "rowCount": 2,
+  "encoding": "UTF-8",
+  "dateReconstructed": false,
+  "missingCalendarDates": [],
+  "status": "IMPORTED_WITH_DECLARED_METADATA",
+  "importedAt": "2026-11-04T14:48:07.947Z",
+  "apiVerified": false,
+  "finalityVerifiedByApi": false,
+  "warnings": [
+    "EXPORTED_ROWS_MAY_OMIT_ANONYMOUS_OR_LOW_VOLUME_QUERIES",
+    "NO_ZERO_FILL",
+    "SOURCE_PERIOD_AND_FILTERS_ARE_USER_DECLARED"
+  ]
+}

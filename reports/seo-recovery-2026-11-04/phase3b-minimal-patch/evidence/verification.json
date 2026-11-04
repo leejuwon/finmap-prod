@@ -1,0 +1,99 @@
+{
+  "checkedAtUtc": "2026-11-04T22:40:01.646Z",
+  "dateKst": "2026-11-05",
+  "verdict": "PATCH_READY_FOR_REVIEW_NO_DEPLOY",
+  "checks": [
+    {
+      "name": "exactly one paragraph insertion; all original bytes and frontmatter preserved",
+      "status": "PASS",
+      "contentFilesChanged": 1,
+      "addedParagraphs": 1,
+      "removedOrChangedExistingText": false,
+      "frontmatterByteIdentical": true,
+      "datePublished": "2026-10-29",
+      "dateModified": "2026-10-29"
+    },
+    {
+      "name": "actual post loader renders one ordinary anchor and retains every existing anchor",
+      "status": "PASS",
+      "existingAnchors": 6,
+      "afterAnchors": 7,
+      "addedLink": {
+        "href": "/posts/personalFinance/home-price-by-monthly-mortgage-payment",
+        "text": "생활비를 남기고 감당할 월 대출 상환액을 정하는 방법"
+      },
+      "renderer": "lib/posts.js getPostBySlugStrict (gray-matter -> marked -> existing URL normalizer)",
+      "ssrBrowserOrNextBuild": "NOT_RUN"
+    },
+    {
+      "name": "KO paths and destination identity are valid without inventing an EN counterpart",
+      "status": "PASS",
+      "sourceLocale": "ko",
+      "destinationLocale": "ko",
+      "destinationEnglishVariant": "INTENTIONALLY_ABSENT",
+      "canonicalSource": "https://www.finmaphub.com/posts/personalFinance/four-account-salary-automation",
+      "canonicalDestination": "https://www.finmaphub.com/posts/personalFinance/home-price-by-monthly-mortgage-payment"
+    },
+    {
+      "name": "current deployed source and destination return 200 and self canonical",
+      "status": "PASS",
+      "httpStatus": [
+        200,
+        200
+      ],
+      "liveEvidence": "CURRENT_DEPLOYED_PRE_PATCH_NOT_PATCH_DEPLOYMENT",
+      "newLinkObservedLive": 0,
+      "currentIndexStatus": "CHECK_REQUIRED"
+    },
+    {
+      "name": "all pre-existing files except the authorized Markdown remain byte-identical",
+      "status": "PASS",
+      "preExistingFiles": 1591,
+      "unchangedFiles": 1590,
+      "changedFiles": [
+        "content/posts/personalFinance/ko/four-account-salary-automation.md"
+      ]
+    },
+    {
+      "name": "protected 42 URLs and 80 query ownership rows untouched",
+      "status": "PASS",
+      "protectedUrls": 42,
+      "ownershipRows": 80,
+      "sourceAndTargetProtected": false,
+      "ownerIntent": "Salary cashflow -> affordable payment explanation; calculator owners unchanged"
+    },
+    {
+      "name": "title/H1/canonical/hreflang, related-post inputs and tool CTA inputs preserved",
+      "status": "PASS",
+      "titleAndMetadata": "BYTE_IDENTICAL_FRONTMATTER",
+      "bodyHeadingTree": "IDENTICAL",
+      "schemaBlocks": "IDENTICAL",
+      "canonicalAndHreflang": "UNCHANGED_INPUTS_AND_RENDERER",
+      "relatedPosts": "UNCHANGED_METADATA_INPUTS_AND_SCORING_CODE",
+      "toolCta": "UNCHANGED_METADATA_INPUTS_AND_COMPONENT_CODE",
+      "fullNextSsrOrHydration": "NOT_RUN"
+    },
+    {
+      "name": "existing manual evidence templates retained with required missing states",
+      "status": "PASS",
+      "requiredQueriesPreserved": 6,
+      "rankAndOwner": "MISSING_DATA",
+      "inspectionTemplate": "UNCHANGED",
+      "currentSourceAndTargetIndex": "CHECK_REQUIRED"
+    }
+  ],
+  "baseCommit": "253d3f127c143af70f33821e501adeaef090bab1",
+  "patchCommit": null,
+  "deployedAt": null,
+  "sourceSha256Before": "2f2261cd974d0b866baa6bd2e5b9fd061773c54b9170683631a1a4b0c3fd9e9d",
+  "sourceSha256After": "9a486b63b41642e7adfbe357700b56617333048c48ad01a5db244d5c25077af2",
+  "patchSha256": "a66dc3d5f98f80d384a63592b905d37a7fe91b7dbd86f8bc9ed85b89f63d0e51",
+  "existingValidation": {
+    "command": "node scripts/validate-jsonld.js",
+    "result": "PASS observed in this task"
+  },
+  "gitDiffCheck": "PASS",
+  "build": "NOT_RUN_POSTBUILD_REGENERATES_PUBLIC_SITEMAPS",
+  "browserHydration": "NOT_RUN",
+  "deploymentIndexRequestsSitemapSubmitDatabaseCommitPush": "NOT_PERFORMED"
+}

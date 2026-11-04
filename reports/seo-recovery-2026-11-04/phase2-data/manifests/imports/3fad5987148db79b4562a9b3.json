@@ -1,0 +1,30 @@
+{
+  "importId": "3fad5987148db79b4562a9b3",
+  "searchType": "web",
+  "coverage": "EXPORTED_ROWS_LIMIT_UNKNOWN",
+  "historical": true,
+  "engine": "gsc",
+  "dataset": "pages",
+  "start": "2026-07-22",
+  "end": "2026-07-28",
+  "property": "HISTORICAL_PROPERTY_UNVERIFIED",
+  "filterScope": "UNKNOWN_LEGACY_FILTERS",
+  "finality": "unknown",
+  "sourceFileName": "gsc-recent-pages.csv",
+  "sourceSha256": "3f405353140ef69ec0220b778ff2090795a77ce0c57f38429293dd3fff7b4e14",
+  "raw": "raw/imports/gsc/2026-07-22_2026-07-28/pages/3fad5987148db79b4562a9b3/export.csv",
+  "normalized": "normalized/imports/gsc/2026-07-22_2026-07-28/pages/3fad5987148db79b4562a9b3/rows.csv",
+  "rowCount": 59,
+  "encoding": "UTF-8",
+  "dateReconstructed": false,
+  "missingCalendarDates": [],
+  "status": "IMPORTED_WITH_DECLARED_METADATA",
+  "importedAt": "2026-11-04T13:44:41.949Z",
+  "apiVerified": false,
+  "finalityVerifiedByApi": false,
+  "warnings": [
+    "EXPORTED_ROWS_MAY_OMIT_ANONYMOUS_OR_LOW_VOLUME_QUERIES",
+    "NO_ZERO_FILL",
+    "SOURCE_PERIOD_AND_FILTERS_ARE_USER_DECLARED"
+  ]
+}

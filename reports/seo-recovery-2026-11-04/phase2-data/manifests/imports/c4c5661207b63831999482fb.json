@@ -1,0 +1,30 @@
+{
+  "importId": "c4c5661207b63831999482fb",
+  "searchType": "web",
+  "coverage": "TOP_30_EXPORTED_ROWS",
+  "historical": true,
+  "engine": "naver",
+  "dataset": "queries",
+  "start": "2026-04-23",
+  "end": "2026-07-19",
+  "property": "HISTORICAL_PROPERTY_UNVERIFIED",
+  "filterScope": "UNKNOWN_LEGACY_FILTERS",
+  "finality": "unknown",
+  "sourceFileName": "naver-queries-top30-2026-04-23_2026-07-19.csv",
+  "sourceSha256": "ea0bde1000f23acaee966ece23f1e4aead41da5494675b634d13babdeecb37f9",
+  "raw": "raw/imports/naver/2026-04-23_2026-07-19/queries/c4c5661207b63831999482fb/export.csv",
+  "normalized": "normalized/imports/naver/2026-04-23_2026-07-19/queries/c4c5661207b63831999482fb/rows.csv",
+  "rowCount": 30,
+  "encoding": "CP949/EUC-KR",
+  "dateReconstructed": false,
+  "missingCalendarDates": [],
+  "status": "IMPORTED_WITH_DECLARED_METADATA",
+  "importedAt": "2026-11-04T13:44:41.891Z",
+  "apiVerified": false,
+  "finalityVerifiedByApi": false,
+  "warnings": [
+    "EXPORTED_ROWS_MAY_OMIT_ANONYMOUS_OR_LOW_VOLUME_QUERIES",
+    "NO_ZERO_FILL",
+    "SOURCE_PERIOD_AND_FILTERS_ARE_USER_DECLARED"
+  ]
+}

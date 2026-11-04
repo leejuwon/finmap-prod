@@ -1,0 +1,45 @@
+{
+  "experiment": "PHASE3B_ONE_CONTEXT_LINK",
+  "mode": "MINIMAL_PATCH_PREPARATION_NO_DEPLOY",
+  "preparedOnKst": "2026-11-05",
+  "sourceUrl": "https://www.finmaphub.com/posts/personalFinance/four-account-salary-automation",
+  "destinationUrl": "https://www.finmaphub.com/posts/personalFinance/home-price-by-monthly-mortgage-payment",
+  "anchorText": "생활비를 남기고 감당할 월 대출 상환액을 정하는 방법",
+  "anchorTextReference": "../evidence/verification.json",
+  "baseCommit": "253d3f127c143af70f33821e501adeaef090bab1",
+  "patchCommit": null,
+  "patchSha256": "a66dc3d5f98f80d384a63592b905d37a7fe91b7dbd86f8bc9ed85b89f63d0e51",
+  "actualDeploymentAtKst": null,
+  "sourcePreDeploymentIndex": "CHECK_REQUIRED",
+  "destinationPreDeploymentIndex": "CHECK_REQUIRED",
+  "preDeploymentSearchMetrics": "MISSING_DATA",
+  "googleExactProperty": "PROPERTY_UNVERIFIED",
+  "naverDeviceFilter": "FILTER_UNVERIFIED",
+  "sourceRecrawledAt": null,
+  "destinationRecrawledAt": null,
+  "followups": [
+    {
+      "daysAfterActualDeployment": 7,
+      "evaluationDateKst": null,
+      "status": "WAITING_FOR_ACTUAL_DEPLOYMENT"
+    },
+    {
+      "daysAfterActualDeployment": 14,
+      "evaluationDateKst": null,
+      "status": "WAITING_FOR_ACTUAL_DEPLOYMENT"
+    },
+    {
+      "daysAfterActualDeployment": 28,
+      "evaluationDateKst": null,
+      "status": "WAITING_FOR_ACTUAL_DEPLOYMENT"
+    },
+    {
+      "daysAfterActualDeployment": 42,
+      "evaluationDateKst": null,
+      "status": "WAITING_FOR_ACTUAL_DEPLOYMENT"
+    }
+  ],
+  "deploymentStatus": "NOT_DEPLOYED",
+  "secondCandidate": "DEFERRED_SEPARATE_EXPERIMENT",
+  "prohibitedActionsPerformed": false
+}

@@ -1,0 +1,3 @@
+import_id,engine,property,dataset,period_start,period_end,search_type,filter_scope,evidence_type,finality,coverage,date,page,page_path,query,country,device,locale,brand,clicks,impressions,ctr,reported_ctr,position,metric_status,warnings
+bc9f2d7dfc8e1de4578ff6f1,gsc,HISTORICAL_PROPERTY_UNVERIFIED,queries,2026-07-22,2026-07-28,web,UNKNOWN_LEGACY_FILTERS,HISTORICAL_REAL_EXPORT,unknown,EXPORTED_ROWS_LIMIT_UNKNOWN,,,,site:www.finmaphub.com,,,UNKNOWN,OPERATOR_QUERY,0,11,0,0,16.45,OBSERVED_ZERO_CLICKS,
+bc9f2d7dfc8e1de4578ff6f1,gsc,HISTORICAL_PROPERTY_UNVERIFIED,queries,2026-07-22,2026-07-28,web,UNKNOWN_LEGACY_FILTERS,HISTORICAL_REAL_EXPORT,unknown,EXPORTED_ROWS_LIMIT_UNKNOWN,,,,"""guarantee mortgage""",,,UNKNOWN,NON_BRAND,0,1,0,0,101,OBSERVED_ZERO_CLICKS,

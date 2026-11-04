@@ -1,0 +1,11 @@
+{
+  "checkedAt": "2026-11-04T22:44:35.692Z",
+  "verdict": "PASS",
+  "reports": 6,
+  "localLinksVerified": 22,
+  "localInternalPostRoutes": 6,
+  "existingExternalHttp": "NOT_RUN",
+  "performanceTemplateRows": 20,
+  "currentIndexTemplateRows": 2,
+  "searchResultsInvented": false
+}

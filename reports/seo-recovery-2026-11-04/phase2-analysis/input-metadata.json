@@ -1,0 +1,17 @@
+{
+  "asOfDate": "2026-11-04",
+  "naverTop30": {
+    "start": "2026-08-06",
+    "end": "2026-11-03",
+    "periodVerification": "USER_CONFIRMED_90_DAY_RANGE",
+    "evidence": "User confirmed in this Phase 2B conversation: 90 days, 2026-08-06 through 2026-11-03",
+    "filterVerification": "FILTER_UNVERIFIED_DEVICE_SELECTION_NOT_IN_WORKBOOK",
+    "finality": "unknown"
+  },
+  "gsc": {
+    "property": "FINMAP_PROPERTY_UNVERIFIED",
+    "propertyVerification": "FINMAP_URLS_VERIFIED_PROPERTY_ID_NOT_EXPORTED",
+    "finality": "unknown",
+    "note": "Period and web type verified from each Filters CSV; exact property identifier and API finality not present in exported files. Analyze observed historical month exports with this limitation."
+  }
+}

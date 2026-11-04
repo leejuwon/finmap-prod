@@ -1,0 +1,32 @@
+{
+  "verdict": "PASS",
+  "preservedSourceFiles": 67,
+  "rawCopiesHashMatched": 10,
+  "historicalNormalizedRows": 372,
+  "reports": 7,
+  "localLinks": 46,
+  "protectedUrls": 33,
+  "ownershipRows": 80,
+  "indexingRows": 884,
+  "missingPerformanceCells": 528,
+  "trackedChanges": 0,
+  "newApiCollections": 0,
+  "brokenLinks": 0,
+  "whitespaceIssues": 0,
+  "tests": {
+    "command": "node --test scripts/search-analytics/phase2-data.test.js",
+    "passed": 20,
+    "failed": 0
+  },
+  "scope": {
+    "newScripts": [
+      "scripts/search-analytics/phase2-data.js",
+      "scripts/search-analytics/phase2-data.test.js"
+    ],
+    "newConfig": "config/search-analytics/phase2-collection.json",
+    "productionSeoChanges": 0,
+    "phase1ReportsModified": 0,
+    "newApiCalls": 0,
+    "selectedSnapshot": "baselines/20261104T135033076Z-589eec"
+  }
+}

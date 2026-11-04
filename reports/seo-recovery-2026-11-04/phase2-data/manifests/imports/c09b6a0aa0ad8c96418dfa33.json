@@ -1,0 +1,33 @@
+{
+  "importId": "c09b6a0aa0ad8c96418dfa33",
+  "searchType": "web",
+  "coverage": "EXPORTED_ROWS_WITH_QUERY_PRIVACY_LIMITS",
+  "historical": false,
+  "engine": "gsc",
+  "dataset": "countries",
+  "start": "2026-09-01",
+  "end": "2026-09-30",
+  "property": "FINMAP_PROPERTY_UNVERIFIED",
+  "propertyVerification": "FINMAP_URLS_VERIFIED_PROPERTY_ID_NOT_EXPORTED",
+  "periodVerification": "FILTER_CSV_CONFIRMED",
+  "filterScope": "{\"검색 유형\":\"웹(텍스트 기반)\"}",
+  "filterVerification": "EXPORTED_WEB_AND_DATE_FILTERS",
+  "finality": "unknown",
+  "sourceFileName": "국가.csv",
+  "sourceSha256": "8f427e2f2e7e66e91a1169aba013cbd822bff075d082e1617bd4fc8dea01eca9",
+  "raw": "raw/imports/gsc/2026-09-01_2026-09-30/countries/c09b6a0aa0ad8c96418dfa33/export.csv",
+  "normalized": "normalized/imports/gsc/2026-09-01_2026-09-30/countries/c09b6a0aa0ad8c96418dfa33/rows.csv",
+  "rowCount": 57,
+  "encoding": "UTF-8",
+  "dateReconstructed": false,
+  "missingCalendarDates": [],
+  "status": "IMPORTED_WITH_DECLARED_METADATA",
+  "importedAt": "2026-11-04T14:48:07.973Z",
+  "apiVerified": false,
+  "finalityVerifiedByApi": false,
+  "warnings": [
+    "EXPORTED_ROWS_MAY_OMIT_ANONYMOUS_OR_LOW_VOLUME_QUERIES",
+    "NO_ZERO_FILL",
+    "SOURCE_PERIOD_AND_FILTERS_ARE_USER_DECLARED"
+  ]
+}

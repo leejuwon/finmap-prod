@@ -1,0 +1,9 @@
+period_id,engine,status,clicks,impressions,ctr,position,observed_days,expected_days,import_id,property,filter_scope,finality
+2026-08,gsc,MISSING_DATA,,,,,,,,,,
+2026-08,naver,MISSING_DATA,,,,,,,,,,
+2026-09,gsc,MISSING_DATA,,,,,,,,,,
+2026-09,naver,MISSING_DATA,,,,,,,,,,
+2026-10,gsc,MISSING_DATA,,,,,,,,,,
+2026-10,naver,MISSING_DATA,,,,,,,,,,
+2026-11-latest,gsc,MISSING_DATA,,,,,,,,,,
+2026-11-latest,naver,MISSING_DATA,,,,,,,,,,

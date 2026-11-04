@@ -1,0 +1,186 @@
+page_path,locale,new_post,current_index_state,baseline_period,status,import_id,clicks,impressions,ctr,position,classifications,actual_end,property,filter_scope,finality,search_type
+/en/posts/economicInfo/eu-russia-gas-phaseout-price-channel,en,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/en/posts/economicInfo/fx-basics,en,false,CHECK_REQUIRED,2026-10,FINALITY_NOT_CONFIRMED,fba5a4fe41ff71bbd732d387,0,1,0,25,LOW_SAMPLE_ZERO_CLICKS,2026-10-31,FINMAP_PROPERTY_UNVERIFIED,"{""검색 유형"":""웹(텍스트 기반)""}",unknown,web
+/en/posts/economicInfo/geopolitics-oil-fx-dashboard,en,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/en/posts/economicInfo/geopolitics-to-usd-liquidity-fx,en,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/en/posts/economicInfo/gold-geopolitics-real-rates-dollar-uncertainty,en,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/en/posts/economicInfo/hormuz-risk-oil-insurance-freight-premium,en,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/en/posts/economicInfo/indicator-basics,en,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/en/posts/economicInfo/inflation-basics,en,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/en/posts/economicInfo/inflation-down-prices-still-high,en,true,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,NEW_POST_CANDIDATE|MISSING_DATA,,,,,
+/en/posts/economicInfo/inflation-rate-basics,en,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/en/posts/economicInfo/interest-rate-basics,en,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/en/posts/economicInfo/low-unemployment-hard-to-find-job,en,true,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,NEW_POST_CANDIDATE|MISSING_DATA,,,,,
+/en/posts/economicInfo/oil-shock-to-usdkrw-korea-transmission,en,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/en/posts/economicInfo/policy-rate-cut-market-rates,en,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/en/posts/economicInfo/real-rates-and-breakevens,en,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/en/posts/economicInfo/tariffs-growth-margins-fx-package-shock,en,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/en/posts/economicInfo/usdkrw-100won-rise-household-cost,en,true,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,NEW_POST_CANDIDATE|MISSING_DATA,,,,,
+/en/posts/economicInfo/war-risk-oil-supply-insurance-shipping,en,false,CHECK_REQUIRED,2026-10,FINALITY_NOT_CONFIRMED,fba5a4fe41ff71bbd732d387,0,1,0,50,LOW_SAMPLE_ZERO_CLICKS,2026-10-31,FINMAP_PROPERTY_UNVERIFIED,"{""검색 유형"":""웹(텍스트 기반)""}",unknown,web
+/en/posts/economicInfo/war-theme-investing-price-chain-not-winners,en,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/en/posts/economicInfo/yield-curve-2s10s-3m10y-recession-reading,en,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/posts/economicInfo/eu-russia-gas-phaseout-price-channel,ko,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/posts/economicInfo/fx-basics,ko,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/posts/economicInfo/geopolitics-oil-fx-dashboard,ko,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/posts/economicInfo/geopolitics-to-usd-liquidity-fx,ko,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/posts/economicInfo/gold-geopolitics-real-rates-dollar-uncertainty,ko,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/posts/economicInfo/hormuz-risk-oil-insurance-freight-premium,ko,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/posts/economicInfo/indicator-basics,ko,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/posts/economicInfo/inflation-basics,ko,false,CHECK_REQUIRED,2026-10,FINALITY_NOT_CONFIRMED,fba5a4fe41ff71bbd732d387,0,6,0,6.33,LOW_SAMPLE_ZERO_CLICKS,2026-10-31,FINMAP_PROPERTY_UNVERIFIED,"{""검색 유형"":""웹(텍스트 기반)""}",unknown,web
+/posts/economicInfo/inflation-down-prices-still-high,ko,true,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,NEW_POST_CANDIDATE|MISSING_DATA,,,,,
+/posts/economicInfo/inflation-rate-basics,ko,false,CHECK_REQUIRED,2026-10,FINALITY_NOT_CONFIRMED,fba5a4fe41ff71bbd732d387,0,1,0,29,PROTECTED_NAVER|LOW_SAMPLE_ZERO_CLICKS,2026-10-31,FINMAP_PROPERTY_UNVERIFIED,"{""검색 유형"":""웹(텍스트 기반)""}",unknown,web
+/posts/economicInfo/interest-rate-basics,ko,false,CHECK_REQUIRED,2026-10,FINALITY_NOT_CONFIRMED,fba5a4fe41ff71bbd732d387,0,1,0,24,LOW_SAMPLE_ZERO_CLICKS,2026-10-31,FINMAP_PROPERTY_UNVERIFIED,"{""검색 유형"":""웹(텍스트 기반)""}",unknown,web
+/posts/economicInfo/low-unemployment-hard-to-find-job,ko,true,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,NEW_POST_CANDIDATE|MISSING_DATA,,,,,
+/posts/economicInfo/oil-shock-to-usdkrw-korea-transmission,ko,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/posts/economicInfo/policy-rate-cut-market-rates,ko,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/posts/economicInfo/real-rates-and-breakevens,ko,false,CHECK_REQUIRED,2026-10,FINALITY_NOT_CONFIRMED,fba5a4fe41ff71bbd732d387,0,1,0,32,LOW_SAMPLE_ZERO_CLICKS,2026-10-31,FINMAP_PROPERTY_UNVERIFIED,"{""검색 유형"":""웹(텍스트 기반)""}",unknown,web
+/posts/economicInfo/tariffs-growth-margins-fx-package-shock,ko,false,CHECK_REQUIRED,2026-10,FINALITY_NOT_CONFIRMED,fba5a4fe41ff71bbd732d387,0,1,0,48,LOW_SAMPLE_ZERO_CLICKS,2026-10-31,FINMAP_PROPERTY_UNVERIFIED,"{""검색 유형"":""웹(텍스트 기반)""}",unknown,web
+/posts/economicInfo/usdkrw-100won-rise-household-cost,ko,true,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,NEW_POST_CANDIDATE|MISSING_DATA,,,,,
+/posts/economicInfo/war-risk-oil-supply-insurance-shipping,ko,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/posts/economicInfo/war-theme-investing-price-chain-not-winners,ko,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/posts/economicInfo/yield-curve-2s10s-3m10y-recession-reading,ko,false,CHECK_REQUIRED,2026-10,FINALITY_NOT_CONFIRMED,fba5a4fe41ff71bbd732d387,0,1,0,43,LOW_SAMPLE_ZERO_CLICKS,2026-10-31,FINMAP_PROPERTY_UNVERIFIED,"{""검색 유형"":""웹(텍스트 기반)""}",unknown,web
+/en/posts/investingInfo/bond-etf-duration-drives-returns,en,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/en/posts/investingInfo/cagr-7percent-reality-check,en,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/en/posts/investingInfo/dca-consistency-7-fail-patterns,en,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/en/posts/investingInfo/diagnose-investing-skill-with-cagr,en,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/en/posts/investingInfo/dxy-dollar-index-basics,en,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/en/posts/investingInfo/dxy-market-impact,en,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/en/posts/investingInfo/etf-impact-of-tnx,en,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/en/posts/investingInfo/etf-real-cost-tracking-error-premium,en,true,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,NEW_POST_CANDIDATE|MISSING_DATA,,,,,
+/en/posts/investingInfo/fx-hedge-vs-fx-exposure-korea-3-conditions,en,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/en/posts/investingInfo/indicator-marketinfo,en,false,CHECK_REQUIRED,2026-10,FINALITY_NOT_CONFIRMED,fba5a4fe41ff71bbd732d387,0,7,0,8.29,LOW_SAMPLE_ZERO_CLICKS,2026-10-31,FINMAP_PROPERTY_UNVERIFIED,"{""검색 유형"":""웹(텍스트 기반)""}",unknown,web
+/en/posts/investingInfo/korea-etf-deep-dive-tnx,en,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/en/posts/investingInfo/modern-6040-risk-budget,en,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/en/posts/investingInfo/monthly-dividend-etf-total-return-trap,en,true,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,NEW_POST_CANDIDATE|MISSING_DATA,,,,,
+/en/posts/investingInfo/rates-discount-mortgage-demand-apt-prices,en,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/en/posts/investingInfo/real-estate-role-in-portfolio-risk-budget,en,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/en/posts/investingInfo/seoul-gyeonggi-incheon-risk-budget-framework,en,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/en/posts/investingInfo/sp500-impact-on-korea-kospi,en,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/en/posts/investingInfo/tnx-basics,en,false,CHECK_REQUIRED,2026-10,FINALITY_NOT_CONFIRMED,fba5a4fe41ff71bbd732d387,0,23,0,58.22,LOW_SAMPLE_ZERO_CLICKS,2026-10-31,FINMAP_PROPERTY_UNVERIFIED,"{""검색 유형"":""웹(텍스트 기반)""}",unknown,web
+/en/posts/investingInfo/us10y-impact-on-korea-and-stock-market,en,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/en/posts/investingInfo/usd-krw-exchange-rate-and-kospi,en,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/en/posts/investingInfo/usd-krw-weak-won-sector-map-kospi,en,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/en/posts/investingInfo/why-check-cagr-etf,en,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/en/posts/investingInfo/wti-impact-on-korea-kospi,en,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/posts/investingInfo/bond-etf-duration-drives-returns,ko,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,PROTECTED_NAVER|MISSING_DATA,,,,,
+/posts/investingInfo/cagr-7percent-reality-check,ko,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,PROTECTED_NAVER|MISSING_DATA,,,,,
+/posts/investingInfo/dca-consistency-7-fail-patterns,ko,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/posts/investingInfo/diagnose-investing-skill-with-cagr,ko,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/posts/investingInfo/dxy-dollar-index-basics,ko,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,PROTECTED_NAVER|MISSING_DATA,,,,,
+/posts/investingInfo/dxy-market-impact,ko,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/posts/investingInfo/etf-impact-of-tnx,ko,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/posts/investingInfo/etf-real-cost-tracking-error-premium,ko,true,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,NEW_POST_CANDIDATE|MISSING_DATA,,,,,
+/posts/investingInfo/fx-hedge-vs-fx-exposure-korea-3-conditions,ko,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/posts/investingInfo/indicator-marketinfo,ko,false,CHECK_REQUIRED,2026-10,FINALITY_NOT_CONFIRMED,fba5a4fe41ff71bbd732d387,0,1,0,20,LOW_SAMPLE_ZERO_CLICKS,2026-10-31,FINMAP_PROPERTY_UNVERIFIED,"{""검색 유형"":""웹(텍스트 기반)""}",unknown,web
+/posts/investingInfo/korea-etf-deep-dive-tnx,ko,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/posts/investingInfo/korea-listed-vs-us-listed-etf-tax-cost,ko,true,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,NEW_POST_CANDIDATE|MISSING_DATA,,,,,
+/posts/investingInfo/modern-6040-risk-budget,ko,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/posts/investingInfo/monthly-dividend-etf-total-return-trap,ko,true,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,NEW_POST_CANDIDATE|MISSING_DATA,,,,,
+/posts/investingInfo/rates-discount-mortgage-demand-apt-prices,ko,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/posts/investingInfo/real-estate-role-in-portfolio-risk-budget,ko,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/posts/investingInfo/seoul-gyeonggi-incheon-risk-budget-framework,ko,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/posts/investingInfo/sp500-impact-on-korea-kospi,ko,false,CHECK_REQUIRED,2026-10,FINALITY_NOT_CONFIRMED,fba5a4fe41ff71bbd732d387,0,1,0,41,LOW_SAMPLE_ZERO_CLICKS,2026-10-31,FINMAP_PROPERTY_UNVERIFIED,"{""검색 유형"":""웹(텍스트 기반)""}",unknown,web
+/posts/investingInfo/tnx-basics,ko,false,CHECK_REQUIRED,2026-10,FINALITY_NOT_CONFIRMED,fba5a4fe41ff71bbd732d387,0,3,0,14,LOW_SAMPLE_ZERO_CLICKS,2026-10-31,FINMAP_PROPERTY_UNVERIFIED,"{""검색 유형"":""웹(텍스트 기반)""}",unknown,web
+/posts/investingInfo/us10y-impact-on-korea-and-stock-market,ko,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/posts/investingInfo/usd-krw-exchange-rate-and-kospi,ko,false,CHECK_REQUIRED,2026-10,FINALITY_NOT_CONFIRMED,fba5a4fe41ff71bbd732d387,0,6,0,17.67,PROTECTED_NAVER|LOW_SAMPLE_ZERO_CLICKS,2026-10-31,FINMAP_PROPERTY_UNVERIFIED,"{""검색 유형"":""웹(텍스트 기반)""}",unknown,web
+/posts/investingInfo/usd-krw-weak-won-sector-map-kospi,ko,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,PROTECTED_NAVER|MISSING_DATA,,,,,
+/posts/investingInfo/why-check-cagr-etf,ko,false,CHECK_REQUIRED,2026-10,FINALITY_NOT_CONFIRMED,fba5a4fe41ff71bbd732d387,0,1,0,33,PROTECTED_NAVER|LOW_SAMPLE_ZERO_CLICKS,2026-10-31,FINMAP_PROPERTY_UNVERIFIED,"{""검색 유형"":""웹(텍스트 기반)""}",unknown,web
+/posts/investingInfo/wti-impact-on-korea-kospi,ko,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,PROTECTED_NAVER|MISSING_DATA,,,,,
+/en/posts/personalFinance/annual-vs-monthly-compound,en,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/en/posts/personalFinance/apartment-transaction-volume-decline-meaning,en,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/en/posts/personalFinance/apt-dashboard-home-goal-roadmap,en,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/en/posts/personalFinance/cash-100m-200m-300m-apartment-budget,en,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/en/posts/personalFinance/compound-return-3-5-7-10-table,en,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/en/posts/personalFinance/compound-vs-dca-calculator-guide,en,true,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,NEW_POST_CANDIDATE|MISSING_DATA,,,,,
+/en/posts/personalFinance/dca-fx-volatility-decomposition,en,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/en/posts/personalFinance/dca-step-up-ruleset,en,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/en/posts/personalFinance/dca-vs-lump-sum-when-results-differ,en,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/en/posts/personalFinance/dca-vs-lumpsum-decision-rules,en,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/en/posts/personalFinance/dsr-40-income-loan-limit-table,en,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/en/posts/personalFinance/dsr-pass-ltv-cash-bottleneck,en,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/en/posts/personalFinance/emergency-fund-by-risk,en,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/en/posts/personalFinance/fire-3-numbers-spending-horizon-withdrawal,en,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/en/posts/personalFinance/fire-assumption-errors-7-fixes,en,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/en/posts/personalFinance/fire-sequence-risk-first-5-years,en,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/en/posts/personalFinance/fire-spending-buckets-essential-choice-insurance,en,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/en/posts/personalFinance/four-account-salary-automation,en,true,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,NEW_POST_CANDIDATE|MISSING_DATA,,,,,
+/en/posts/personalFinance/goal-amount-fast-strategy,en,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/en/posts/personalFinance/high-rate-debt-vs-invest-threshold-rule,en,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/en/posts/personalFinance/how-much-per-month-for-100m,en,false,CHECK_REQUIRED,2026-10,FINALITY_NOT_CONFIRMED,fba5a4fe41ff71bbd732d387,0,1,0,49,LOW_SAMPLE_ZERO_CLICKS,2026-10-31,FINMAP_PROPERTY_UNVERIFIED,"{""검색 유형"":""웹(텍스트 기반)""}",unknown,web
+/en/posts/personalFinance/how-much-to-invest-monthly-for-target-portfolio,en,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/en/posts/personalFinance/how-to-read-apartment-transaction-prices,en,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/en/posts/personalFinance/inflation-household-survival-strategy,en,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/en/posts/personalFinance/interest-rate-1p-loan-limit-impact,en,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/en/posts/personalFinance/is-dca-better-in-a-bear-market,en,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/en/posts/personalFinance/large-apartment-complex-households-price-stability,en,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/en/posts/personalFinance/monthly-dca-10-year-result,en,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/en/posts/personalFinance/monthly-investment-for-100m-table,en,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/en/posts/personalFinance/mortgage-risk-checklist-dsr-variable,en,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/en/posts/personalFinance/personal-finance-3pillars,en,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/en/posts/personalFinance/personal-start-5steps,en,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/en/posts/personalFinance/rent-jeonse-buy-cashflow-opportunity-cost,en,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/en/posts/personalFinance/simple-vs-compound,en,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/en/posts/personalFinance/what-is-cagr,en,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/posts/personalFinance/annual-vs-monthly-compound,ko,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,PROTECTED_NAVER|MISSING_DATA,,,,,
+/posts/personalFinance/apartment-buying-calculator-guide,ko,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/posts/personalFinance/apartment-buying-costs-before-purchase,ko,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/posts/personalFinance/apartment-transaction-volume-decline-meaning,ko,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/posts/personalFinance/apt-dashboard-home-goal-roadmap,ko,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/posts/personalFinance/cash-100m-200m-300m-apartment-budget,ko,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/posts/personalFinance/compound-calculator-guide,ko,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/posts/personalFinance/compound-return-3-5-7-10-table,ko,false,CHECK_REQUIRED,2026-10,FINALITY_NOT_CONFIRMED,fba5a4fe41ff71bbd732d387,0,7,0,32,PROTECTED_NAVER|LOW_SAMPLE_ZERO_CLICKS,2026-10-31,FINMAP_PROPERTY_UNVERIFIED,"{""검색 유형"":""웹(텍스트 기반)""}",unknown,web
+/posts/personalFinance/compound-vs-dca-calculator-guide,ko,true,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,NEW_POST_CANDIDATE|MISSING_DATA,,,,,
+/posts/personalFinance/dca-fx-volatility-decomposition,ko,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/posts/personalFinance/dca-guide,ko,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/posts/personalFinance/dca-step-up-ruleset,ko,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,PROTECTED_NAVER|MISSING_DATA,,,,,
+/posts/personalFinance/dca-vs-lump-sum-when-results-differ,ko,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/posts/personalFinance/dca-vs-lumpsum-decision-rules,ko,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/posts/personalFinance/dsr-40-income-loan-limit-table,ko,false,CHECK_REQUIRED,2026-10,FINALITY_NOT_CONFIRMED,fba5a4fe41ff71bbd732d387,0,1,0,47,PROTECTED_NAVER|LOW_SAMPLE_ZERO_CLICKS,2026-10-31,FINMAP_PROPERTY_UNVERIFIED,"{""검색 유형"":""웹(텍스트 기반)""}",unknown,web
+/posts/personalFinance/dsr-pass-ltv-cash-bottleneck,ko,false,CHECK_REQUIRED,2026-10,FINALITY_NOT_CONFIRMED,fba5a4fe41ff71bbd732d387,0,1,0,42,LOW_SAMPLE_ZERO_CLICKS,2026-10-31,FINMAP_PROPERTY_UNVERIFIED,"{""검색 유형"":""웹(텍스트 기반)""}",unknown,web
+/posts/personalFinance/emergency-fund-by-risk,ko,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/posts/personalFinance/fire-3-numbers-spending-horizon-withdrawal,ko,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/posts/personalFinance/fire-assumption-errors-7-fixes,ko,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/posts/personalFinance/fire-sequence-risk-first-5-years,ko,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/posts/personalFinance/fire-spending-buckets-essential-choice-insurance,ko,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/posts/personalFinance/first-home-buyer-budget-calculation,ko,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/posts/personalFinance/four-account-salary-automation,ko,true,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,NEW_POST_CANDIDATE|MISSING_DATA,,,,,
+/posts/personalFinance/goal-amount-fast-strategy,ko,false,CHECK_REQUIRED,2026-10,FINALITY_NOT_CONFIRMED,fba5a4fe41ff71bbd732d387,0,1,0,30,LOW_SAMPLE_ZERO_CLICKS,2026-10-31,FINMAP_PROPERTY_UNVERIFIED,"{""검색 유형"":""웹(텍스트 기반)""}",unknown,web
+/posts/personalFinance/high-rate-debt-vs-invest-threshold-rule,ko,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/posts/personalFinance/home-price-by-monthly-mortgage-payment,ko,true,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,NEW_POST_CANDIDATE|MISSING_DATA,,,,,
+/posts/personalFinance/how-much-monthly-invest-for-100m,ko,false,CHECK_REQUIRED,2026-10,FINALITY_NOT_CONFIRMED,fba5a4fe41ff71bbd732d387,0,1,0,46,LOW_SAMPLE_ZERO_CLICKS,2026-10-31,FINMAP_PROPERTY_UNVERIFIED,"{""검색 유형"":""웹(텍스트 기반)""}",unknown,web
+/posts/personalFinance/how-much-per-month-for-100m,ko,false,CHECK_REQUIRED,2026-10,FINALITY_NOT_CONFIRMED,fba5a4fe41ff71bbd732d387,0,6,0,16.67,PROTECTED_NAVER|LOW_SAMPLE_ZERO_CLICKS,2026-10-31,FINMAP_PROPERTY_UNVERIFIED,"{""검색 유형"":""웹(텍스트 기반)""}",unknown,web
+/posts/personalFinance/how-to-read-apartment-transaction-prices,ko,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/posts/personalFinance/inflation-household-survival-strategy,ko,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/posts/personalFinance/interest-rate-1p-loan-limit-impact,ko,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/posts/personalFinance/is-dca-better-in-bear-market,ko,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/posts/personalFinance/jeonse-to-home-purchase-cash-needed,ko,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/posts/personalFinance/large-apartment-complex-households-price-stability,ko,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/posts/personalFinance/ltv-dsr-calculator-guide,ko,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/posts/personalFinance/monthly-dca-10-year-result,ko,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/posts/personalFinance/monthly-investment-for-100m-table,ko,false,CHECK_REQUIRED,2026-10,FINALITY_NOT_CONFIRMED,fba5a4fe41ff71bbd732d387,0,1,0,40,LOW_SAMPLE_ZERO_CLICKS,2026-10-31,FINMAP_PROPERTY_UNVERIFIED,"{""검색 유형"":""웹(텍스트 기반)""}",unknown,web
+/posts/personalFinance/mortgage-risk-checklist-dsr-variable,ko,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/posts/personalFinance/personal-finance-3pillars,ko,false,CHECK_REQUIRED,2026-10,FINALITY_NOT_CONFIRMED,fba5a4fe41ff71bbd732d387,0,1,0,21,LOW_SAMPLE_ZERO_CLICKS,2026-10-31,FINMAP_PROPERTY_UNVERIFIED,"{""검색 유형"":""웹(텍스트 기반)""}",unknown,web
+/posts/personalFinance/personal-start-5steps,ko,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/posts/personalFinance/rent-jeonse-buy-cashflow-opportunity-cost,ko,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/posts/personalFinance/salary-40m-mortgage-limit,ko,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/posts/personalFinance/salary-50m-dsr-40-loan-limit,ko,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,MISSING_DATA,,,,,
+/posts/personalFinance/simple-vs-compound,ko,false,CHECK_REQUIRED,2026-10,FINALITY_NOT_CONFIRMED,fba5a4fe41ff71bbd732d387,0,1,0,27,PROTECTED_NAVER|LOW_SAMPLE_ZERO_CLICKS,2026-10-31,FINMAP_PROPERTY_UNVERIFIED,"{""검색 유형"":""웹(텍스트 기반)""}",unknown,web
+/posts/personalFinance/what-is-cagr,ko,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,PROTECTED_NAVER|MISSING_DATA,,,,,
+/tools/dsr-ltv-calculator,ko,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,PROTECTED_NAVER|MISSING_DATA,,,,,
+/tools/cagr-calculator,ko,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,PROTECTED_NAVER|MISSING_DATA,,,,,
+/market/real-estate/seoul-top100,ko,false,CHECK_REQUIRED,2026-10,FINALITY_NOT_CONFIRMED,fba5a4fe41ff71bbd732d387,0,1,0,28,PROTECTED_NAVER|LOW_SAMPLE_ZERO_CLICKS,2026-10-31,FINMAP_PROPERTY_UNVERIFIED,"{""검색 유형"":""웹(텍스트 기반)""}",unknown,web
+/market/real-estate/magok-top100,ko,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,PROTECTED_NAVER|MISSING_DATA,,,,,
+/market/real-estate/songpa-top100,ko,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,PROTECTED_NAVER|MISSING_DATA,,,,,
+/market/real-estate/gangnam3-top100,ko,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,PROTECTED_NAVER|MISSING_DATA,,,,,
+/tools/dca-calculator,ko,false,CHECK_REQUIRED,2026-10,FINALITY_NOT_CONFIRMED,fba5a4fe41ff71bbd732d387,0,5,0,13.6,PROTECTED_NAVER|LOW_SAMPLE_ZERO_CLICKS,2026-10-31,FINMAP_PROPERTY_UNVERIFIED,"{""검색 유형"":""웹(텍스트 기반)""}",unknown,web
+/tools/compound-interest,ko,false,CHECK_REQUIRED,2026-10,FINALITY_NOT_CONFIRMED,fba5a4fe41ff71bbd732d387,0,3,0,8.33,PROTECTED_NAVER|LOW_SAMPLE_ZERO_CLICKS,2026-10-31,FINMAP_PROPERTY_UNVERIFIED,"{""검색 유형"":""웹(텍스트 기반)""}",unknown,web
+/market/real-estate/gangnam-top100,ko,false,CHECK_REQUIRED,2026-10,FINALITY_NOT_CONFIRMED,fba5a4fe41ff71bbd732d387,0,7,0,10.29,PROTECTED_NAVER|LOW_SAMPLE_ZERO_CLICKS,2026-10-31,FINMAP_PROPERTY_UNVERIFIED,"{""검색 유형"":""웹(텍스트 기반)""}",unknown,web
+/tools/goal-simulator,ko,false,CHECK_REQUIRED,2026-10,FINALITY_NOT_CONFIRMED,fba5a4fe41ff71bbd732d387,0,8,0,8.88,PROTECTED_NAVER|LOW_SAMPLE_ZERO_CLICKS,2026-10-31,FINMAP_PROPERTY_UNVERIFIED,"{""검색 유형"":""웹(텍스트 기반)""}",unknown,web
+/tools/fire-calculator,ko,false,CHECK_REQUIRED,2026-10,FINALITY_NOT_CONFIRMED,fba5a4fe41ff71bbd732d387,0,4,0,10.25,PROTECTED_NAVER|LOW_SAMPLE_ZERO_CLICKS,2026-10-31,FINMAP_PROPERTY_UNVERIFIED,"{""검색 유형"":""웹(텍스트 기반)""}",unknown,web
+/market/real-estate/gyeonggi-apartment-top100,ko,false,CHECK_REQUIRED,2026-10,FINALITY_NOT_CONFIRMED,fba5a4fe41ff71bbd732d387,0,6,0,14.83,PROTECTED_NAVER|LOW_SAMPLE_ZERO_CLICKS,2026-10-31,FINMAP_PROPERTY_UNVERIFIED,"{""검색 유형"":""웹(텍스트 기반)""}",unknown,web
+/tools,ko,false,CHECK_REQUIRED,2026-10,FINALITY_NOT_CONFIRMED,fba5a4fe41ff71bbd732d387,1,6,0.16666666666666666,3,PROTECTED_NAVER,2026-10-31,FINMAP_PROPERTY_UNVERIFIED,"{""검색 유형"":""웹(텍스트 기반)""}",unknown,web
+/market/real-estate,ko,false,CHECK_REQUIRED,2026-10,FINALITY_NOT_CONFIRMED,fba5a4fe41ff71bbd732d387,0,2,0,15.5,PROTECTED_NAVER|LOW_SAMPLE_ZERO_CLICKS,2026-10-31,FINMAP_PROPERTY_UNVERIFIED,"{""검색 유형"":""웹(텍스트 기반)""}",unknown,web
+/market/real-estate/seoul-apartment-top100,ko,false,CHECK_REQUIRED,2026-10,FINALITY_NOT_CONFIRMED,fba5a4fe41ff71bbd732d387,0,6,0,12.83,PROTECTED_NAVER|LOW_SAMPLE_ZERO_CLICKS,2026-10-31,FINMAP_PROPERTY_UNVERIFIED,"{""검색 유형"":""웹(텍스트 기반)""}",unknown,web
+/tools/mortgage-loan-calculator,ko,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,PROTECTED_NAVER|MISSING_DATA,,,,,
+/tools/home-buying-budget-calculator,ko,false,CHECK_REQUIRED,2026-10,NOT_IN_EXPORTED_ROWS,fba5a4fe41ff71bbd732d387,,,,,PROTECTED_NAVER|MISSING_DATA,,,,,
+/,ko,false,CHECK_REQUIRED,2026-10,FINALITY_NOT_CONFIRMED,fba5a4fe41ff71bbd732d387,1,5,0.2,1.2,OBSERVED_REQUIRES_CONTEXT,2026-10-31,FINMAP_PROPERTY_UNVERIFIED,"{""검색 유형"":""웹(텍스트 기반)""}",unknown,web

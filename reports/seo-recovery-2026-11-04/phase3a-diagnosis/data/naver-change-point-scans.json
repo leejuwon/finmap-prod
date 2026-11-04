@@ -1,0 +1,343 @@
+[
+  {
+    "metric": "impressions",
+    "min_segment_days": 7,
+    "transformation": "log1p",
+    "weekday_adjusted": false,
+    "method": "Exhaustive piecewise-constant descriptive SSE scan; BIC includes estimated split locations; no causal or significance claim",
+    "best_one_break": {
+      "first_after_date": "2026-09-05",
+      "k": 30,
+      "sse": 8.493985290204895
+    },
+    "near_best_within_5pct_sse": [
+      "2026-09-05",
+      "2026-09-04"
+    ],
+    "one_break_segments": [
+      {
+        "start": "2026-08-06",
+        "end": "2026-09-04",
+        "days": 30,
+        "clicks": 392,
+        "impressions": 85686,
+        "ctr": 0.0045748430315337395,
+        "clicks_per_day": 13.066666666666666,
+        "impressions_per_day": 2856.2
+      },
+      {
+        "start": "2026-09-05",
+        "end": "2026-11-03",
+        "days": 60,
+        "clicks": 403,
+        "impressions": 40662,
+        "ctr": 0.009910973390389061,
+        "clicks_per_day": 6.716666666666667,
+        "impressions_per_day": 677.7
+      }
+    ],
+    "sse_reduction": 0.8335061780986094,
+    "bic_no_break": -46.58907681485416,
+    "bic_one_break": -198.94119430946193,
+    "best_two_breaks": {
+      "first_after_dates": [
+        "2026-09-05",
+        "2026-10-17"
+      ],
+      "cuts": [
+        30,
+        72
+      ],
+      "sse": 6.306734654663609,
+      "segments": [
+        {
+          "start": "2026-08-06",
+          "end": "2026-09-04",
+          "days": 30,
+          "clicks": 392,
+          "impressions": 85686,
+          "ctr": 0.0045748430315337395,
+          "clicks_per_day": 13.066666666666666,
+          "impressions_per_day": 2856.2
+        },
+        {
+          "start": "2026-09-05",
+          "end": "2026-10-16",
+          "days": 42,
+          "clicks": 306,
+          "impressions": 31880,
+          "ctr": 0.00959849435382685,
+          "clicks_per_day": 7.285714285714286,
+          "impressions_per_day": 759.047619047619
+        },
+        {
+          "start": "2026-10-17",
+          "end": "2026-11-03",
+          "days": 18,
+          "clicks": 97,
+          "impressions": 8782,
+          "ctr": 0.011045319972671374,
+          "clicks_per_day": 5.388888888888889,
+          "impressions_per_day": 487.8888888888889
+        }
+      ],
+      "bic": -216.7381970068958
+    }
+  },
+  {
+    "metric": "impressions",
+    "min_segment_days": 14,
+    "transformation": "log1p",
+    "weekday_adjusted": false,
+    "method": "Exhaustive piecewise-constant descriptive SSE scan; BIC includes estimated split locations; no causal or significance claim",
+    "best_one_break": {
+      "first_after_date": "2026-09-05",
+      "k": 30,
+      "sse": 8.493985290204895
+    },
+    "near_best_within_5pct_sse": [
+      "2026-09-05",
+      "2026-09-04"
+    ],
+    "one_break_segments": [
+      {
+        "start": "2026-08-06",
+        "end": "2026-09-04",
+        "days": 30,
+        "clicks": 392,
+        "impressions": 85686,
+        "ctr": 0.0045748430315337395,
+        "clicks_per_day": 13.066666666666666,
+        "impressions_per_day": 2856.2
+      },
+      {
+        "start": "2026-09-05",
+        "end": "2026-11-03",
+        "days": 60,
+        "clicks": 403,
+        "impressions": 40662,
+        "ctr": 0.009910973390389061,
+        "clicks_per_day": 6.716666666666667,
+        "impressions_per_day": 677.7
+      }
+    ],
+    "sse_reduction": 0.8335061780986094,
+    "bic_no_break": -46.58907681485416,
+    "bic_one_break": -198.94119430946193,
+    "best_two_breaks": {
+      "first_after_dates": [
+        "2026-09-05",
+        "2026-10-17"
+      ],
+      "cuts": [
+        30,
+        72
+      ],
+      "sse": 6.306734654663609,
+      "segments": [
+        {
+          "start": "2026-08-06",
+          "end": "2026-09-04",
+          "days": 30,
+          "clicks": 392,
+          "impressions": 85686,
+          "ctr": 0.0045748430315337395,
+          "clicks_per_day": 13.066666666666666,
+          "impressions_per_day": 2856.2
+        },
+        {
+          "start": "2026-09-05",
+          "end": "2026-10-16",
+          "days": 42,
+          "clicks": 306,
+          "impressions": 31880,
+          "ctr": 0.00959849435382685,
+          "clicks_per_day": 7.285714285714286,
+          "impressions_per_day": 759.047619047619
+        },
+        {
+          "start": "2026-10-17",
+          "end": "2026-11-03",
+          "days": 18,
+          "clicks": 97,
+          "impressions": 8782,
+          "ctr": 0.011045319972671374,
+          "clicks_per_day": 5.388888888888889,
+          "impressions_per_day": 487.8888888888889
+        }
+      ],
+      "bic": -216.7381970068958
+    }
+  },
+  {
+    "metric": "impressions",
+    "min_segment_days": 14,
+    "transformation": "log1p",
+    "weekday_adjusted": true,
+    "method": "Exhaustive piecewise-constant descriptive SSE scan; BIC includes estimated split locations; no causal or significance claim",
+    "best_one_break": {
+      "first_after_date": "2026-09-05",
+      "k": 30,
+      "sse": 7.1880256211788875
+    },
+    "near_best_within_5pct_sse": [
+      "2026-09-05",
+      "2026-09-07"
+    ],
+    "one_break_segments": [
+      {
+        "start": "2026-08-06",
+        "end": "2026-09-04",
+        "days": 30,
+        "clicks": 392,
+        "impressions": 85686,
+        "ctr": 0.0045748430315337395,
+        "clicks_per_day": 13.066666666666666,
+        "impressions_per_day": 2856.2
+      },
+      {
+        "start": "2026-09-05",
+        "end": "2026-11-03",
+        "days": 60,
+        "clicks": 403,
+        "impressions": 40662,
+        "ctr": 0.009910973390389061,
+        "clicks_per_day": 6.716666666666667,
+        "impressions_per_day": 677.7
+      }
+    ],
+    "sse_reduction": 0.8537984363481446,
+    "bic_no_break": -49.91635937889825,
+    "bic_one_break": -213.9659533169849,
+    "best_two_breaks": {
+      "first_after_dates": [
+        "2026-09-05",
+        "2026-10-18"
+      ],
+      "cuts": [
+        30,
+        73
+      ],
+      "sse": 4.970307086639549,
+      "segments": [
+        {
+          "start": "2026-08-06",
+          "end": "2026-09-04",
+          "days": 30,
+          "clicks": 392,
+          "impressions": 85686,
+          "ctr": 0.0045748430315337395,
+          "clicks_per_day": 13.066666666666666,
+          "impressions_per_day": 2856.2
+        },
+        {
+          "start": "2026-09-05",
+          "end": "2026-10-17",
+          "days": 43,
+          "clicks": 310,
+          "impressions": 32429,
+          "ctr": 0.009559345030682414,
+          "clicks_per_day": 7.209302325581396,
+          "impressions_per_day": 754.1627906976744
+        },
+        {
+          "start": "2026-10-18",
+          "end": "2026-11-03",
+          "days": 17,
+          "clicks": 93,
+          "impressions": 8233,
+          "ctr": 0.011296003886797036,
+          "clicks_per_day": 5.470588235294118,
+          "impressions_per_day": 484.29411764705884
+        }
+      ],
+      "bic": -238.1704756150342
+    }
+  },
+  {
+    "metric": "clicks",
+    "min_segment_days": 14,
+    "transformation": "log1p",
+    "weekday_adjusted": true,
+    "method": "Exhaustive piecewise-constant descriptive SSE scan; BIC includes estimated split locations; no causal or significance claim",
+    "best_one_break": {
+      "first_after_date": "2026-08-30",
+      "k": 24,
+      "sse": 11.94828965170996
+    },
+    "near_best_within_5pct_sse": [
+      "2026-08-30",
+      "2026-08-31",
+      "2026-09-02"
+    ],
+    "one_break_segments": [
+      {
+        "start": "2026-08-06",
+        "end": "2026-08-29",
+        "days": 24,
+        "clicks": 345,
+        "impressions": 72403,
+        "ctr": 0.0047649959255831945,
+        "clicks_per_day": 14.375,
+        "impressions_per_day": 3016.7916666666665
+      },
+      {
+        "start": "2026-08-30",
+        "end": "2026-11-03",
+        "days": 66,
+        "clicks": 450,
+        "impressions": 53945,
+        "ctr": 0.008341829641301325,
+        "clicks_per_day": 6.818181818181818,
+        "impressions_per_day": 817.3484848484849
+      }
+    ],
+    "sse_reduction": 0.4473436252813031,
+    "bic_no_break": -123.8584309091331,
+    "bic_one_break": -168.23050847085636,
+    "best_two_breaks": {
+      "first_after_dates": [
+        "2026-08-30",
+        "2026-10-21"
+      ],
+      "cuts": [
+        24,
+        76
+      ],
+      "sse": 10.81575872170404,
+      "segments": [
+        {
+          "start": "2026-08-06",
+          "end": "2026-08-29",
+          "days": 24,
+          "clicks": 345,
+          "impressions": 72403,
+          "ctr": 0.0047649959255831945,
+          "clicks_per_day": 14.375,
+          "impressions_per_day": 3016.7916666666665
+        },
+        {
+          "start": "2026-08-30",
+          "end": "2026-10-20",
+          "days": 52,
+          "clicks": 380,
+          "impressions": 47040,
+          "ctr": 0.008078231292517007,
+          "clicks_per_day": 7.3076923076923075,
+          "impressions_per_day": 904.6153846153846
+        },
+        {
+          "start": "2026-10-21",
+          "end": "2026-11-03",
+          "days": 14,
+          "clicks": 70,
+          "impressions": 6905,
+          "ctr": 0.010137581462708182,
+          "clicks_per_day": 5,
+          "impressions_per_day": 493.2142857142857
+        }
+      ],
+      "bic": -168.19344294153967
+    }
+  }
+]

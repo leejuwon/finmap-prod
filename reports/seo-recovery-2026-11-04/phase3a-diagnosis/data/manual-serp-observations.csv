@@ -1,0 +1,17 @@
+query,intended_owner,checked_at_kst,device,location,search_tab,result_section,checked_top_n,finmap_url,rank_within_section,overall_visible_order,competitor_url_1,competitor_page_type_1,competitor_url_2,competitor_page_type_2,competitor_url_3,competitor_page_type_3,notes,status,conditional_owner,owner_condition
+ltv계산기,/tools/dsr-ltv-calculator,,,,,,,,,,,,,,,,,MISSING_DATA_TEMPLATE_NOT_OBSERVED,,
+ltv dsr 계산기,/tools/dsr-ltv-calculator,,,,,,,,,,,,,,,,,MISSING_DATA_TEMPLATE_NOT_OBSERVED,,
+dsr 계산기,/tools/dsr-ltv-calculator,,,,,,,,,,,,,,,,,MISSING_DATA_TEMPLATE_NOT_OBSERVED,,
+ltv 계산기,/tools/dsr-ltv-calculator,,,,,,,,,,,,,,,,,MISSING_DATA_TEMPLATE_NOT_OBSERVED,,
+대출 가능액 계산기,/tools/dsr-ltv-calculator,,,,,,,,,,,,,,,,,MISSING_DATA_TEMPLATE_NOT_OBSERVED,,
+복리 계산기,/tools/compound-interest,,,,,,,,,,,,,,,,,MISSING_DATA_TEMPLATE_NOT_OBSERVED,,
+복리계산기,/tools/compound-interest,,,,,,,,,,,,,,,,,MISSING_DATA_TEMPLATE_NOT_OBSERVED,,
+적립식 복리계산기,/tools/compound-interest,,,,,,,,,,,,,,,,,MISSING_DATA_TEMPLATE_NOT_OBSERVED,,
+월복리 계산기,/tools/compound-interest,,,,,,,,,,,,,,,,,MISSING_DATA_TEMPLATE_NOT_OBSERVED,,
+주담대 계산기,,,,,,,,,,,,,,,,,,MISSING_DATA_TEMPLATE_NOT_OBSERVED,/tools/mortgage-loan-calculator,Mortgage only for payment intent; DSR for borrowing-limit intent; rate-quote intent remains unassigned
+주담대 금리 계산기,,,,,,,,,,,,,,,,,,MISSING_DATA_TEMPLATE_NOT_OBSERVED,/tools/mortgage-loan-calculator,Mortgage only for payment intent; DSR for borrowing-limit intent; rate-quote intent remains unassigned
+주담대 원리금 계산기,/tools/mortgage-loan-calculator,,,,,,,,,,,,,,,,,MISSING_DATA_TEMPLATE_NOT_OBSERVED,,
+아파트 구매 계산기,/tools/home-buying-budget-calculator,,,,,,,,,,,,,,,,,MISSING_DATA_TEMPLATE_NOT_OBSERVED,,
+cagr 계산기,/tools/cagr-calculator,,,,,,,,,,,,,,,,,MISSING_DATA_TEMPLATE_NOT_OBSERVED,,
+dca 계산기,/tools/dca-calculator,,,,,,,,,,,,,,,,,MISSING_DATA_TEMPLATE_NOT_OBSERVED,,
+적립식 투자 계산기,/tools/dca-calculator,,,,,,,,,,,,,,,,,MISSING_DATA_TEMPLATE_NOT_OBSERVED,,

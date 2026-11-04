@@ -1,0 +1,94 @@
+{
+  "checkedAtUtc": "2026-11-04T16:01:57.185Z",
+  "diagnosisDateKst": "2026-11-05",
+  "verification": "PASS",
+  "overallVerdict": "PARTIAL_DIAGNOSIS_WITH_EXTERNAL_EVIDENCE_REQUIRED",
+  "checks": [
+    {
+      "name": "all pre-existing operational, report, data, script and snapshot files preserved",
+      "status": "PASS",
+      "files": 1511
+    },
+    {
+      "name": "direct public GET evidence integrity and scoped results",
+      "status": "PASS",
+      "requests": 41,
+      "contentUrls": 28,
+      "categories": 6,
+      "robotsAndSitemap": 5,
+      "syntheticUaComparisons": 2,
+      "realBotLogs": "MISSING_DATA"
+    },
+    {
+      "name": "Naver input and moving averages retain observations and incomplete windows",
+      "status": "PASS",
+      "days": 90,
+      "complete7Day": 84,
+      "complete14Day": 77,
+      "changePoint": "DESCRIPTIVE_NOT_CAUSAL"
+    },
+    {
+      "name": "GSC aggregation units remain separate and original numbers preserved",
+      "status": "PASS",
+      "propertyImpressions": [
+        125,
+        322,
+        42
+      ],
+      "pageImpressions": [
+        394,
+        1584,
+        172
+      ],
+      "currentInspectionResults": 0
+    },
+    {
+      "name": "42 protection entries and 80 query ownership records preserved",
+      "status": "PASS",
+      "protected": 42,
+      "originalPreserved": 33,
+      "directGetProtected": 8,
+      "notRechecked": 34,
+      "ownership": 80
+    },
+    {
+      "name": "all 16 new posts discoverable and contextual/related evidence separated",
+      "status": "PASS",
+      "newPosts": 16,
+      "zeroContextual": 7,
+      "bodyEdges": 975,
+      "actualRelatedSampleEdges": 90,
+      "intentionalToolOptouts": 11
+    },
+    {
+      "name": "query and inspection templates do not invent external observations",
+      "status": "PASS",
+      "queries": 16,
+      "inspectionTargets": 10,
+      "liveNaverSerpResults": 0
+    },
+    {
+      "name": "risk matrix and limited link candidates remain plans",
+      "status": "PASS",
+      "urlRows": 62,
+      "limitedContextLinkCandidates": 7,
+      "changesExecuted": 0
+    },
+    {
+      "name": "eight reports, checklist size, readable UTF-8 and local links",
+      "status": "PASS",
+      "reports": 8,
+      "manualChecklistItems": 20,
+      "verifiedLocalLinks": 36
+    }
+  ],
+  "tests": {
+    "command": "node --test scripts/search-analytics/phase3a-diagnosis.test.js",
+    "passed": 7,
+    "failed": 0,
+    "evidence": "Observed successful TAP output in this task"
+  },
+  "prohibitedOperations": "NOT_PERFORMED",
+  "previousImportsOrSnapshotsRebuilt": false,
+  "currentIndexAndActualNaverRanks": "EXTERNAL_EVIDENCE_REQUIRED"
+}

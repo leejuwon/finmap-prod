@@ -1,0 +1,21 @@
+{
+  "inputPreference": "MANUAL_CSV_EXPORT",
+  "credentialConfigured": false,
+  "credentialFileExists": false,
+  "propertiesConfigured": false,
+  "propertyCount": 0,
+  "permissionCheck": "NOT_VERIFIED_NO_API_CALL",
+  "availableSitesVerified": false,
+  "apiFetchStatus": "EXTERNAL_CREDENTIAL_SETUP_REQUIRED",
+  "packageAvailable": true,
+  "envFiles": [
+    {
+      "file": ".env.search.local",
+      "exists": false
+    },
+    {
+      "file": ".env.search",
+      "exists": false
+    }
+  ]
+}

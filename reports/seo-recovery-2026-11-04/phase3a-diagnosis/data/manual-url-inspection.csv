@@ -1,0 +1,11 @@
+url,checked_at_kst,property,verdict,coverage_state,last_crawl_time,robots_txt_state,indexing_state,page_fetch_state,user_canonical,google_canonical,current_state,evidence,request_indexing
+https://www.finmaphub.com/tools/compound-interest,,,,,,,,,,,CHECK_REQUIRED,MISSING_DATA_TEMPLATE_NOT_ACCOUNT_RESULT,DO_NOT_REQUEST
+https://www.finmaphub.com/tools/cagr-calculator,,,,,,,,,,,CHECK_REQUIRED,MISSING_DATA_TEMPLATE_NOT_ACCOUNT_RESULT,DO_NOT_REQUEST
+https://www.finmaphub.com/tools/dsr-ltv-calculator,,,,,,,,,,,CHECK_REQUIRED,MISSING_DATA_TEMPLATE_NOT_ACCOUNT_RESULT,DO_NOT_REQUEST
+https://www.finmaphub.com/tools/goal-simulator,,,,,,,,,,,CHECK_REQUIRED,MISSING_DATA_TEMPLATE_NOT_ACCOUNT_RESULT,DO_NOT_REQUEST
+https://www.finmaphub.com/tools/home-buying-budget-calculator,,,,,,,,,,,CHECK_REQUIRED,MISSING_DATA_TEMPLATE_NOT_ACCOUNT_RESULT,DO_NOT_REQUEST
+https://www.finmaphub.com/en/tools/compound-interest,,,,,,,,,,,CHECK_REQUIRED,MISSING_DATA_TEMPLATE_NOT_ACCOUNT_RESULT,DO_NOT_REQUEST
+https://www.finmaphub.com/en/tools/goal-simulator,,,,,,,,,,,CHECK_REQUIRED,MISSING_DATA_TEMPLATE_NOT_ACCOUNT_RESULT,DO_NOT_REQUEST
+https://www.finmaphub.com/en/posts/investingInfo/tnx-basics,,,,,,,,,,,CHECK_REQUIRED,MISSING_DATA_TEMPLATE_NOT_ACCOUNT_RESULT,DO_NOT_REQUEST
+https://www.finmaphub.com/en/posts/economicInfo/fx-basics,,,,,,,,,,,CHECK_REQUIRED,MISSING_DATA_TEMPLATE_NOT_ACCOUNT_RESULT,DO_NOT_REQUEST
+https://www.finmaphub.com/posts/personalFinance/compound-vs-dca-calculator-guide,,,,,,,,,,,CHECK_REQUIRED,MISSING_DATA_TEMPLATE_NOT_ACCOUNT_RESULT,DO_NOT_REQUEST

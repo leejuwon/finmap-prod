@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "asOfDate": "2026-11-04",
+  "mode": "DATA_COLLECTION_AND_BASELINE_PREPARATION",
+  "inputPreference": "MANUAL_CSV_EXPORT",
+  "outputRoot": "reports/seo-recovery-2026-11-04/phase2-data",
+  "siteOrigin": "https://www.finmaphub.com",
+  "allowedHosts": ["finmaphub.com", "www.finmaphub.com"],
+  "periods": [
+    { "id": "2026-08", "start": "2026-08-01", "end": "2026-08-31" },
+    { "id": "2026-09", "start": "2026-09-01", "end": "2026-09-30" },
+    { "id": "2026-10", "start": "2026-10-01", "end": "2026-10-31" },
+    { "id": "2026-11-latest", "start": "2026-11-01", "end": null }
+  ],
+  "comparisonWindows": [
+    { "id": "before-sep03", "start": "2026-08-06", "end": "2026-09-02" },
+    { "id": "sep03-to-sep14", "start": "2026-09-03", "end": "2026-09-14" },
+    { "id": "sep15-to-sep17-transition", "start": "2026-09-15", "end": "2026-09-17" },
+    { "id": "after-sep17", "start": "2026-09-18", "end": "2026-10-15" }
+  ],
+  "datasets": ["daily", "pages", "queries", "page-query", "devices", "countries", "daily-pages", "daily-page-query"],
+  "sources": {
+    "phase1": "reports/seo-recovery-2026-11-04",
+    "ownership": "reports/naver-ko-final-monitoring-baseline-2026-09-17.json",
+    "indexing": "reports/gsc-page-indexing-inventory-2026-08-14.csv",
+    "queryFamilies": "config/search-analytics/query-families.json",
+    "thresholds": "config/search-analytics/thresholds.json"
+  },
+  "apiReview": {
+    "scope": "https://www.googleapis.com/auth/webmasters.readonly",
+    "type": "web",
+    "dataState": "final",
+    "timezone": "America/Los_Angeles",
+    "rowLimit": 25000,
+    "dailySearchTypeRowLimit": 50000,
+    "suggestedSequentialDelayMs": 500,
+    "maxAttempts": 3,
+    "dailyPageQueryDefault": "OFF_OPT_IN_AFTER_MONTHLY_EXPORTS",
+    "networkCollectionImplementedHere": false
+  },
+  "classification": {
+    "indexedLowImpressionsMinDays": 28,
+    "sourceThresholds": "config/search-analytics/thresholds.json"
+  },
+  "changes": [
+    { "commit": "d8037a4", "commitDateKst": "2026-09-03", "deployedAt": null },
+    { "commit": "ed06d22", "commitDateKst": "2026-09-03", "deployedAt": null },
+    { "commit": "4e9f987", "commitDateKst": "2026-09-15", "deployedAt": null },
+    { "commit": "6e73e1d", "commitDateKst": "2026-09-15", "deployedAt": null },
+    { "commit": "4012d8f", "commitDateKst": "2026-09-16", "deployedAt": null },
+    { "commit": "ce2d81b", "commitDateKst": "2026-09-17", "deployedAt": null }
+  ]
+}

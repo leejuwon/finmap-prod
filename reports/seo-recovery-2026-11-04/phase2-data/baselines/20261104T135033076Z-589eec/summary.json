@@ -1,0 +1,115 @@
+{
+  "asOfDate": "2026-11-04",
+  "overallVerdict": "EXTERNAL_DATA_REQUIRED",
+  "setupStatus": "DATA_COLLECTION_SETUP_READY",
+  "inputPreference": "MANUAL_CSV_EXPORT",
+  "snapshot": "baselines/20261104T135033076Z-589eec",
+  "historicalImports": 10,
+  "currentImports": 0,
+  "protectedUrls": 33,
+  "ownershipRows": 80,
+  "indexingHistoricalRows": 884,
+  "historicalIntendedIndexRows": 99,
+  "indexingCurrentConfirmedRows": 0,
+  "newPostUrls": 16,
+  "latestFinalDate": {
+    "gsc": null,
+    "naver": null
+  },
+  "protectedPerformanceMissingRows": 528,
+  "protectedPerformanceRows": 528,
+  "imports": [
+    {
+      "importId": "28f59614e9d52fa5db28cae0",
+      "engine": "naver",
+      "dataset": "daily",
+      "start": "2026-04-23",
+      "end": "2026-07-19",
+      "historical": true,
+      "rowCount": 88
+    },
+    {
+      "importId": "3ea4c01bc068a1091666391e",
+      "engine": "gsc",
+      "dataset": "pages",
+      "start": "2026-04-23",
+      "end": "2026-07-19",
+      "historical": true,
+      "rowCount": 33
+    },
+    {
+      "importId": "3fad5987148db79b4562a9b3",
+      "engine": "gsc",
+      "dataset": "pages",
+      "start": "2026-07-22",
+      "end": "2026-07-28",
+      "historical": true,
+      "rowCount": 59
+    },
+    {
+      "importId": "73bd5ba3da9c8451e1cc45d8",
+      "engine": "gsc",
+      "dataset": "daily",
+      "start": "2026-06-17",
+      "end": "2026-07-19",
+      "historical": true,
+      "rowCount": 33
+    },
+    {
+      "importId": "bc9f2d7dfc8e1de4578ff6f1",
+      "engine": "gsc",
+      "dataset": "queries",
+      "start": "2026-07-22",
+      "end": "2026-07-28",
+      "historical": true,
+      "rowCount": 2
+    },
+    {
+      "importId": "c4c5661207b63831999482fb",
+      "engine": "naver",
+      "dataset": "queries",
+      "start": "2026-04-23",
+      "end": "2026-07-19",
+      "historical": true,
+      "rowCount": 30
+    },
+    {
+      "importId": "c576dc109869a0d72ae2e309",
+      "engine": "naver",
+      "dataset": "pages",
+      "start": "2026-04-23",
+      "end": "2026-07-19",
+      "historical": true,
+      "rowCount": 30
+    },
+    {
+      "importId": "d6f318fafee0f0d9aa753e8c",
+      "engine": "gsc",
+      "dataset": "queries",
+      "start": "2026-04-23",
+      "end": "2026-07-19",
+      "historical": true,
+      "rowCount": 5
+    },
+    {
+      "importId": "ed8ab76a048bf127a1074b38",
+      "engine": "gsc",
+      "dataset": "queries",
+      "start": "2026-07-15",
+      "end": "2026-07-21",
+      "historical": true,
+      "rowCount": 25
+    },
+    {
+      "importId": "eef77297c6cb26c239c62d03",
+      "engine": "gsc",
+      "dataset": "pages",
+      "start": "2026-07-15",
+      "end": "2026-07-21",
+      "historical": true,
+      "rowCount": 67
+    }
+  ],
+  "phase2bReady": false,
+  "phase2bStatus": "EXTERNAL_DATA_REQUIRED"
+}
