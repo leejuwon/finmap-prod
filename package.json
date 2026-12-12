@@ -24,7 +24,8 @@
     "search:report": "node scripts/search-analytics/run.js report",
     "search:health": "node scripts/search-analytics/run.js health",
     "search:weekly": "node scripts/search-analytics/run.js weekly",
-    "search:test": "node scripts/search-analytics/run.js test"
+    "search:test": "node scripts/search-analytics/run.js test",
+    "search:monthly": "node scripts/search-analytics/monthly.js"
   },
   "dependencies": {
     "@google-analytics/data": "^7.0.0",

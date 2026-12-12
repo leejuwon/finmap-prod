@@ -371,13 +371,14 @@ async function withRetry(fn, label, options = {}) {
       await sleep(baseMs * 2 ** (attempt - 1) + jitter);
     }
   }
-  const wrapped = new Error(`${label} failed after ${attempts} attempt(s): ${safeError(lastError).message}`);
+  const wrapped = new Error(`${label} failed after ${attempts} attempt(s): ${safeError(lastError).message}`, { cause: lastError });
   wrapped.status = lastError?.status || lastError?.code;
   throw wrapped;
 }
 
-function normalizeGscRows({ property, dataset, rows, dimensions, dataFreshness }) {
-  const filledDates = dataset === "daily" && dimensions[0] === "date";
+function normalizeGscRows({ property, dataset, rows, dimensions, dataFreshness, preserveMissing = false }) {
+  const filledDates = !preserveMissing && dataset === "daily" && dimensions[0] === "date";
+  const missingCount = preserveMissing ? null : 0;
   const normalized = [];
   for (const row of rows || []) {
     const keys = row.keys || [];
@@ -385,7 +386,7 @@ function normalizeGscRows({ property, dataset, rows, dimensions, dataFreshness }
     for (let i = 0; i < dimensions.length; i++) {
       const key = keys[i] ?? null;
       if (dimensions[i] === "date") partial.date = key;
-      if (dimensions[i] === "page") partial.page = normalizeUrl(key);
+      if (dimensions[i] === "page") partial.page = preserveMissing ? key : normalizeUrl(key);
       if (dimensions[i] === "query") partial.query = key;
       if (dimensions[i] === "country") partial.country = key;
       if (dimensions[i] === "device") partial.device = key;
@@ -394,8 +395,8 @@ function normalizeGscRows({ property, dataset, rows, dimensions, dataFreshness }
       platform: "gsc",
       property,
       dataset,
-      clicks: safeNumber(row.clicks) ?? 0,
-      impressions: safeNumber(row.impressions) ?? 0,
+      clicks: safeNumber(row.clicks) ?? missingCount,
+      impressions: safeNumber(row.impressions) ?? missingCount,
       ctr: safeNumber(row.ctr),
       position: safeNumber(row.position),
       dataFreshness,
@@ -551,6 +552,22 @@ function normalizeBingRows({ property, dataset, rows, dataFreshness }) {
   }));
 }
 
+const GSC_READONLY_SCOPE = "https://www.googleapis.com/auth/webmasters.readonly";
+
+async function createGscService(authClient) {
+  const { google } = require("googleapis");
+  const auth = authClient ?? await new google.auth.GoogleAuth({ scopes: [GSC_READONLY_SCOPE] }).getClient();
+  return google.webmasters({ version: "v3", auth });
+}
+
+function verifyGscProperty(body, property) {
+  const sites = body?.siteEntry;
+  if (!body || typeof body !== "object" || Array.isArray(body)
+      || (sites !== undefined && !Array.isArray(sites))) throw new Error("INVALID_GSC_SITES");
+  return !!sites?.some(site => site?.siteUrl === property
+    && ["siteOwner", "siteFullUser", "siteRestrictedUser"].includes(site.permissionLevel));
+}
+
 async function collectGsc(args) {
   const runDate = getRunDate(args);
   const dirs = dataDirs(runDate);
@@ -610,10 +627,7 @@ async function collectGsc(args) {
   }
 
   try {
-    const { google } = require("googleapis");
-    const auth = new google.auth.GoogleAuth({ scopes: ["https://www.googleapis.com/auth/webmasters.readonly"] });
-    const authClient = await auth.getClient();
-    const service = google.webmasters({ version: "v3", auth: authClient });
+    const service = await createGscService();
     const sitesResponse = await withRetry(() => service.sites.list(), "gsc sites.list");
     manifest.availableSites = (sitesResponse.data.siteEntry || []).map((site) => ({
       siteUrl: site.siteUrl,
@@ -671,17 +685,18 @@ async function gscQueryAll(service, params) {
   const rows = [];
   const rowLimit = 25000;
   for (let startRow = 0; startRow < 1000000; startRow += rowLimit) {
+    const requestBody = {
+      startDate: params.startDate,
+      endDate: params.endDate,
+      dimensions: params.dimensions,
+      rowLimit,
+      startRow,
+      ...(params.requestOptions || { searchType: params.searchType }),
+    };
     const response = await withRetry(() => service.searchanalytics.query({
-      siteUrl: params.siteUrl,
-      requestBody: {
-        startDate: params.startDate,
-        endDate: params.endDate,
-        dimensions: params.dimensions,
-        rowLimit,
-        startRow,
-        searchType: params.searchType,
-      },
+      siteUrl: params.siteUrl, requestBody,
     }), `gsc searchanalytics.query ${params.dimensions.join("+")} startRow=${startRow}`);
+    params.onPage?.(requestBody, response.data);
     const chunk = response.data.rows || [];
     rows.push(...chunk);
     if (chunk.length < rowLimit) break;
@@ -721,10 +736,7 @@ async function discoverGsc(args) {
     manifest.availableSites = [{ siteUrl: fixture.property, permissionLevel: "siteOwner" }];
   } else if (manifest.credentialConfigured) {
     try {
-      const { google } = require("googleapis");
-      const auth = new google.auth.GoogleAuth({ scopes: ["https://www.googleapis.com/auth/webmasters.readonly"] });
-      const authClient = await auth.getClient();
-      const service = google.webmasters({ version: "v3", auth: authClient });
+      const service = await createGscService();
       const sitesResponse = await withRetry(() => service.sites.list(), "gsc sites.list");
       manifest.availableSites = (sitesResponse.data.siteEntry || []).map((site) => ({
         siteUrl: site.siteUrl,
@@ -983,7 +995,7 @@ async function probeBingEndpoint(manifest, method, params) {
   }
 }
 
-async function bingGet(method, params) {
+async function bingGet(method, params, { raw = false } = {}) {
   if (!READ_ONLY_BING_METHODS.has(method)) throw new Error(`Bing method is not allowed in read-only mode: ${method}`);
   const url = new URL(`https://ssl.bing.com/webmaster/api.svc/json/${method}`);
   url.searchParams.set("apikey", process.env.BING_WEBMASTER_API_KEY || "");
@@ -996,11 +1008,13 @@ async function bingGet(method, params) {
     try {
       const response = await fetch(url, { signal: controller.signal });
       if (!response.ok) {
+        if (raw) throw Object.assign(new Error(`Bing ${method} HTTP failure`), { status: response.status });
         const message = await response.text();
         const error = new Error(`Bing ${method} failed with HTTP ${response.status}: ${maskSecretText(message.slice(0, 500))}`);
         error.status = response.status;
         throw error;
       }
+      if (raw) return Buffer.from(await response.arrayBuffer());
       return await response.json();
     } finally {
       clearTimeout(timer);
@@ -1642,7 +1656,10 @@ async function collectGa4Realtime(args) {
   return manifest;
 }
 
-main().catch((error) => {
-  console.error(JSON.stringify({ status: "FAIL", error: safeError(error) }, null, 2));
-  process.exitCode = 1;
-});
+if (require.main === module) {
+  main().catch((error) => {
+    console.error(JSON.stringify({ status: "FAIL", error: safeError(error) }, null, 2));
+    process.exitCode = 1;
+  });
+}
+module.exports = { loadEnv, parseArgs, createGscService, GSC_READONLY_SCOPE, verifyGscProperty, gscQueryAll, normalizeGscRows, withRetry, bingGet };

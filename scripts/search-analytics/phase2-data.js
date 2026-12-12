@@ -98,13 +98,13 @@ function brand(query) {
   const q = query.normalize("NFKC").toLowerCase();
   return [...f.koTerms, ...f.enTerms].some(t => q.includes(t.toLowerCase())) ? "BRAND" : "NON_BRAND";
 }
-function validateMeta(meta) {
+function validateMeta(meta, asOfDate) {
   if (!["gsc", "naver"].includes(meta.engine) || !config.datasets.includes(meta.dataset)) fail("UNSUPPORTED_ENGINE_OR_DATASET");
   if (meta.engine === "gsc" && meta.searchType !== "web") fail("WEB_SEARCH_ONLY_IN_PHASE2_BASELINE");
   const undatedReference = meta.engine === "naver" && ["pages", "queries"].includes(meta.dataset) && meta.periodVerification === "PERIOD_UNVERIFIED" && meta.start == null && meta.end == null;
   if (!undatedReference) {
     meta.start = isoDate(meta.start); meta.end = isoDate(meta.end);
-    if (meta.start > meta.end || meta.end > config.asOfDate) fail("INVALID_OR_FUTURE_PERIOD");
+    if (meta.start > meta.end || meta.end > asOfDate) fail("INVALID_OR_FUTURE_PERIOD");
   }
   if (!["final", "unknown", "provisional"].includes(meta.finality)) fail("FINALITY_REQUIRED");
   if (!meta.filterScope) fail("DECLARE_FILTER_SCOPE");
@@ -117,8 +117,8 @@ function validateMeta(meta) {
   if (meta.engine === "naver" && !["daily", "pages", "queries"].includes(meta.dataset)) fail("NAVER_DIMENSION_NOT_PROVIDED");
   return meta;
 }
-function normalize(buffer, metadata) {
-  const meta = validateMeta({ searchType: "web", coverage: "EXPORTED_ROWS_LIMIT_UNKNOWN", historical: false, ...metadata });
+function normalize(buffer, metadata, { asOfDate = config.asOfDate } = {}) {
+  const meta = validateMeta({ searchType: "web", coverage: "EXPORTED_ROWS_LIMIT_UNKNOWN", historical: false, ...metadata }, asOfDate);
   const decoded = decode(buffer), parsed = parseCsv(decoded.text), cols = {};
   for (const n of Object.keys(aliases)) cols[n] = column(parsed.headers, n);
   for (const r of parsed.records) if (r.property && r.property !== meta.property) fail("PROPERTY_MISMATCH_OR_FIXTURE");
@@ -129,7 +129,9 @@ function normalize(buffer, metadata) {
     cols.page = "__declared_page_filter";
     inputs = inputs.map(r => ({ ...r, __declared_page_filter: meta.pageFilter }));
   }
-  if (meta.engine === "naver" && meta.dataset === "daily" && !cols.date) {
+  const wideDateHeader = cols.date === parsed.headers[0]
+    && /^(?:\d{4}[-./])?\s*\d{1,2}[-./]\s*\d{1,2}\.?$/.test(parsed.headers[1] || "");
+  if (meta.engine === "naver" && meta.dataset === "daily" && (!cols.date || wideDateHeader)) {
     const days = dates(meta.start, meta.end), labels = parsed.headers.slice(1);
     if (days.length !== labels.length) fail("WIDE_DATE_RANGE_LENGTH_MISMATCH");
     for (let i = 0; i < days.length; i++) {
@@ -391,4 +393,4 @@ function main() {
 if (require.main === module) {
   try { main(); } catch (e) { console.error(JSON.stringify({ status: "FAIL", code: /^[A-Z0-9_]+$/.test(e.message) ? e.message : "INPUT_OR_FILESYSTEM_ERROR_REVIEW_LOCALLY" })); process.exitCode = 1; }
 }
-module.exports = { config, OUT, parseCsv, decode, isoDate, normalize, importCsv, writeOnce, protectedUrls, classifyGoogle, indexingState, snapshot, readiness, csv, pageMetric, importInspection };
+module.exports = { config, OUT, parseCsv, decode, isoDate, dates, pageInfo, normalize, importCsv, writeOnce, protectedUrls, classifyGoogle, indexingState, snapshot, readiness, csv, pageMetric, importInspection };

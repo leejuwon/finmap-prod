@@ -50,8 +50,8 @@ function columnIndex(reference) {
   return [...letters.toUpperCase()].reduce((n, c) => n * 26 + c.charCodeAt(0) - 64, 0) - 1;
 }
 function readWorkbook(file) {
-  if (path.basename(file).startsWith("~$")) return { skipped: "EXCEL_OWNER_LOCK_FILE", sheets: [] };
-  const entries = zipEntries(fs.readFileSync(file));
+  if (!Buffer.isBuffer(file) && path.basename(file).startsWith("~$")) return { skipped: "EXCEL_OWNER_LOCK_FILE", sheets: [] };
+  const entries = zipEntries(Buffer.isBuffer(file) ? file : fs.readFileSync(file));
   const workbook = xml(entries.get("xl/workbook.xml") || "").workbook;
   if (!workbook) throw new Error("MISSING_WORKBOOK_XML");
   const rels = array(xml(entries.get("xl/_rels/workbook.xml.rels") || "").Relationships?.Relationship);
