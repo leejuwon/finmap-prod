@@ -1,0 +1,2880 @@
+{
+  "verdict": "DIAGNOSIS_COMPLETE_WITH_UNRESOLVED_CAUSES",
+  "readOnly": true,
+  "analysisDateKst": "2026-12-12",
+  "site": "https://www.finmaphub.com/",
+  "timezone": "America/Los_Angeles",
+  "searchType": "web",
+  "uiCorroboration": {
+    "monthly": "2026-11 confirmed by user, 2026-09 and 2026-10 UI monthly comparison unverified",
+    "exactSiteQuery": "site:www.finmaphub.com",
+    "daily": [
+      {
+        "date": "2026-09-02",
+        "impressions": 13
+      },
+      {
+        "date": "2026-09-04",
+        "impressions": 3
+      },
+      {
+        "date": "2026-09-17",
+        "impressions": 30
+      },
+      {
+        "date": "2026-09-18",
+        "impressions": 10
+      }
+    ],
+    "pageExamples": [
+      {
+        "date": "2026-09-18",
+        "path": "/tools/compound-interest",
+        "pageImpressions": 8,
+        "siteExact": 4
+      },
+      {
+        "date": "2026-09-18",
+        "path": "/sitemap-pages",
+        "pageImpressions": 9,
+        "siteExact": 3
+      }
+    ]
+  },
+  "calculations": {
+    "pre": {
+      "impressions": 309,
+      "days": 18
+    },
+    "post": {
+      "impressions": 13,
+      "days": 12
+    },
+    "fourPeaks": {
+      "propertyImpressions": 221,
+      "exactSiteImpressions": 56,
+      "allReturnedSiteImpressions": 58,
+      "returnedQueryImpressions": 66,
+      "unassignedImpressions": 155
+    },
+    "trimmedPre": {
+      "impressions": 88,
+      "days": 14
+    },
+    "monthlyScale": {
+      "siteSepToOctChange": -116,
+      "propertySepToOctChange": -280,
+      "relativeMagnitudeNotAttribution": 0.4142857142857143
+    },
+    "novemberPeak": {
+      "date": "2026-11-06",
+      "impressions": 41,
+      "withoutPeakDailyMean": 2
+    },
+    "changePoint": {
+      "status": "INSUFFICIENT_EVIDENCE",
+      "method": "descriptive single split by minimum within-segment SSE, at least seven observed days per side; no seasonal controls, independence or significance claims"
+    }
+  },
+  "additionalSearchAnalytics": {
+    "status": "READ_DIAGNOSTIC",
+    "property": "https://www.finmaphub.com/",
+    "result": [
+      {
+        "status": "OBSERVED",
+        "startDate": "2026-09-02",
+        "endDate": "2026-09-02",
+        "dimensions": [
+          "date",
+          "query"
+        ],
+        "requestOptions": {
+          "type": "web",
+          "dataState": "final",
+          "aggregationType": "byProperty"
+        },
+        "aggregationObserved": [
+          "byProperty"
+        ],
+        "rowCount": 4,
+        "summary": {
+          "2026-09-02|site_exact": {
+            "clicks": 0,
+            "impressions": 13,
+            "rows": 1
+          },
+          "2026-09-02|tnx": {
+            "clicks": 0,
+            "impressions": 4,
+            "rows": 3
+          }
+        }
+      },
+      {
+        "status": "OBSERVED",
+        "startDate": "2026-09-04",
+        "endDate": "2026-09-04",
+        "dimensions": [
+          "date",
+          "query"
+        ],
+        "requestOptions": {
+          "type": "web",
+          "dataState": "final",
+          "aggregationType": "byProperty"
+        },
+        "aggregationObserved": [
+          "byProperty"
+        ],
+        "rowCount": 4,
+        "summary": {
+          "2026-09-04|site_exact": {
+            "clicks": 0,
+            "impressions": 3,
+            "rows": 1
+          },
+          "2026-09-04|other": {
+            "clicks": 0,
+            "impressions": 1,
+            "rows": 1
+          },
+          "2026-09-04|tnx": {
+            "clicks": 0,
+            "impressions": 2,
+            "rows": 2
+          }
+        }
+      },
+      {
+        "status": "OBSERVED",
+        "startDate": "2026-09-17",
+        "endDate": "2026-09-17",
+        "dimensions": [
+          "date",
+          "query"
+        ],
+        "requestOptions": {
+          "type": "web",
+          "dataState": "final",
+          "aggregationType": "byProperty"
+        },
+        "aggregationObserved": [
+          "byProperty"
+        ],
+        "rowCount": 1,
+        "summary": {
+          "2026-09-17|site_exact": {
+            "clicks": 0,
+            "impressions": 30,
+            "rows": 1
+          }
+        }
+      },
+      {
+        "status": "OBSERVED",
+        "startDate": "2026-09-18",
+        "endDate": "2026-09-18",
+        "dimensions": [
+          "date",
+          "query"
+        ],
+        "requestOptions": {
+          "type": "web",
+          "dataState": "final",
+          "aggregationType": "byProperty"
+        },
+        "aggregationObserved": [
+          "byProperty"
+        ],
+        "rowCount": 3,
+        "summary": {
+          "2026-09-18|site_exact": {
+            "clicks": 0,
+            "impressions": 10,
+            "rows": 1
+          },
+          "2026-09-18|site_other": {
+            "clicks": 0,
+            "impressions": 2,
+            "rows": 1
+          },
+          "2026-09-18|financial_candidate": {
+            "clicks": 0,
+            "impressions": 1,
+            "rows": 1
+          }
+        }
+      },
+      {
+        "status": "OBSERVED",
+        "startDate": "2026-09-18",
+        "endDate": "2026-09-18",
+        "dimensions": [
+          "date",
+          "page"
+        ],
+        "requestOptions": {
+          "type": "web",
+          "dataState": "final",
+          "aggregationType": "auto"
+        },
+        "aggregationObserved": [
+          "byPage"
+        ],
+        "rowCount": 43,
+        "summary": {
+          "2026-09-18|https://www.finmaphub.com/": {
+            "clicks": 0,
+            "impressions": 7,
+            "rows": 1
+          },
+          "2026-09-18|https://www.finmaphub.com/category/economicInfo": {
+            "clicks": 0,
+            "impressions": 9,
+            "rows": 1
+          },
+          "2026-09-18|https://www.finmaphub.com/category/personalFinance": {
+            "clicks": 0,
+            "impressions": 4,
+            "rows": 1
+          },
+          "2026-09-18|https://www.finmaphub.com/contact": {
+            "clicks": 0,
+            "impressions": 5,
+            "rows": 1
+          },
+          "2026-09-18|https://www.finmaphub.com/disclaimer": {
+            "clicks": 0,
+            "impressions": 7,
+            "rows": 1
+          },
+          "2026-09-18|https://www.finmaphub.com/en/market/real-estate/magok-top100": {
+            "clicks": 0,
+            "impressions": 9,
+            "rows": 1
+          },
+          "2026-09-18|https://www.finmaphub.com/en/market/real-estate/mayongseong-top100": {
+            "clicks": 0,
+            "impressions": 2,
+            "rows": 1
+          },
+          "2026-09-18|https://www.finmaphub.com/en/market/real-estate/songpa-top100": {
+            "clicks": 0,
+            "impressions": 2,
+            "rows": 1
+          },
+          "2026-09-18|https://www.finmaphub.com/en/posts/economicInfo/fx-basics": {
+            "clicks": 0,
+            "impressions": 9,
+            "rows": 1
+          },
+          "2026-09-18|https://www.finmaphub.com/en/posts/investingInfo/indicator-marketinfo": {
+            "clicks": 0,
+            "impressions": 10,
+            "rows": 1
+          },
+          "2026-09-18|https://www.finmaphub.com/en/posts/investingInfo/tnx-basics": {
+            "clicks": 0,
+            "impressions": 10,
+            "rows": 1
+          },
+          "2026-09-18|https://www.finmaphub.com/en/posts/investingInfo/why-check-cagr-etf": {
+            "clicks": 0,
+            "impressions": 4,
+            "rows": 1
+          },
+          "2026-09-18|https://www.finmaphub.com/en/posts/personalFinance/interest-rate-1p-loan-limit-impact": {
+            "clicks": 0,
+            "impressions": 9,
+            "rows": 1
+          },
+          "2026-09-18|https://www.finmaphub.com/en/posts/personalFinance/monthly-investment-for-100m-table": {
+            "clicks": 0,
+            "impressions": 2,
+            "rows": 1
+          },
+          "2026-09-18|https://www.finmaphub.com/market": {
+            "clicks": 0,
+            "impressions": 7,
+            "rows": 1
+          },
+          "2026-09-18|https://www.finmaphub.com/market/indices": {
+            "clicks": 0,
+            "impressions": 7,
+            "rows": 1
+          },
+          "2026-09-18|https://www.finmaphub.com/market/real-estate": {
+            "clicks": 0,
+            "impressions": 8,
+            "rows": 1
+          },
+          "2026-09-18|https://www.finmaphub.com/market/real-estate/gyeonggi-apartment-top100": {
+            "clicks": 0,
+            "impressions": 7,
+            "rows": 1
+          },
+          "2026-09-18|https://www.finmaphub.com/market/real-estate/incheon-apartment-top100": {
+            "clicks": 0,
+            "impressions": 7,
+            "rows": 1
+          },
+          "2026-09-18|https://www.finmaphub.com/market/real-estate/mayongseong-top100?band=all": {
+            "clicks": 0,
+            "impressions": 4,
+            "rows": 1
+          },
+          "2026-09-18|https://www.finmaphub.com/market/real-estate/seoul-apartment-top100": {
+            "clicks": 0,
+            "impressions": 7,
+            "rows": 1
+          },
+          "2026-09-18|https://www.finmaphub.com/market/real-estate/seoul-top100": {
+            "clicks": 0,
+            "impressions": 7,
+            "rows": 1
+          },
+          "2026-09-18|https://www.finmaphub.com/market/real-estate/songpa-gangnam-top100": {
+            "clicks": 0,
+            "impressions": 4,
+            "rows": 1
+          },
+          "2026-09-18|https://www.finmaphub.com/posts/economicInfo/inflation-basics": {
+            "clicks": 0,
+            "impressions": 9,
+            "rows": 1
+          },
+          "2026-09-18|https://www.finmaphub.com/posts/investingInfo/indicator-marketinfo": {
+            "clicks": 0,
+            "impressions": 2,
+            "rows": 1
+          },
+          "2026-09-18|https://www.finmaphub.com/posts/investingInfo/tnx-basics": {
+            "clicks": 0,
+            "impressions": 8,
+            "rows": 1
+          },
+          "2026-09-18|https://www.finmaphub.com/posts/investingInfo/usd-krw-exchange-rate-and-kospi": {
+            "clicks": 0,
+            "impressions": 7,
+            "rows": 1
+          },
+          "2026-09-18|https://www.finmaphub.com/posts/investingInfo/why-check-cagr-etf": {
+            "clicks": 0,
+            "impressions": 2,
+            "rows": 1
+          },
+          "2026-09-18|https://www.finmaphub.com/posts/personalFinance/compound-return-3-5-7-10-table": {
+            "clicks": 0,
+            "impressions": 4,
+            "rows": 1
+          },
+          "2026-09-18|https://www.finmaphub.com/posts/personalFinance/how-much-per-month-for-100m": {
+            "clicks": 0,
+            "impressions": 7,
+            "rows": 1
+          },
+          "2026-09-18|https://www.finmaphub.com/posts/personalFinance/personal-finance-3pillars": {
+            "clicks": 0,
+            "impressions": 2,
+            "rows": 1
+          },
+          "2026-09-18|https://www.finmaphub.com/posts/personalFinance/what-is-cagr": {
+            "clicks": 0,
+            "impressions": 7,
+            "rows": 1
+          },
+          "2026-09-18|https://www.finmaphub.com/privacy": {
+            "clicks": 0,
+            "impressions": 7,
+            "rows": 1
+          },
+          "2026-09-18|https://www.finmaphub.com/sitemap-pages": {
+            "clicks": 0,
+            "impressions": 9,
+            "rows": 1
+          },
+          "2026-09-18|https://www.finmaphub.com/terms": {
+            "clicks": 0,
+            "impressions": 7,
+            "rows": 1
+          },
+          "2026-09-18|https://www.finmaphub.com/tools": {
+            "clicks": 0,
+            "impressions": 7,
+            "rows": 1
+          },
+          "2026-09-18|https://www.finmaphub.com/tools/cagr-calculator": {
+            "clicks": 0,
+            "impressions": 8,
+            "rows": 1
+          },
+          "2026-09-18|https://www.finmaphub.com/tools/compound-interest": {
+            "clicks": 0,
+            "impressions": 8,
+            "rows": 1
+          },
+          "2026-09-18|https://www.finmaphub.com/tools/dca-calculator": {
+            "clicks": 0,
+            "impressions": 8,
+            "rows": 1
+          },
+          "2026-09-18|https://www.finmaphub.com/tools/dsr-ltv-calculator": {
+            "clicks": 0,
+            "impressions": 4,
+            "rows": 1
+          },
+          "2026-09-18|https://www.finmaphub.com/tools/fire-calculator": {
+            "clicks": 0,
+            "impressions": 8,
+            "rows": 1
+          },
+          "2026-09-18|https://www.finmaphub.com/tools/goal-simulator": {
+            "clicks": 0,
+            "impressions": 8,
+            "rows": 1
+          },
+          "2026-09-18|https://www.finmaphub.com/tools/mortgage-loan-calculator": {
+            "clicks": 0,
+            "impressions": 6,
+            "rows": 1
+          }
+        }
+      },
+      {
+        "status": "OBSERVED",
+        "startDate": "2026-09-19",
+        "endDate": "2026-09-30",
+        "dimensions": [
+          "date",
+          "query"
+        ],
+        "requestOptions": {
+          "type": "web",
+          "dataState": "final",
+          "aggregationType": "byProperty"
+        },
+        "aggregationObserved": [
+          "byProperty"
+        ],
+        "rowCount": 4,
+        "summary": {
+          "2026-09-21|tnx": {
+            "clicks": 0,
+            "impressions": 2,
+            "rows": 1
+          },
+          "2026-09-22|financial_candidate": {
+            "clicks": 0,
+            "impressions": 1,
+            "rows": 1
+          },
+          "2026-09-26|tnx": {
+            "clicks": 0,
+            "impressions": 1,
+            "rows": 1
+          },
+          "2026-09-27|tnx": {
+            "clicks": 0,
+            "impressions": 1,
+            "rows": 1
+          }
+        }
+      },
+      {
+        "status": "OBSERVED",
+        "startDate": "2026-09-19",
+        "endDate": "2026-09-30",
+        "dimensions": [
+          "date",
+          "page"
+        ],
+        "requestOptions": {
+          "type": "web",
+          "dataState": "final",
+          "aggregationType": "auto"
+        },
+        "aggregationObserved": [
+          "byPage"
+        ],
+        "rowCount": 10,
+        "summary": {
+          "2026-09-20|https://www.finmaphub.com/category/economicInfo": {
+            "clicks": 0,
+            "impressions": 1,
+            "rows": 1
+          },
+          "2026-09-20|https://www.finmaphub.com/sitemap-pages": {
+            "clicks": 0,
+            "impressions": 1,
+            "rows": 1
+          },
+          "2026-09-21|https://www.finmaphub.com/en/posts/investingInfo/tnx-basics": {
+            "clicks": 0,
+            "impressions": 3,
+            "rows": 1
+          },
+          "2026-09-22|https://www.finmaphub.com/en/posts/investingInfo/tnx-basics": {
+            "clicks": 0,
+            "impressions": 3,
+            "rows": 1
+          },
+          "2026-09-24|https://www.finmaphub.com/en/posts/economicInfo/fx-basics": {
+            "clicks": 0,
+            "impressions": 1,
+            "rows": 1
+          },
+          "2026-09-25|https://www.finmaphub.com/en/posts/investingInfo/tnx-basics": {
+            "clicks": 0,
+            "impressions": 1,
+            "rows": 1
+          },
+          "2026-09-26|https://www.finmaphub.com/en/posts/investingInfo/tnx-basics": {
+            "clicks": 0,
+            "impressions": 1,
+            "rows": 1
+          },
+          "2026-09-26|https://www.finmaphub.com/market/real-estate": {
+            "clicks": 0,
+            "impressions": 1,
+            "rows": 1
+          },
+          "2026-09-27|https://www.finmaphub.com/en/posts/investingInfo/tnx-basics": {
+            "clicks": 0,
+            "impressions": 1,
+            "rows": 1
+          },
+          "2026-09-27|https://www.finmaphub.com/tools/goal-simulator": {
+            "clicks": 0,
+            "impressions": 1,
+            "rows": 1
+          }
+        }
+      }
+    ],
+    "summaryAggregation": "Diagnostics-only category/date or page/date summaries, excludes raw query text",
+    "scopedPageQuery": [
+      {
+        "startDate": "2026-09-18",
+        "endDate": "2026-09-18",
+        "dimensions": [
+          "date",
+          "page",
+          "query"
+        ],
+        "requestOptions": {
+          "type": "web",
+          "dataState": "final",
+          "aggregationType": "auto",
+          "dimensionFilterGroups": [
+            {
+              "groupType": "and",
+              "filters": [
+                {
+                  "dimension": "page",
+                  "operator": "includingRegex",
+                  "expression": "^https://www\\.finmaphub\\.com/(tools/(compound-interest|goal-simulator|fire-calculator|dsr-ltv-calculator)|sitemap-pages|en/posts/investingInfo/tnx-basics)$"
+                }
+              ]
+            }
+          ]
+        },
+        "responseAggregation": [
+          "byPage"
+        ],
+        "rowCount": 5,
+        "summary": {
+          "2026-09-18|https://www.finmaphub.com/en/posts/investingInfo/tnx-basics|site_exact": {
+            "clicks": 0,
+            "impressions": 4,
+            "rowCount": 1
+          },
+          "2026-09-18|https://www.finmaphub.com/sitemap-pages|site_exact": {
+            "clicks": 0,
+            "impressions": 3,
+            "rowCount": 1
+          },
+          "2026-09-18|https://www.finmaphub.com/tools/compound-interest|site_exact": {
+            "clicks": 0,
+            "impressions": 4,
+            "rowCount": 1
+          },
+          "2026-09-18|https://www.finmaphub.com/tools/fire-calculator|site_exact": {
+            "clicks": 0,
+            "impressions": 4,
+            "rowCount": 1
+          },
+          "2026-09-18|https://www.finmaphub.com/tools/goal-simulator|site_exact": {
+            "clicks": 0,
+            "impressions": 4,
+            "rowCount": 1
+          }
+        }
+      },
+      {
+        "startDate": "2026-09-19",
+        "endDate": "2026-09-30",
+        "dimensions": [
+          "date",
+          "page",
+          "query"
+        ],
+        "requestOptions": {
+          "type": "web",
+          "dataState": "final",
+          "aggregationType": "auto",
+          "dimensionFilterGroups": [
+            {
+              "groupType": "and",
+              "filters": [
+                {
+                  "dimension": "page",
+                  "operator": "includingRegex",
+                  "expression": "^https://www\\.finmaphub\\.com/(tools/(compound-interest|goal-simulator|fire-calculator|dsr-ltv-calculator)|sitemap-pages|en/posts/investingInfo/tnx-basics)$"
+                }
+              ]
+            }
+          ]
+        },
+        "responseAggregation": [
+          "byPage"
+        ],
+        "rowCount": 4,
+        "summary": {
+          "2026-09-21|https://www.finmaphub.com/en/posts/investingInfo/tnx-basics|tnx": {
+            "clicks": 0,
+            "impressions": 2,
+            "rowCount": 1
+          },
+          "2026-09-22|https://www.finmaphub.com/en/posts/investingInfo/tnx-basics|other": {
+            "clicks": 0,
+            "impressions": 1,
+            "rowCount": 1
+          },
+          "2026-09-26|https://www.finmaphub.com/en/posts/investingInfo/tnx-basics|tnx": {
+            "clicks": 0,
+            "impressions": 1,
+            "rowCount": 1
+          },
+          "2026-09-27|https://www.finmaphub.com/en/posts/investingInfo/tnx-basics|tnx": {
+            "clicks": 0,
+            "impressions": 1,
+            "rowCount": 1
+          }
+        }
+      }
+    ]
+  },
+  "technical": {
+    "httpFirst": {
+      "checkedAt": "2026-12-12T13:31:48.438Z",
+      "rows": [
+        {
+          "path": "/robots.txt",
+          "status": 200,
+          "location": null,
+          "xRobots": null,
+          "content": "text/plain; charset=UTF-8",
+          "directives": [
+            "User-agent: *",
+            "Allow: /",
+            "Disallow: /api/",
+            "Disallow: /admin/",
+            "Disallow: /private/",
+            "Disallow: /cdn-cgi/",
+            "Sitemap: https://www.finmaphub.com/sitemap.xml",
+            "Sitemap: https://www.finmaphub.com/sitemap-ko.xml"
+          ]
+        },
+        {
+          "path": "/sitemap.xml",
+          "status": 502,
+          "location": null,
+          "xRobots": null,
+          "content": "text/html; charset=UTF-8"
+        },
+        {
+          "path": "/sitemap-0.xml",
+          "status": 502,
+          "location": null,
+          "xRobots": null,
+          "content": "text/html; charset=UTF-8"
+        },
+        {
+          "path": "/sitemap-ko.xml",
+          "status": 502,
+          "location": null,
+          "xRobots": null,
+          "content": "text/html; charset=UTF-8"
+        },
+        {
+          "path": "/sitemap-en.xml",
+          "status": 502,
+          "location": null,
+          "xRobots": null,
+          "content": "text/html; charset=UTF-8"
+        },
+        {
+          "path": "/",
+          "status": 200,
+          "location": null,
+          "xRobots": null,
+          "content": "text/html; charset=utf-8",
+          "canonical": [
+            "https://www.finmaphub.com/"
+          ],
+          "hreflang": [
+            {
+              "lang": "ko",
+              "href": "https://www.finmaphub.com/"
+            },
+            {
+              "lang": "en",
+              "href": "https://www.finmaphub.com/en"
+            },
+            {
+              "lang": "x-default",
+              "href": "https://www.finmaphub.com/"
+            }
+          ],
+          "robots": [],
+          "h1": 1,
+          "title": "FinMap 금융 지도 | FinMap",
+          "description": true,
+          "invalidJsonld": 0,
+          "types": [],
+          "articleIds": [],
+          "links": 16,
+          "sitemaps": []
+        },
+        {
+          "path": "/tools",
+          "status": 200,
+          "location": null,
+          "xRobots": null,
+          "content": "text/html; charset=utf-8",
+          "canonical": [
+            "https://www.finmaphub.com/tools"
+          ],
+          "hreflang": [
+            {
+              "lang": "ko",
+              "href": "https://www.finmaphub.com/tools"
+            },
+            {
+              "lang": "en",
+              "href": "https://www.finmaphub.com/en/tools"
+            }
+          ],
+          "robots": [],
+          "h1": 1,
+          "title": "금융 계산기 모음 | FinMap",
+          "description": true,
+          "invalidJsonld": 0,
+          "types": [
+            "ItemList"
+          ],
+          "articleIds": [],
+          "links": 13,
+          "sitemaps": []
+        },
+        {
+          "path": "/tools/compound-interest",
+          "status": 200,
+          "location": null,
+          "xRobots": null,
+          "content": "text/html; charset=utf-8",
+          "canonical": [
+            "https://www.finmaphub.com/tools/compound-interest"
+          ],
+          "hreflang": [
+            {
+              "lang": "ko",
+              "href": "https://www.finmaphub.com/tools/compound-interest"
+            },
+            {
+              "lang": "en",
+              "href": "https://www.finmaphub.com/en/tools/compound-interest"
+            }
+          ],
+          "robots": [],
+          "h1": 1,
+          "title": "복리 계산기 | 월복리·적립식 투자 미래가치 계산 | FinMap",
+          "description": true,
+          "invalidJsonld": 0,
+          "types": [
+            "FAQPage",
+            "HowTo",
+            "BreadcrumbList",
+            "SoftwareApplication"
+          ],
+          "articleIds": [],
+          "links": 8,
+          "sitemaps": []
+        },
+        {
+          "path": "/tools/goal-simulator",
+          "status": 200,
+          "location": null,
+          "xRobots": null,
+          "content": "text/html; charset=utf-8",
+          "canonical": [
+            "https://www.finmaphub.com/tools/goal-simulator"
+          ],
+          "hreflang": [
+            {
+              "lang": "ko",
+              "href": "https://www.finmaphub.com/tools/goal-simulator"
+            },
+            {
+              "lang": "en",
+              "href": "https://www.finmaphub.com/en/tools/goal-simulator"
+            }
+          ],
+          "robots": [],
+          "h1": 1,
+          "title": "목표자산·목표 금액 계산기 | 매달 얼마 투자해야 할까? | FinMap",
+          "description": true,
+          "invalidJsonld": 0,
+          "types": [
+            "FAQPage",
+            "SoftwareApplication"
+          ],
+          "articleIds": [],
+          "links": 11,
+          "sitemaps": []
+        },
+        {
+          "path": "/tools/fire-calculator",
+          "status": 200,
+          "location": null,
+          "xRobots": null,
+          "content": "text/html; charset=utf-8",
+          "canonical": [
+            "https://www.finmaphub.com/tools/fire-calculator"
+          ],
+          "hreflang": [
+            {
+              "lang": "ko",
+              "href": "https://www.finmaphub.com/tools/fire-calculator"
+            },
+            {
+              "lang": "en",
+              "href": "https://www.finmaphub.com/en/tools/fire-calculator"
+            }
+          ],
+          "robots": [],
+          "h1": 1,
+          "title": "은퇴자금 계산기 | 노후자금 계산기·은퇴 생활비·FIRE 계산기 | FinMap",
+          "description": true,
+          "invalidJsonld": 0,
+          "types": [
+            "WebApplication",
+            "FAQPage",
+            "BreadcrumbList"
+          ],
+          "articleIds": [],
+          "links": 6,
+          "sitemaps": []
+        },
+        {
+          "path": "/tools/dsr-ltv-calculator",
+          "status": 200,
+          "location": null,
+          "xRobots": null,
+          "content": "text/html; charset=utf-8",
+          "canonical": [
+            "https://www.finmaphub.com/tools/dsr-ltv-calculator"
+          ],
+          "hreflang": [
+            {
+              "lang": "ko",
+              "href": "https://www.finmaphub.com/tools/dsr-ltv-calculator"
+            },
+            {
+              "lang": "en",
+              "href": "https://www.finmaphub.com/en/tools/dsr-ltv-calculator"
+            }
+          ],
+          "robots": [],
+          "h1": 1,
+          "title": "LTV DSR 계산기 - 주택담보대출 한도와 대출 가능액 계산 | FinMap",
+          "description": true,
+          "invalidJsonld": 0,
+          "types": [
+            "FAQPage",
+            "WebApplication",
+            "BreadcrumbList"
+          ],
+          "articleIds": [],
+          "links": 10,
+          "sitemaps": []
+        },
+        {
+          "path": "/tools/home-buying-budget-calculator",
+          "status": 200,
+          "location": null,
+          "xRobots": null,
+          "content": "text/html; charset=utf-8",
+          "canonical": [
+            "https://www.finmaphub.com/tools/home-buying-budget-calculator"
+          ],
+          "hreflang": [
+            {
+              "lang": "ko",
+              "href": "https://www.finmaphub.com/tools/home-buying-budget-calculator"
+            },
+            {
+              "lang": "en",
+              "href": "https://www.finmaphub.com/en/tools/home-buying-budget-calculator"
+            }
+          ],
+          "robots": [],
+          "h1": 1,
+          "title": "아파트 구매 계산기 - 보유 현금·부대비용 포함 구매 예산 | FinMap",
+          "description": true,
+          "invalidJsonld": 0,
+          "types": [
+            "WebApplication",
+            "BreadcrumbList"
+          ],
+          "articleIds": [],
+          "links": 9,
+          "sitemaps": []
+        },
+        {
+          "path": "/tools/mortgage-loan-calculator",
+          "status": 200,
+          "location": null,
+          "xRobots": null,
+          "content": "text/html; charset=utf-8",
+          "canonical": [
+            "https://www.finmaphub.com/tools/mortgage-loan-calculator"
+          ],
+          "hreflang": [
+            {
+              "lang": "ko",
+              "href": "https://www.finmaphub.com/tools/mortgage-loan-calculator"
+            },
+            {
+              "lang": "en",
+              "href": "https://www.finmaphub.com/en/tools/mortgage-loan-calculator"
+            }
+          ],
+          "robots": [],
+          "h1": 1,
+          "title": "주담대 원리금 계산기 - 아파트 담보대출 월상환액 계산 | FinMap",
+          "description": true,
+          "invalidJsonld": 0,
+          "types": [
+            "WebApplication",
+            "BreadcrumbList",
+            "FAQPage"
+          ],
+          "articleIds": [],
+          "links": 4,
+          "sitemaps": []
+        },
+        {
+          "path": "/en/posts/investingInfo/tnx-basics",
+          "status": 200,
+          "location": null,
+          "xRobots": null,
+          "content": "text/html; charset=utf-8",
+          "canonical": [
+            "https://www.finmaphub.com/en/posts/investingInfo/tnx-basics"
+          ],
+          "hreflang": [
+            {
+              "lang": "ko",
+              "href": "https://www.finmaphub.com/posts/investingInfo/tnx-basics"
+            },
+            {
+              "lang": "en",
+              "href": "https://www.finmaphub.com/en/posts/investingInfo/tnx-basics"
+            }
+          ],
+          "robots": [],
+          "h1": 1,
+          "title": "10-Year Treasury Yield (TNX): How It Moves Stocks, FX, and Korea | FinMap",
+          "description": true,
+          "invalidJsonld": 0,
+          "types": [
+            "BlogPosting",
+            "BreadcrumbList",
+            "Article",
+            "FAQPage"
+          ],
+          "articleIds": [
+            "https://www.finmaphub.com/en/posts/investingInfo/tnx-basics",
+            null
+          ],
+          "links": 32,
+          "sitemaps": []
+        },
+        {
+          "path": "/posts/investingInfo/tnx-basics",
+          "status": 200,
+          "location": null,
+          "xRobots": null,
+          "content": "text/html; charset=utf-8",
+          "canonical": [
+            "https://www.finmaphub.com/posts/investingInfo/tnx-basics"
+          ],
+          "hreflang": [
+            {
+              "lang": "ko",
+              "href": "https://www.finmaphub.com/posts/investingInfo/tnx-basics"
+            },
+            {
+              "lang": "en",
+              "href": "https://www.finmaphub.com/en/posts/investingInfo/tnx-basics"
+            }
+          ],
+          "robots": [],
+          "h1": 1,
+          "title": "TNX(미국 10년물 국채금리) 완전 이해: 주식·환율·채권을 움직이는 ‘기준 금리’ | FinMap",
+          "description": true,
+          "invalidJsonld": 0,
+          "types": [
+            "BlogPosting",
+            "BreadcrumbList",
+            "FAQPage"
+          ],
+          "articleIds": [
+            "https://www.finmaphub.com/posts/investingInfo/tnx-basics"
+          ],
+          "links": 22,
+          "sitemaps": []
+        },
+        {
+          "path": "/en/posts/investingInfo/indicator-marketinfo",
+          "status": 200,
+          "location": null,
+          "xRobots": null,
+          "content": "text/html; charset=utf-8",
+          "canonical": [
+            "https://www.finmaphub.com/en/posts/investingInfo/indicator-marketinfo"
+          ],
+          "hreflang": [
+            {
+              "lang": "ko",
+              "href": "https://www.finmaphub.com/posts/investingInfo/indicator-marketinfo"
+            },
+            {
+              "lang": "en",
+              "href": "https://www.finmaphub.com/en/posts/investingInfo/indicator-marketinfo"
+            }
+          ],
+          "robots": [],
+          "h1": 1,
+          "title": "Global Market Forces That Influence the KOSPI: A Complete Overview | FinMap",
+          "description": true,
+          "invalidJsonld": 0,
+          "types": [
+            "BlogPosting",
+            "BreadcrumbList",
+            "Article"
+          ],
+          "articleIds": [
+            "https://www.finmaphub.com/en/posts/investingInfo/indicator-marketinfo",
+            null
+          ],
+          "links": 29,
+          "sitemaps": []
+        },
+        {
+          "path": "/posts/economicInfo/inflation-basics",
+          "status": 200,
+          "location": null,
+          "xRobots": null,
+          "content": "text/html; charset=utf-8",
+          "canonical": [
+            "https://www.finmaphub.com/posts/economicInfo/inflation-basics"
+          ],
+          "hreflang": [
+            {
+              "lang": "ko",
+              "href": "https://www.finmaphub.com/posts/economicInfo/inflation-basics"
+            },
+            {
+              "lang": "en",
+              "href": "https://www.finmaphub.com/en/posts/economicInfo/inflation-basics"
+            }
+          ],
+          "robots": [],
+          "h1": 1,
+          "title": "물가와 금리 기본 구조: 장기 투자자가 봐야 할 인플레이션 흐름 | FinMap",
+          "description": true,
+          "invalidJsonld": 0,
+          "types": [
+            "BlogPosting",
+            "BreadcrumbList"
+          ],
+          "articleIds": [
+            "https://www.finmaphub.com/posts/economicInfo/inflation-basics"
+          ],
+          "links": 11,
+          "sitemaps": []
+        },
+        {
+          "path": "/market/indices",
+          "status": 200,
+          "location": null,
+          "xRobots": null,
+          "content": "text/html; charset=utf-8",
+          "canonical": [
+            "https://www.finmaphub.com/market/indices"
+          ],
+          "hreflang": [
+            {
+              "lang": "ko",
+              "href": "https://www.finmaphub.com/market/indices"
+            },
+            {
+              "lang": "en",
+              "href": "https://www.finmaphub.com/en/market/indices"
+            }
+          ],
+          "robots": [],
+          "h1": 1,
+          "title": "KOSPI 등급 기반 시장정보 대시보드 | FinMap",
+          "description": true,
+          "invalidJsonld": 0,
+          "types": [],
+          "articleIds": [],
+          "links": 1,
+          "sitemaps": []
+        },
+        {
+          "path": "/category/economicInfo",
+          "status": 200,
+          "location": null,
+          "xRobots": null,
+          "content": "text/html; charset=utf-8",
+          "canonical": [
+            "https://www.finmaphub.com/category/economicInfo"
+          ],
+          "hreflang": [
+            {
+              "lang": "ko",
+              "href": "https://www.finmaphub.com/category/economicInfo"
+            },
+            {
+              "lang": "en",
+              "href": "https://www.finmaphub.com/en/category/economicInfo"
+            }
+          ],
+          "robots": [],
+          "h1": 1,
+          "title": "경제정보 카테고리 | FinMap",
+          "description": true,
+          "invalidJsonld": 0,
+          "types": [],
+          "articleIds": [],
+          "links": 21,
+          "sitemaps": []
+        },
+        {
+          "path": "/category/personalFinance",
+          "status": 200,
+          "location": null,
+          "xRobots": null,
+          "content": "text/html; charset=utf-8",
+          "canonical": [
+            "https://www.finmaphub.com/category/personalFinance"
+          ],
+          "hreflang": [
+            {
+              "lang": "ko",
+              "href": "https://www.finmaphub.com/category/personalFinance"
+            },
+            {
+              "lang": "en",
+              "href": "https://www.finmaphub.com/en/category/personalFinance"
+            }
+          ],
+          "robots": [],
+          "h1": 1,
+          "title": "재테크 카테고리 | FinMap",
+          "description": true,
+          "invalidJsonld": 0,
+          "types": [],
+          "articleIds": [],
+          "links": 46,
+          "sitemaps": []
+        },
+        {
+          "path": "/sitemap-pages",
+          "status": 200,
+          "location": null,
+          "xRobots": null,
+          "content": "text/html; charset=utf-8",
+          "canonical": [
+            "https://www.finmaphub.com/sitemap-pages"
+          ],
+          "hreflang": [
+            {
+              "lang": "ko",
+              "href": "https://www.finmaphub.com/sitemap-pages"
+            },
+            {
+              "lang": "en",
+              "href": "https://www.finmaphub.com/en/sitemap-pages"
+            }
+          ],
+          "robots": [],
+          "h1": 1,
+          "title": "FinMap 사이트맵 | FinMap",
+          "description": true,
+          "invalidJsonld": 0,
+          "types": [],
+          "articleIds": [],
+          "links": 91,
+          "sitemaps": []
+        },
+        {
+          "path": "/disclaimer",
+          "status": 200,
+          "location": null,
+          "xRobots": null,
+          "content": "text/html; charset=utf-8",
+          "canonical": [
+            "https://www.finmaphub.com/disclaimer"
+          ],
+          "hreflang": [
+            {
+              "lang": "ko",
+              "href": "https://www.finmaphub.com/disclaimer"
+            },
+            {
+              "lang": "en",
+              "href": "https://www.finmaphub.com/en/disclaimer"
+            }
+          ],
+          "robots": [],
+          "h1": 1,
+          "title": "투자 정보 면책 고지 | FinMap",
+          "description": true,
+          "invalidJsonld": 0,
+          "types": [],
+          "articleIds": [],
+          "links": 1,
+          "sitemaps": []
+        },
+        {
+          "path": "/privacy",
+          "status": 200,
+          "location": null,
+          "xRobots": null,
+          "content": "text/html; charset=utf-8",
+          "canonical": [
+            "https://www.finmaphub.com/privacy"
+          ],
+          "hreflang": [
+            {
+              "lang": "ko",
+              "href": "https://www.finmaphub.com/privacy"
+            },
+            {
+              "lang": "en",
+              "href": "https://www.finmaphub.com/en/privacy"
+            }
+          ],
+          "robots": [],
+          "h1": 1,
+          "title": "개인정보처리방침 | FinMap",
+          "description": true,
+          "invalidJsonld": 0,
+          "types": [],
+          "articleIds": [],
+          "links": 1,
+          "sitemaps": []
+        },
+        {
+          "path": "/en/tools/compound-interest",
+          "status": 200,
+          "location": null,
+          "xRobots": null,
+          "content": "text/html; charset=utf-8",
+          "canonical": [
+            "https://www.finmaphub.com/en/tools/compound-interest"
+          ],
+          "hreflang": [
+            {
+              "lang": "ko",
+              "href": "https://www.finmaphub.com/tools/compound-interest"
+            },
+            {
+              "lang": "en",
+              "href": "https://www.finmaphub.com/en/tools/compound-interest"
+            }
+          ],
+          "robots": [],
+          "h1": 1,
+          "title": "Compound Interest Calculator: Future Value, Monthly Contributions & Taxes | FinMap",
+          "description": true,
+          "invalidJsonld": 0,
+          "types": [
+            "FAQPage",
+            "HowTo",
+            "BreadcrumbList",
+            "SoftwareApplication"
+          ],
+          "articleIds": [],
+          "links": 16,
+          "sitemaps": []
+        },
+        {
+          "path": "/category/economicinfo",
+          "status": 301,
+          "location": "/category/economicInfo",
+          "xRobots": null,
+          "content": "",
+          "sitemaps": []
+        }
+      ]
+    },
+    "httpRepeat": {
+      "checkedAt": "2026-12-12T13:33:57.766Z",
+      "rows": [
+        {
+          "path": "/sitemap.xml",
+          "status": 200,
+          "headers": {
+            "server": "cloudflare",
+            "content-type": "application/xml",
+            "cf-ray": "a68d1a818abc0892-HKG",
+            "cf-cache-status": "DYNAMIC"
+          },
+          "isXml": true,
+          "locCount": 1
+        },
+        {
+          "path": "/sitemap-ko.xml",
+          "status": 200,
+          "headers": {
+            "server": "cloudflare",
+            "content-type": "application/xml",
+            "cf-ray": "a68d1a83ea9d0892-HKG",
+            "cf-cache-status": "DYNAMIC"
+          },
+          "isXml": true,
+          "locCount": 121
+        },
+        {
+          "path": "/sitemap-0.xml",
+          "status": 200,
+          "headers": {
+            "server": "cloudflare",
+            "content-type": "application/xml",
+            "cf-ray": "a68d1a85883e0892-HKG",
+            "cf-cache-status": "DYNAMIC"
+          },
+          "isXml": true,
+          "locCount": 228
+        },
+        {
+          "path": "/sitemap-en.xml",
+          "status": 200,
+          "headers": {
+            "server": "cloudflare",
+            "content-type": "application/xml",
+            "cf-ray": "a68d1a875e2b0892-HKG",
+            "cf-cache-status": "DYNAMIC"
+          },
+          "isXml": true,
+          "locCount": 107
+        },
+        {
+          "path": "/en/sitemap.xml",
+          "status": 200,
+          "headers": {
+            "server": "cloudflare",
+            "content-type": "application/xml",
+            "cf-ray": "a68d1a891b390892-HKG",
+            "cf-cache-status": "DYNAMIC"
+          },
+          "isXml": true,
+          "locCount": 107
+        },
+        {
+          "path": "/robots.txt",
+          "status": 200,
+          "headers": {
+            "server": "cloudflare",
+            "content-type": "text/plain; charset=UTF-8",
+            "cf-ray": "a68d1a8aa90f0892-HKG",
+            "cf-cache-status": "MISS"
+          }
+        },
+        {
+          "path": "/sitemap-pages",
+          "status": 200,
+          "headers": {
+            "server": "cloudflare",
+            "content-type": "text/html; charset=utf-8",
+            "cf-ray": "a68d1a8cb8450892-HKG",
+            "cf-cache-status": "DYNAMIC"
+          },
+          "canonical": [
+            "https://www.finmaphub.com/sitemap-pages"
+          ],
+          "hreflang": [
+            {
+              "lang": "ko",
+              "href": "https://www.finmaphub.com/sitemap-pages"
+            },
+            {
+              "lang": "en",
+              "href": "https://www.finmaphub.com/en/sitemap-pages"
+            }
+          ],
+          "robots": []
+        },
+        {
+          "path": "/en",
+          "status": 200,
+          "headers": {
+            "server": "cloudflare",
+            "content-type": "text/html; charset=utf-8",
+            "cf-ray": "a68d1a8edf200892-HKG",
+            "cf-cache-status": "DYNAMIC"
+          },
+          "canonical": [
+            "https://www.finmaphub.com/en"
+          ],
+          "hreflang": [
+            {
+              "lang": "ko",
+              "href": "https://www.finmaphub.com/"
+            },
+            {
+              "lang": "en",
+              "href": "https://www.finmaphub.com/en"
+            },
+            {
+              "lang": "x-default",
+              "href": "https://www.finmaphub.com/"
+            }
+          ],
+          "robots": []
+        },
+        {
+          "path": "/en/posts/economicInfo/inflation-basics",
+          "status": 200,
+          "headers": {
+            "server": "cloudflare",
+            "content-type": "text/html; charset=utf-8",
+            "cf-ray": "a68d1a90bddf0892-HKG",
+            "cf-cache-status": "DYNAMIC"
+          },
+          "canonical": [
+            "https://www.finmaphub.com/en/posts/economicInfo/inflation-basics"
+          ],
+          "hreflang": [
+            {
+              "lang": "ko",
+              "href": "https://www.finmaphub.com/posts/economicInfo/inflation-basics"
+            },
+            {
+              "lang": "en",
+              "href": "https://www.finmaphub.com/en/posts/economicInfo/inflation-basics"
+            }
+          ],
+          "robots": []
+        },
+        {
+          "path": "/posts/investingInfo/indicator-marketinfo",
+          "status": 200,
+          "headers": {
+            "server": "cloudflare",
+            "content-type": "text/html; charset=utf-8",
+            "cf-ray": "a68d1a92ac0e0892-HKG",
+            "cf-cache-status": "DYNAMIC"
+          },
+          "canonical": [
+            "https://www.finmaphub.com/posts/investingInfo/indicator-marketinfo"
+          ],
+          "hreflang": [
+            {
+              "lang": "ko",
+              "href": "https://www.finmaphub.com/posts/investingInfo/indicator-marketinfo"
+            },
+            {
+              "lang": "en",
+              "href": "https://www.finmaphub.com/en/posts/investingInfo/indicator-marketinfo"
+            }
+          ],
+          "robots": []
+        }
+      ]
+    },
+    "localAndHistorical": {
+      "maps": [
+        {
+          "name": "sitemap.xml",
+          "type": "index",
+          "count": 1,
+          "dupes": 0,
+          "children": [
+            "https://www.finmaphub.com/sitemap-0.xml"
+          ],
+          "apt": 0,
+          "wanted": []
+        },
+        {
+          "name": "sitemap-0.xml",
+          "type": "urlset",
+          "count": 228,
+          "dupes": 0,
+          "apt": 0,
+          "wanted": [
+            "/tools/compound-interest",
+            "/tools/dsr-ltv-calculator",
+            "/tools/home-buying-budget-calculator",
+            "/market/indices",
+            "/en/posts/investingInfo/tnx-basics"
+          ]
+        },
+        {
+          "name": "sitemap-ko.xml",
+          "type": "urlset",
+          "count": 121,
+          "dupes": 0,
+          "apt": 0,
+          "wanted": [
+            "/tools/compound-interest",
+            "/tools/dsr-ltv-calculator",
+            "/tools/home-buying-budget-calculator",
+            "/market/indices"
+          ]
+        },
+        {
+          "name": "sitemap-en.xml",
+          "type": "urlset",
+          "count": 107,
+          "dupes": 0,
+          "apt": 0,
+          "wanted": [
+            "/en/posts/investingInfo/tnx-basics"
+          ]
+        },
+        {
+          "name": "en/sitemap.xml",
+          "type": "urlset",
+          "count": 107,
+          "dupes": 0,
+          "apt": 0,
+          "wanted": [
+            "/en/posts/investingInfo/tnx-basics"
+          ]
+        }
+      ],
+      "old": [
+        {
+          "path": "/robots.txt",
+          "status": 200,
+          "checkedAt": "2026-11-04T15:42:07.140Z",
+          "contentType": "text/plain; charset=UTF-8"
+        },
+        {
+          "path": "/sitemap.xml",
+          "status": 200,
+          "checkedAt": "2026-11-04T15:42:07.853Z",
+          "contentType": "application/xml"
+        },
+        {
+          "path": "/sitemap-0.xml",
+          "status": 200,
+          "checkedAt": "2026-11-04T15:42:08.490Z",
+          "contentType": "application/xml"
+        },
+        {
+          "path": "/sitemap-ko.xml",
+          "status": 200,
+          "checkedAt": "2026-11-04T15:42:09.125Z",
+          "contentType": "application/xml"
+        },
+        {
+          "path": "/sitemap-en.xml",
+          "status": 200,
+          "checkedAt": "2026-11-04T15:42:09.766Z",
+          "contentType": "application/xml"
+        }
+      ],
+      "history": "",
+      "recordKeys": [
+        "experiment",
+        "mode",
+        "preparedOnKst",
+        "sourceUrl",
+        "destinationUrl",
+        "anchorText",
+        "anchorTextReference",
+        "baseCommit",
+        "patchCommit",
+        "patchSha256",
+        "actualDeploymentAtKst",
+        "sourcePreDeploymentIndex",
+        "destinationPreDeploymentIndex",
+        "preDeploymentSearchMetrics",
+        "googleExactProperty",
+        "naverDeviceFilter",
+        "sourceRecrawledAt",
+        "destinationRecrawledAt",
+        "followups",
+        "deploymentStatus",
+        "secondCandidate",
+        "prohibitedActionsPerformed"
+      ]
+    },
+    "gscSitemaps": [
+      {
+        "path": "https://www.finmaphub.com/en/sitemap.xml",
+        "isPending": false,
+        "isSitemapsIndex": false,
+        "lastDownloaded": "2026-12-12T11:06:10.162Z",
+        "lastSubmitted": "2026-06-26T01:49:35.421Z",
+        "errors": "0",
+        "warnings": "0"
+      },
+      {
+        "path": "https://www.finmaphub.com/sitemap.xml",
+        "isPending": false,
+        "isSitemapsIndex": true,
+        "lastDownloaded": "2026-12-07T15:07:54.087Z",
+        "lastSubmitted": "2026-06-26T01:48:51.423Z",
+        "errors": "0",
+        "warnings": "0"
+      }
+    ],
+    "gscUrlInspection": [
+      {
+        "path": "/tools/compound-interest",
+        "verdict": "PASS",
+        "coverageState": "Submitted and indexed",
+        "robotsTxtState": "ALLOWED",
+        "indexingState": "INDEXING_ALLOWED",
+        "pageFetchState": "SUCCESSFUL",
+        "lastCrawlTime": "2026-12-12T04:21:28Z",
+        "googleCanonical": "https://www.finmaphub.com/tools/compound-interest",
+        "userCanonical": "https://www.finmaphub.com/tools/compound-interest",
+        "sitemap": []
+      },
+      {
+        "path": "/tools/dsr-ltv-calculator",
+        "verdict": "NEUTRAL",
+        "coverageState": "Crawled - currently not indexed",
+        "robotsTxtState": "ALLOWED",
+        "indexingState": "INDEXING_ALLOWED",
+        "pageFetchState": "SUCCESSFUL",
+        "lastCrawlTime": "2026-06-04T14:23:33Z",
+        "googleCanonical": "https://www.finmaphub.com/tools/dsr-ltv-calculator",
+        "userCanonical": "https://www.finmaphub.com/tools/dsr-ltv-calculator",
+        "sitemap": [
+          "https://www.finmaphub.com/sitemap.xml"
+        ]
+      },
+      {
+        "path": "/tools/home-buying-budget-calculator",
+        "verdict": "NEUTRAL",
+        "coverageState": "URL is unknown to Google",
+        "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+        "indexingState": "INDEXING_STATE_UNSPECIFIED",
+        "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+        "lastCrawlTime": null,
+        "googleCanonical": null,
+        "userCanonical": null,
+        "sitemap": []
+      },
+      {
+        "path": "/market/indices",
+        "verdict": "NEUTRAL",
+        "coverageState": "Crawled - currently not indexed",
+        "robotsTxtState": "ALLOWED",
+        "indexingState": "INDEXING_ALLOWED",
+        "pageFetchState": "SUCCESSFUL",
+        "lastCrawlTime": "2026-09-24T17:47:59Z",
+        "googleCanonical": "https://www.finmaphub.com/market/indices",
+        "userCanonical": "https://www.finmaphub.com/market/indices",
+        "sitemap": [
+          "https://www.finmaphub.com/sitemap.xml"
+        ]
+      },
+      {
+        "path": "/en/posts/investingInfo/tnx-basics",
+        "verdict": "PASS",
+        "coverageState": "Submitted and indexed",
+        "robotsTxtState": "ALLOWED",
+        "indexingState": "INDEXING_ALLOWED",
+        "pageFetchState": "SUCCESSFUL",
+        "lastCrawlTime": "2026-11-29T23:33:04Z",
+        "googleCanonical": "https://www.finmaphub.com/en/posts/investingInfo/tnx-basics",
+        "userCanonical": "https://www.finmaphub.com/en/posts/investingInfo/tnx-basics",
+        "sitemap": [
+          "https://www.finmaphub.com/sitemap.xml"
+        ]
+      }
+    ],
+    "gscCheckedAt": "2026-12-12T13:34:25.232Z",
+    "classification": {
+      "intermittentXml502": "DIRECT_TECHNICAL_EVIDENCE_CURRENT_OBSERVATION_RECOVERED",
+      "duplicateArticleEntities": "DIRECT_TECHNICAL_EVIDENCE_CURRENT_SOURCE_AND_LIVE",
+      "currentIndexGaps": "DIRECT_TECHNICAL_EVIDENCE_CURRENT_GOOGLE_STATE",
+      "septemberSitewideTechnicalFailure": "NO_EVIDENCE",
+      "indexCoverageAndCrawlStatsHistory": "MANUAL_EXPORT_REQUIRED"
+    }
+  },
+  "timeline": [
+    {
+      "window": "2026-09-01~14",
+      "commits": [
+        "d8037a4",
+        "ed06d22"
+      ],
+      "changes": "Compound/CAGR/DCA and related posts/links",
+      "classification": "TEMPORAL_CORRELATION_ONLY",
+      "deploymentTime": "DEPLOYMENT_TIME_NOT_VERIFIED"
+    },
+    {
+      "window": "2026-09-15~16",
+      "commits": [
+        "4e9f987",
+        "6e73e1d",
+        "4012d8f"
+      ],
+      "changes": "DSR/Home buying intent split, Compound/real-estate and Goal/FIRE updates",
+      "classification": "TEMPORAL_CORRELATION_ONLY",
+      "deploymentTime": "DEPLOYMENT_TIME_NOT_VERIFIED"
+    },
+    {
+      "window": "2026-09-17~18",
+      "commits": [
+        "ce2d81b"
+      ],
+      "changes": "KO query ownership, internal links, schema/hreflang cleanup and static sitemaps",
+      "classification": "TEMPORAL_CORRELATION_ONLY",
+      "deploymentTime": "DEPLOYMENT_TIME_NOT_VERIFIED"
+    },
+    {
+      "window": "2026-09-19~30",
+      "commits": [],
+      "changes": "No commit located in the investigated Git history",
+      "classification": "NO_EVIDENCE",
+      "deploymentTime": "DEPLOYMENT_TIME_NOT_VERIFIED"
+    }
+  ],
+  "hypotheses": [
+    {
+      "id": "H1",
+      "hypothesis": "site: 검색이 9월 기준선을 높였다",
+      "observed": "9월 120/322 property 노출. 급증 4일에 동일 검색어 56회, 전체 공개 site: 58회. 9/17은 30/31. 9/19~30 공개 site: 행 미반환.",
+      "counterEvidence": "9/18 site: 12/67, 네 급증일 제외 후에도 -82.8%. 익명·미반환 영역의 구성 미확인.",
+      "explains": "급증일 일부와 월간 기준선 상승",
+      "doesNotExplain": "9월 급감 전체 및 비공개 영역",
+      "confidence": "HIGH",
+      "needed": "동일 속성/필터의 일별 UI와 익명화 한계 안의 비교",
+      "conclusion": "SUPPORTED_PARTIAL_EXPLANATION"
+    },
+    {
+      "id": "H2",
+      "hypothesis": "9/19 이후 일반 금융 검색 노출도 감소했다",
+      "observed": "공개 일반 금융 후보 9/10/11월 2/2/미반환. 조회된 9/18과 9/19~30에 각각 1회.",
+      "counterEvidence": "월 전체에서 분류되지 않는 노출 174/22/56. 동일 길이·키워드 고정 비교 부족.",
+      "explains": "공개 행 규모가 낮다는 점",
+      "doesNotExplain": "일반 금융 전체의 감소 여부와 변화점",
+      "confidence": "INSUFFICIENT",
+      "needed": "고정 키워드·기간·기기/국가의 UI 또는 API date-query 및 page-query",
+      "conclusion": "ROOT_CAUSE_NOT_ESTABLISHED"
+    },
+    {
+      "id": "H3",
+      "hypothesis": "주요 계산기 검색 가시성이 낮아졌다",
+      "observed": "복리 47→3→4, FIRE 35→4→3, 목표 32→8→12. 9/18 각 페이지 8회 중 site: 공개 4회.",
+      "counterEvidence": "9/19~30 목표 1회 외 표본 계산기 일부 행 부재. GSC 페이지 집계이며 일반 검색 전용 감소는 분리 불가.",
+      "explains": "페이지 단위 관측 감소와 Goal의 이후 개선",
+      "doesNotExplain": "일반 금융 쿼리 순위 하락인지 여부",
+      "confidence": "HIGH",
+      "needed": "같은 기간의 대상 URL별 쿼리 및 Google canonical/색인 이력",
+      "conclusion": "OBSERVED_PAGE_VISIBILITY_DECLINE"
+    },
+    {
+      "id": "H4",
+      "hypothesis": "영문 TNX 위치 믹스가 전체 성과를 왜곡했다",
+      "observed": "영문 TNX 75→23→46, 평균 위치 36.99→58.22→70.72. 페이지 집계에서 제외한 평균 10.12/14.64/6.83, 포함 11.40/20.47/16.90.",
+      "counterEvidence": "property 평균 위치와 페이지 평균은 다르고, TNX 공개 검색어와 특정 URL은 일부 날짜/대상에서만 직접 연결.",
+      "explains": "페이지 합계의 평균 위치가 달라지는 구성 효과",
+      "doesNotExplain": "사이트 전체 노출 감소나 property 평균 위치 악화의 원인 기여",
+      "confidence": "MEDIUM",
+      "needed": "동일 페이지·쿼리·국가·기기 표본 비교",
+      "conclusion": "PAGE_MIX_EFFECT_ONLY"
+    },
+    {
+      "id": "H5",
+      "hypothesis": "9월 SEO 변경에서 기술 결함이 발생했다",
+      "observed": "9/15~17 계산기·KO 작업과 시간상 근접. 12월 영문 포스트 2개의 Article 중복 및 간헐적 XML 502 확인.",
+      "counterEvidence": "운영 배포일 미확인. 9월 변화 구간에서 광범위 차단·오류·canonical 변경의 직접 기록 없음. 502는 재확인 200.",
+      "explains": "우선 확인할 시점과 기술 후보",
+      "doesNotExplain": "9월 하락의 인과관계",
+      "confidence": "LOW",
+      "needed": "배포 및 Googlebot 로그와 9월 색인/크롤링 변화",
+      "conclusion": "ROOT_CAUSE_NOT_ESTABLISHED"
+    },
+    {
+      "id": "H6",
+      "hypothesis": "Google 색인 상태에 문제가 있다",
+      "observed": "현재 5개 Inspection 중 DSR과 시장은 크롤링됨·현재 미색인, 구매예산은 URL 미인지. 복리·영문 TNX 색인.",
+      "counterEvidence": "표본 5개이며 현재 기록. DSR 마지막 크롤 6/4 UTC, 9월 시작 증거 없음. 미인지 URL은 9~11월 미등재.",
+      "explains": "현재 일부 주요 URL의 노출 제약",
+      "doesNotExplain": "당시 사이트 전체 색인 장애와 하락 발생일",
+      "confidence": "HIGH",
+      "needed": "페이지 색인 사유 시계열, 9월의 스냅샷·크롤링 로그",
+      "conclusion": "CURRENT_URL_INDEX_GAPS_CONFIRMED_HISTORICAL_CAUSE_OPEN"
+    },
+    {
+      "id": "H7",
+      "hypothesis": "현재 기술은 대체로 정상이나 핵심 쿼리 경쟁력이 부족하다",
+      "observed": "표본 공개 HTML·canonical·robots 대체로 정상, 공개 금융 후보 매우 적음.",
+      "counterEvidence": "현재 일부 실제 색인 공백과 중복 마크업 존재. 쿼리×URL 및 경쟁 SERP 불충분.",
+      "explains": "일반 산업 키워드에서 노출이 적을 가능성",
+      "doesNotExplain": "경쟁이 주원인인지, 9월 19일 경계를 설명하는지",
+      "confidence": "INSUFFICIENT",
+      "needed": "고정 금융 의도·국가·기기의 실측 URL 관계와 비교 SERP",
+      "conclusion": "ROOT_CAUSE_NOT_ESTABLISHED"
+    }
+  ],
+  "officialReferences": [
+    "https://developers.google.com/webmaster-tools/v1/searchanalytics/query",
+    "https://developers.google.com/webmaster-tools/v1/how-tos/all-your-data",
+    "https://developers.google.com/search/blog/2022/10/performance-data-deep-dive",
+    "https://developers.google.com/webmaster-tools/v1/urlInspection.index/inspect"
+  ],
+  "snapshots": [
+    {
+      "id": "282e94153a1fe561cd8a549d1b2bcd7d670171344b51a37e27c04d74397f8084",
+      "scope": {
+        "engine": "gsc",
+        "property": "https://www.finmaphub.com/",
+        "start": "2026-09-01",
+        "end": "2026-09-30",
+        "searchType": "web",
+        "filters": {},
+        "source": "LIVE_API",
+        "purpose": "monthly"
+      },
+      "validation": "COLLECTED",
+      "finality": {
+        "daily": "final",
+        "pages": "final",
+        "queries": "final",
+        "countries": "final",
+        "devices": "final"
+      },
+      "hashes": {
+        "daily": "cbe55df0483f1da886d1488da62080fa51bf03493c43c67679246bc519893a9c",
+        "pages": "05f38ac684789540e3d5d0dadcfebbc0cf4397f86cfdb76e1d839e17e3abcd00",
+        "queries": "0e75ce7a7ed015317270e099f4e26b10656f07ece888ff66240fe630ba0458af",
+        "countries": "ce16b4fa98e25644ed6dbb945320c9cc8b07501ca7e73a153f114dc64e18dec9",
+        "devices": "5a2ff82ba93ff27fa153a986be783a782a829ad91550746710bba85b6ee4900e"
+      },
+      "rawArtifactsVerified": 6,
+      "collectionTime": "2026-12-12T12:59:51.388Z",
+      "aggregation": {
+        "daily": "byProperty",
+        "pages": "byPage",
+        "queries": "byProperty",
+        "countries": "byProperty",
+        "devices": "byProperty"
+      }
+    },
+    {
+      "id": "8c779ca600fd18943d6122e3357a9dace658e70d35c2afe18d1aa948f79d92dc",
+      "scope": {
+        "engine": "gsc",
+        "property": "https://www.finmaphub.com/",
+        "start": "2026-10-01",
+        "end": "2026-10-31",
+        "searchType": "web",
+        "filters": {},
+        "source": "LIVE_API",
+        "purpose": "monthly"
+      },
+      "validation": "COLLECTED",
+      "finality": {
+        "daily": "final",
+        "pages": "final",
+        "queries": "final",
+        "countries": "final",
+        "devices": "final"
+      },
+      "hashes": {
+        "daily": "5e99c5c4ba2e002085970aea8cf985fa23a4adb1cfc41ce1eda89c414707855a",
+        "pages": "6e1ec9a1082870af27ed9f5415e699d082fe23c4eec90eb954d006547ffdc029",
+        "queries": "5166eca16dba539836af2cdaae5faf75724f16d35c229c80d9d10595c8524218",
+        "countries": "765bfc63d05b42e4230c7c10410a601c507cc4c441140b17a214e82a5c426943",
+        "devices": "bae3f61d74ed70ca790bb3867a93af7ec7916b58cd074a9adec39f1438ac4de9"
+      },
+      "rawArtifactsVerified": 6,
+      "collectionTime": "2026-12-12T12:59:59.209Z",
+      "aggregation": {
+        "daily": "byProperty",
+        "pages": "byPage",
+        "queries": "byProperty",
+        "countries": "byProperty",
+        "devices": "byProperty"
+      }
+    },
+    {
+      "id": "ba9bd566a47c6ca9212e3351dc818a10b392a4c5d1bb4e5333fdf4dce1b5b10c",
+      "scope": {
+        "engine": "gsc",
+        "property": "https://www.finmaphub.com/",
+        "start": "2026-11-01",
+        "end": "2026-11-30",
+        "searchType": "web",
+        "filters": {},
+        "source": "LIVE_API",
+        "purpose": "monthly"
+      },
+      "validation": "COLLECTED",
+      "finality": {
+        "daily": "final",
+        "pages": "final",
+        "queries": "final",
+        "countries": "final",
+        "devices": "final"
+      },
+      "hashes": {
+        "daily": "5226a97aa225936db20b60d8f6ae697d632762be23ab641f0fd0d4187256617b",
+        "pages": "f22867fde8842514340b98d99ed31ca31e67f6a11e1f7992b45cdba1f0206c6a",
+        "queries": "8e132f661ee104800261aa527a960fe705df3afce4e418d1dde8331274048cf0",
+        "countries": "0f5340332c7f5fd9aa11bd8282c293a20a89b07e8a6ada3755fe1fafca97d39a",
+        "devices": "fb9df8bf1e752ac0e9e4b6a087ab8e67062782eca0dbe1d3aeb3e855ae1d4bb2"
+      },
+      "rawArtifactsVerified": 6,
+      "collectionTime": "2026-12-12T12:51:36.946Z",
+      "aggregation": {
+        "daily": "byProperty",
+        "pages": "byPage",
+        "queries": "byProperty",
+        "countries": "byProperty",
+        "devices": "byProperty"
+      }
+    }
+  ],
+  "excludedSnapshots": [
+    {
+      "id": "6763c895a1096e6e94fa8c3ac8cbceb05906684ca0c1559199bd6bbe7da2d59d",
+      "scope": {
+        "engine": "gsc",
+        "property": "https://www.finmaphub.com/",
+        "start": "2026-11-01",
+        "end": "2026-11-07",
+        "searchType": "web",
+        "filters": {},
+        "source": "LIVE_API",
+        "purpose": "live-test"
+      },
+      "reason": "OVERLAPPING_PROBE"
+    }
+  ],
+  "baseline": {
+    "protected": {
+      "path": "reports/seo-recovery-2026-11-04/phase2-analysis/runs/20261104T144807899Z-92a334/protected-url-registry-expanded.csv",
+      "size": 42,
+      "sha256": "4ed2068c83232b2e8055e355d225aa23df435dc7f1ec0f0202b5dd8d95661fa8"
+    },
+    "ownership": {
+      "path": "reports/naver-ko-final-monitoring-baseline-2026-09-17.json",
+      "size": 80,
+      "sha256": "8070f0b4ce4c9720c9ab0af7f09658d6fb3b45abebb912f1ce89302fa74e5e1a",
+      "counts": {
+        "CLEAR": 79,
+        "REVIEW": 1
+      }
+    }
+  },
+  "monthly": [
+    {
+      "month": "2026-09",
+      "id": "282e94153a1fe561cd8a549d1b2bcd7d670171344b51a37e27c04d74397f8084",
+      "property": {
+        "rows": 30,
+        "clicks": 1,
+        "impressions": 322,
+        "ctr": 0.003106,
+        "position": 12.47205
+      },
+      "queries": {
+        "rows": 10,
+        "clicks": 0,
+        "impressions": 148,
+        "ctr": 0,
+        "position": 25.182432
+      },
+      "pages": {
+        "rows": 60,
+        "clicks": 1,
+        "impressions": 1584,
+        "ctr": 0.000631,
+        "position": 11.395833
+      },
+      "ko": {
+        "rows": 47,
+        "clicks": 1,
+        "impressions": 1334,
+        "ctr": 0.00075,
+        "position": 10.005997
+      },
+      "en": {
+        "rows": 13,
+        "clicks": 0,
+        "impressions": 250,
+        "ctr": 0,
+        "position": 18.812
+      },
+      "pageWithoutEnTnx": {
+        "rows": 59,
+        "clicks": 1,
+        "impressions": 1509,
+        "ctr": 0.000663,
+        "position": 10.123923
+      },
+      "siteExact": {
+        "rows": 1,
+        "clicks": 0,
+        "impressions": 118,
+        "ctr": 0,
+        "position": 11.762712
+      },
+      "datePeak": "2026-09-02"
+    },
+    {
+      "month": "2026-10",
+      "id": "8c779ca600fd18943d6122e3357a9dace658e70d35c2afe18d1aa948f79d92dc",
+      "property": {
+        "rows": 31,
+        "clicks": 2,
+        "impressions": 42,
+        "ctr": 0.047619,
+        "position": 38.166667
+      },
+      "queries": {
+        "rows": 5,
+        "clicks": 0,
+        "impressions": 20,
+        "ctr": 0,
+        "position": 65.2
+      },
+      "pages": {
+        "rows": 52,
+        "clicks": 2,
+        "impressions": 172,
+        "ctr": 0.011628,
+        "position": 20.465116
+      },
+      "ko": {
+        "rows": 40,
+        "clicks": 2,
+        "impressions": 128,
+        "ctr": 0.015625,
+        "position": 14.203125
+      },
+      "en": {
+        "rows": 12,
+        "clicks": 0,
+        "impressions": 44,
+        "ctr": 0,
+        "position": 38.681818
+      },
+      "pageWithoutEnTnx": {
+        "rows": 51,
+        "clicks": 2,
+        "impressions": 149,
+        "ctr": 0.013423,
+        "position": 14.637584
+      },
+      "siteExact": {
+        "rows": 1,
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 8.5
+      },
+      "datePeak": "2026-10-10"
+    },
+    {
+      "month": "2026-11",
+      "id": "ba9bd566a47c6ca9212e3351dc818a10b392a4c5d1bb4e5333fdf4dce1b5b10c",
+      "property": {
+        "rows": 30,
+        "clicks": 1,
+        "impressions": 99,
+        "ctr": 0.010101,
+        "position": 34.969697
+      },
+      "queries": {
+        "rows": 5,
+        "clicks": 0,
+        "impressions": 43,
+        "ctr": 0,
+        "position": 73.325581
+      },
+      "pages": {
+        "rows": 84,
+        "clicks": 1,
+        "impressions": 292,
+        "ctr": 0.003425,
+        "position": 16.89726
+      },
+      "ko": {
+        "rows": 65,
+        "clicks": 1,
+        "impressions": 198,
+        "ctr": 0.005051,
+        "position": 7.131313
+      },
+      "en": {
+        "rows": 19,
+        "clicks": 0,
+        "impressions": 94,
+        "ctr": 0,
+        "position": 37.468085
+      },
+      "pageWithoutEnTnx": {
+        "rows": 83,
+        "clicks": 1,
+        "impressions": 246,
+        "ctr": 0.004065,
+        "position": 6.833333
+      },
+      "siteExact": {
+        "rows": 1,
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 6
+      },
+      "datePeak": "2026-11-06"
+    }
+  ],
+  "windows": [
+    {
+      "name": "09-01~09-14",
+      "rows": 14,
+      "clicks": 0,
+      "impressions": 208,
+      "ctr": 0,
+      "position": 13.596154,
+      "avg": 14.857143,
+      "median": 5.5,
+      "min": 1,
+      "max": 71,
+      "zeroDays": 0,
+      "peakExcludedAvg": 7.083333,
+      "weekend": {
+        "rows": 4,
+        "clicks": 0,
+        "impressions": 37,
+        "ctr": 0,
+        "position": 27.459459
+      },
+      "weekday": {
+        "rows": 10,
+        "clicks": 0,
+        "impressions": 171,
+        "ctr": 0,
+        "position": 10.596491
+      }
+    },
+    {
+      "name": "09-15~09-18",
+      "rows": 4,
+      "clicks": 1,
+      "impressions": 101,
+      "ctr": 0.009901,
+      "position": 7.455446,
+      "avg": 25.25,
+      "median": 16.5,
+      "min": 1,
+      "max": 67,
+      "zeroDays": 0,
+      "peakExcludedAvg": 1.5,
+      "weekend": {
+        "rows": 0,
+        "clicks": null,
+        "impressions": null,
+        "ctr": null,
+        "position": null
+      },
+      "weekday": {
+        "rows": 4,
+        "clicks": 1,
+        "impressions": 101,
+        "ctr": 0.009901,
+        "position": 7.455446
+      }
+    },
+    {
+      "name": "09-19~09-30",
+      "rows": 12,
+      "clicks": 0,
+      "impressions": 13,
+      "ctr": 0,
+      "position": 33.461538,
+      "avg": 1.083333,
+      "median": 1,
+      "min": 0,
+      "max": 3,
+      "zeroDays": 5,
+      "peakExcludedAvg": 1.083333,
+      "weekend": {
+        "rows": 4,
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 39
+      },
+      "weekday": {
+        "rows": 8,
+        "clicks": 0,
+        "impressions": 8,
+        "ctr": 0,
+        "position": 30
+      }
+    },
+    {
+      "name": "10-01~10-31",
+      "rows": 31,
+      "clicks": 2,
+      "impressions": 42,
+      "ctr": 0.047619,
+      "position": 38.166667,
+      "avg": 1.354839,
+      "median": 1,
+      "min": 0,
+      "max": 7,
+      "zeroDays": 11,
+      "peakExcludedAvg": 1.354839,
+      "weekend": {
+        "rows": 9,
+        "clicks": 1,
+        "impressions": 17,
+        "ctr": 0.058824,
+        "position": 37
+      },
+      "weekday": {
+        "rows": 22,
+        "clicks": 1,
+        "impressions": 25,
+        "ctr": 0.04,
+        "position": 38.96
+      }
+    },
+    {
+      "name": "11-01~11-30",
+      "rows": 30,
+      "clicks": 1,
+      "impressions": 99,
+      "ctr": 0.010101,
+      "position": 34.969697,
+      "avg": 3.3,
+      "median": 2,
+      "min": 0,
+      "max": 41,
+      "zeroDays": 6,
+      "peakExcludedAvg": 3.3,
+      "weekend": {
+        "rows": 9,
+        "clicks": 0,
+        "impressions": 27,
+        "ctr": 0,
+        "position": 67.037037
+      },
+      "weekday": {
+        "rows": 21,
+        "clicks": 1,
+        "impressions": 72,
+        "ctr": 0.013889,
+        "position": 22.944444
+      }
+    },
+    {
+      "name": "09-01~09-18",
+      "rows": 18,
+      "clicks": 1,
+      "impressions": 309,
+      "ctr": 0.003236,
+      "position": 11.588997,
+      "avg": 17.166667,
+      "median": 5.5,
+      "min": 1,
+      "max": 71,
+      "zeroDays": 0,
+      "peakExcludedAvg": 6.285714,
+      "weekend": {
+        "rows": 4,
+        "clicks": 0,
+        "impressions": 37,
+        "ctr": 0,
+        "position": 27.459459
+      },
+      "weekday": {
+        "rows": 14,
+        "clicks": 1,
+        "impressions": 272,
+        "ctr": 0.003676,
+        "position": 9.430147
+      }
+    }
+  ],
+  "changePointModels": {
+    "raw": {
+      "n": 30,
+      "noBreakSSE": 10975.866667,
+      "best": {
+        "candidate": "2026-09-19",
+        "sse": 9113.416667
+      },
+      "sep19": {
+        "candidate": "2026-09-19",
+        "rank": 1,
+        "sse": 9113.416667
+      }
+    },
+    "log": {
+      "n": 30,
+      "noBreakSSE": 46.499924,
+      "best": {
+        "candidate": "2026-09-19",
+        "sse": 27.97557
+      },
+      "sep19": {
+        "candidate": "2026-09-19",
+        "rank": 1,
+        "sse": 27.97557
+      }
+    },
+    "trimmed": {
+      "n": 26,
+      "noBreakSSE": 18.764579,
+      "best": {
+        "candidate": "2026-09-15",
+        "sse": 9.787891
+      },
+      "sep19": {
+        "candidate": "2026-09-19",
+        "rank": 5,
+        "sse": 11.057803
+      }
+    },
+    "all90Log": {
+      "n": 91,
+      "noBreakSSE": 87.746157,
+      "best": {
+        "candidate": "2026-09-19",
+        "sse": 59.707899
+      },
+      "sep19": {
+        "candidate": "2026-09-19",
+        "rank": 1,
+        "sse": 59.707899
+      }
+    }
+  },
+  "queryGroups": [
+    {
+      "month": "2026-09",
+      "query_class": "SITE_OPERATOR",
+      "rows": 2,
+      "clicks": 0,
+      "impressions": 120,
+      "ctr": 0,
+      "position": 11.583333,
+      "status": "OBSERVED_PUBLIC_QUERY_ROWS",
+      "aggregation": "byProperty",
+      "snapshot_id": "282e94153a1fe561cd8a549d1b2bcd7d670171344b51a37e27c04d74397f8084"
+    },
+    {
+      "month": "2026-09",
+      "query_class": "BRAND_DOMAIN",
+      "rows": 0,
+      "clicks": null,
+      "impressions": null,
+      "ctr": null,
+      "position": null,
+      "status": "NO_RETURNED_QUERY_ROWS",
+      "aggregation": "byProperty",
+      "snapshot_id": "282e94153a1fe561cd8a549d1b2bcd7d670171344b51a37e27c04d74397f8084"
+    },
+    {
+      "month": "2026-09",
+      "query_class": "TNX_AMBIGUOUS",
+      "rows": 5,
+      "clicks": 0,
+      "impressions": 25,
+      "ctr": 0,
+      "position": 86.36,
+      "status": "OBSERVED_PUBLIC_QUERY_ROWS",
+      "aggregation": "byProperty",
+      "snapshot_id": "282e94153a1fe561cd8a549d1b2bcd7d670171344b51a37e27c04d74397f8084"
+    },
+    {
+      "month": "2026-09",
+      "query_class": "FINANCIAL_KEYWORD_CANDIDATE",
+      "rows": 2,
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 51.5,
+      "status": "OBSERVED_PUBLIC_QUERY_ROWS",
+      "aggregation": "byProperty",
+      "snapshot_id": "282e94153a1fe561cd8a549d1b2bcd7d670171344b51a37e27c04d74397f8084"
+    },
+    {
+      "month": "2026-09",
+      "query_class": "OTHER_RETURNED",
+      "rows": 1,
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 75,
+      "status": "OBSERVED_PUBLIC_QUERY_ROWS",
+      "aggregation": "byProperty",
+      "snapshot_id": "282e94153a1fe561cd8a549d1b2bcd7d670171344b51a37e27c04d74397f8084"
+    },
+    {
+      "month": "2026-09",
+      "query_class": "NOT_RETURNED_OR_UNCLASSIFIABLE",
+      "rows": null,
+      "clicks": 1,
+      "impressions": 174,
+      "ctr": null,
+      "position": null,
+      "status": "PROPERTY_MINUS_RETURNED_QUERIES_RESIDUAL_NOT_ASSIGNED",
+      "aggregation": "byProperty",
+      "snapshot_id": "282e94153a1fe561cd8a549d1b2bcd7d670171344b51a37e27c04d74397f8084"
+    },
+    {
+      "month": "2026-10",
+      "query_class": "SITE_OPERATOR",
+      "rows": 1,
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 8.5,
+      "status": "OBSERVED_PUBLIC_QUERY_ROWS",
+      "aggregation": "byProperty",
+      "snapshot_id": "8c779ca600fd18943d6122e3357a9dace658e70d35c2afe18d1aa948f79d92dc"
+    },
+    {
+      "month": "2026-10",
+      "query_class": "BRAND_DOMAIN",
+      "rows": 0,
+      "clicks": null,
+      "impressions": null,
+      "ctr": null,
+      "position": null,
+      "status": "NO_RETURNED_QUERY_ROWS",
+      "aggregation": "byProperty",
+      "snapshot_id": "8c779ca600fd18943d6122e3357a9dace658e70d35c2afe18d1aa948f79d92dc"
+    },
+    {
+      "month": "2026-10",
+      "query_class": "TNX_AMBIGUOUS",
+      "rows": 2,
+      "clicks": 0,
+      "impressions": 13,
+      "ctr": 0,
+      "position": 88.076923,
+      "status": "OBSERVED_PUBLIC_QUERY_ROWS",
+      "aggregation": "byProperty",
+      "snapshot_id": "8c779ca600fd18943d6122e3357a9dace658e70d35c2afe18d1aa948f79d92dc"
+    },
+    {
+      "month": "2026-10",
+      "query_class": "FINANCIAL_KEYWORD_CANDIDATE",
+      "rows": 1,
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 18.5,
+      "status": "OBSERVED_PUBLIC_QUERY_ROWS",
+      "aggregation": "byProperty",
+      "snapshot_id": "8c779ca600fd18943d6122e3357a9dace658e70d35c2afe18d1aa948f79d92dc"
+    },
+    {
+      "month": "2026-10",
+      "query_class": "OTHER_RETURNED",
+      "rows": 1,
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 88,
+      "status": "OBSERVED_PUBLIC_QUERY_ROWS",
+      "aggregation": "byProperty",
+      "snapshot_id": "8c779ca600fd18943d6122e3357a9dace658e70d35c2afe18d1aa948f79d92dc"
+    },
+    {
+      "month": "2026-10",
+      "query_class": "NOT_RETURNED_OR_UNCLASSIFIABLE",
+      "rows": null,
+      "clicks": 2,
+      "impressions": 22,
+      "ctr": null,
+      "position": null,
+      "status": "PROPERTY_MINUS_RETURNED_QUERIES_RESIDUAL_NOT_ASSIGNED",
+      "aggregation": "byProperty",
+      "snapshot_id": "8c779ca600fd18943d6122e3357a9dace658e70d35c2afe18d1aa948f79d92dc"
+    },
+    {
+      "month": "2026-11",
+      "query_class": "SITE_OPERATOR",
+      "rows": 1,
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 6,
+      "status": "OBSERVED_PUBLIC_QUERY_ROWS",
+      "aggregation": "byProperty",
+      "snapshot_id": "ba9bd566a47c6ca9212e3351dc818a10b392a4c5d1bb4e5333fdf4dce1b5b10c"
+    },
+    {
+      "month": "2026-11",
+      "query_class": "BRAND_DOMAIN",
+      "rows": 0,
+      "clicks": null,
+      "impressions": null,
+      "ctr": null,
+      "position": null,
+      "status": "NO_RETURNED_QUERY_ROWS",
+      "aggregation": "byProperty",
+      "snapshot_id": "ba9bd566a47c6ca9212e3351dc818a10b392a4c5d1bb4e5333fdf4dce1b5b10c"
+    },
+    {
+      "month": "2026-11",
+      "query_class": "TNX_AMBIGUOUS",
+      "rows": 4,
+      "clicks": 0,
+      "impressions": 37,
+      "ctr": 0,
+      "position": 84.243243,
+      "status": "OBSERVED_PUBLIC_QUERY_ROWS",
+      "aggregation": "byProperty",
+      "snapshot_id": "ba9bd566a47c6ca9212e3351dc818a10b392a4c5d1bb4e5333fdf4dce1b5b10c"
+    },
+    {
+      "month": "2026-11",
+      "query_class": "FINANCIAL_KEYWORD_CANDIDATE",
+      "rows": 0,
+      "clicks": null,
+      "impressions": null,
+      "ctr": null,
+      "position": null,
+      "status": "NO_RETURNED_QUERY_ROWS",
+      "aggregation": "byProperty",
+      "snapshot_id": "ba9bd566a47c6ca9212e3351dc818a10b392a4c5d1bb4e5333fdf4dce1b5b10c"
+    },
+    {
+      "month": "2026-11",
+      "query_class": "OTHER_RETURNED",
+      "rows": 0,
+      "clicks": null,
+      "impressions": null,
+      "ctr": null,
+      "position": null,
+      "status": "NO_RETURNED_QUERY_ROWS",
+      "aggregation": "byProperty",
+      "snapshot_id": "ba9bd566a47c6ca9212e3351dc818a10b392a4c5d1bb4e5333fdf4dce1b5b10c"
+    },
+    {
+      "month": "2026-11",
+      "query_class": "NOT_RETURNED_OR_UNCLASSIFIABLE",
+      "rows": null,
+      "clicks": 1,
+      "impressions": 56,
+      "ctr": null,
+      "position": null,
+      "status": "PROPERTY_MINUS_RETURNED_QUERIES_RESIDUAL_NOT_ASSIGNED",
+      "aggregation": "byProperty",
+      "snapshot_id": "ba9bd566a47c6ca9212e3351dc818a10b392a4c5d1bb4e5333fdf4dce1b5b10c"
+    }
+  ],
+  "urlSummary": {
+    "rowCount": 141,
+    "observedApiPages": 97,
+    "groupCounts": {
+      "OBSERVED_OCT_TO_NOV_RECOVERY_OR_GROWTH": 23,
+      "OBSERVED_WITH_ZERO_CLICKS": 97,
+      "FIRST_RETURNED_AFTER_SEP_NOT_INDEX_START": 37,
+      "GAP_NOT_IN_EXPORTED_ROWS": 100,
+      "OBSERVED_CONTINUING_DECLINE": 10
+    }
+  },
+  "top10": [
+    {
+      "url": "https://www.finmaphub.com/category/economicInfo",
+      "path": "/category/economicInfo",
+      "locale": "KO",
+      "url_type": "CATEGORY_HUB",
+      "protected_url": false,
+      "priority_tracked": true,
+      "query_ownership_baseline": null,
+      "observed_query_url_relation": "NOT_AVAILABLE_IN_MONTHLY_SNAPSHOTS",
+      "groups": "OBSERVED_WITH_ZERO_CLICKS",
+      "impressions_09": 72,
+      "clicks_09": 0,
+      "position_09": 9.375,
+      "status_09": "OBSERVED",
+      "impressions_10": 3,
+      "clicks_10": 0,
+      "position_10": 10.333333,
+      "status_10": "OBSERVED",
+      "impressions_11": 3,
+      "clicks_11": 0,
+      "position_11": 2.666667,
+      "status_11": "OBSERVED",
+      "delta_09_to_10": -69,
+      "delta_10_to_11": 0
+    },
+    {
+      "url": "https://www.finmaphub.com/",
+      "path": "/",
+      "locale": "KO",
+      "url_type": "HUB_OR_OTHER",
+      "protected_url": true,
+      "priority_tracked": true,
+      "query_ownership_baseline": null,
+      "observed_query_url_relation": "NOT_AVAILABLE_IN_MONTHLY_SNAPSHOTS",
+      "groups": "OBSERVED_OCT_TO_NOV_RECOVERY_OR_GROWTH|OBSERVED_WITH_ZERO_CLICKS",
+      "impressions_09": 71,
+      "clicks_09": 1,
+      "position_09": 9,
+      "status_09": "OBSERVED",
+      "impressions_10": 5,
+      "clicks_10": 1,
+      "position_10": 1.2,
+      "status_10": "OBSERVED",
+      "impressions_11": 6,
+      "clicks_11": 0,
+      "position_11": 1,
+      "status_11": "OBSERVED",
+      "delta_09_to_10": -66,
+      "delta_10_to_11": 1
+    },
+    {
+      "url": "https://www.finmaphub.com/disclaimer",
+      "path": "/disclaimer",
+      "locale": "KO",
+      "url_type": "UTILITY",
+      "protected_url": false,
+      "priority_tracked": true,
+      "query_ownership_baseline": null,
+      "observed_query_url_relation": "NOT_AVAILABLE_IN_MONTHLY_SNAPSHOTS",
+      "groups": "OBSERVED_OCT_TO_NOV_RECOVERY_OR_GROWTH|OBSERVED_WITH_ZERO_CLICKS",
+      "impressions_09": 66,
+      "clicks_09": 0,
+      "position_09": 8.939394,
+      "status_09": "OBSERVED",
+      "impressions_10": 3,
+      "clicks_10": 0,
+      "position_10": 8,
+      "status_10": "OBSERVED",
+      "impressions_11": 7,
+      "clicks_11": 0,
+      "position_11": 5.571429,
+      "status_11": "OBSERVED",
+      "delta_09_to_10": -63,
+      "delta_10_to_11": 4
+    },
+    {
+      "url": "https://www.finmaphub.com/tools",
+      "path": "/tools",
+      "locale": "KO",
+      "url_type": "HUB_OR_OTHER",
+      "protected_url": true,
+      "priority_tracked": true,
+      "query_ownership_baseline": null,
+      "observed_query_url_relation": "NOT_AVAILABLE_IN_MONTHLY_SNAPSHOTS",
+      "groups": "OBSERVED_WITH_ZERO_CLICKS",
+      "impressions_09": 61,
+      "clicks_09": 0,
+      "position_09": 5.508197,
+      "status_09": "OBSERVED",
+      "impressions_10": 6,
+      "clicks_10": 1,
+      "position_10": 3,
+      "status_10": "OBSERVED",
+      "impressions_11": 6,
+      "clicks_11": 0,
+      "position_11": 2.333333,
+      "status_11": "OBSERVED",
+      "delta_09_to_10": -55,
+      "delta_10_to_11": 0
+    },
+    {
+      "url": "https://www.finmaphub.com/en/posts/investingInfo/tnx-basics",
+      "path": "/en/posts/investingInfo/tnx-basics",
+      "locale": "EN",
+      "url_type": "POST",
+      "protected_url": false,
+      "priority_tracked": true,
+      "query_ownership_baseline": null,
+      "observed_query_url_relation": "NOT_AVAILABLE_IN_MONTHLY_SNAPSHOTS",
+      "groups": "OBSERVED_OCT_TO_NOV_RECOVERY_OR_GROWTH|OBSERVED_WITH_ZERO_CLICKS",
+      "impressions_09": 75,
+      "clicks_09": 0,
+      "position_09": 36.986667,
+      "status_09": "OBSERVED",
+      "impressions_10": 23,
+      "clicks_10": 0,
+      "position_10": 58.217391,
+      "status_10": "OBSERVED",
+      "impressions_11": 46,
+      "clicks_11": 0,
+      "position_11": 70.717391,
+      "status_11": "OBSERVED",
+      "delta_09_to_10": -52,
+      "delta_10_to_11": 23
+    },
+    {
+      "url": "https://www.finmaphub.com/sitemap-pages",
+      "path": "/sitemap-pages",
+      "locale": "KO",
+      "url_type": "UTILITY",
+      "protected_url": false,
+      "priority_tracked": true,
+      "query_ownership_baseline": null,
+      "observed_query_url_relation": "NOT_AVAILABLE_IN_MONTHLY_SNAPSHOTS",
+      "groups": "OBSERVED_OCT_TO_NOV_RECOVERY_OR_GROWTH|OBSERVED_WITH_ZERO_CLICKS",
+      "impressions_09": 55,
+      "clicks_09": 0,
+      "position_09": 3.254545,
+      "status_09": "OBSERVED",
+      "impressions_10": 3,
+      "clicks_10": 0,
+      "position_10": 9,
+      "status_10": "OBSERVED",
+      "impressions_11": 7,
+      "clicks_11": 0,
+      "position_11": 6.428571,
+      "status_11": "OBSERVED",
+      "delta_09_to_10": -52,
+      "delta_10_to_11": 4
+    },
+    {
+      "url": "https://www.finmaphub.com/market",
+      "path": "/market",
+      "locale": "KO",
+      "url_type": "MARKET",
+      "protected_url": false,
+      "priority_tracked": false,
+      "query_ownership_baseline": null,
+      "observed_query_url_relation": "NOT_AVAILABLE_IN_MONTHLY_SNAPSHOTS",
+      "groups": "OBSERVED_OCT_TO_NOV_RECOVERY_OR_GROWTH|OBSERVED_WITH_ZERO_CLICKS",
+      "impressions_09": 51,
+      "clicks_09": 0,
+      "position_09": 2.470588,
+      "status_09": "OBSERVED",
+      "impressions_10": 3,
+      "clicks_10": 0,
+      "position_10": 4,
+      "status_10": "OBSERVED",
+      "impressions_11": 5,
+      "clicks_11": 0,
+      "position_11": 3.4,
+      "status_11": "OBSERVED",
+      "delta_09_to_10": -48,
+      "delta_10_to_11": 2
+    },
+    {
+      "url": "https://www.finmaphub.com/posts/investingInfo/tnx-basics",
+      "path": "/posts/investingInfo/tnx-basics",
+      "locale": "KO",
+      "url_type": "POST",
+      "protected_url": false,
+      "priority_tracked": true,
+      "query_ownership_baseline": "CLEAR",
+      "observed_query_url_relation": "NOT_AVAILABLE_IN_MONTHLY_SNAPSHOTS",
+      "groups": "OBSERVED_CONTINUING_DECLINE|OBSERVED_WITH_ZERO_CLICKS",
+      "impressions_09": 51,
+      "clicks_09": 0,
+      "position_09": 14.156863,
+      "status_09": "OBSERVED",
+      "impressions_10": 3,
+      "clicks_10": 0,
+      "position_10": 14,
+      "status_10": "OBSERVED",
+      "impressions_11": 1,
+      "clicks_11": 0,
+      "position_11": 1,
+      "status_11": "OBSERVED",
+      "delta_09_to_10": -48,
+      "delta_10_to_11": -2
+    },
+    {
+      "url": "https://www.finmaphub.com/market/real-estate",
+      "path": "/market/real-estate",
+      "locale": "KO",
+      "url_type": "MARKET",
+      "protected_url": true,
+      "priority_tracked": false,
+      "query_ownership_baseline": null,
+      "observed_query_url_relation": "NOT_AVAILABLE_IN_MONTHLY_SNAPSHOTS",
+      "groups": "OBSERVED_OCT_TO_NOV_RECOVERY_OR_GROWTH|OBSERVED_WITH_ZERO_CLICKS",
+      "impressions_09": 49,
+      "clicks_09": 0,
+      "position_09": 15.571429,
+      "status_09": "OBSERVED",
+      "impressions_10": 2,
+      "clicks_10": 0,
+      "position_10": 15.5,
+      "status_10": "OBSERVED",
+      "impressions_11": 3,
+      "clicks_11": 0,
+      "position_11": 6,
+      "status_11": "OBSERVED",
+      "delta_09_to_10": -47,
+      "delta_10_to_11": 1
+    },
+    {
+      "url": "https://www.finmaphub.com/privacy",
+      "path": "/privacy",
+      "locale": "KO",
+      "url_type": "UTILITY",
+      "protected_url": false,
+      "priority_tracked": true,
+      "query_ownership_baseline": null,
+      "observed_query_url_relation": "NOT_AVAILABLE_IN_MONTHLY_SNAPSHOTS",
+      "groups": "OBSERVED_OCT_TO_NOV_RECOVERY_OR_GROWTH|OBSERVED_WITH_ZERO_CLICKS",
+      "impressions_09": 51,
+      "clicks_09": 0,
+      "position_09": 1.784314,
+      "status_09": "OBSERVED",
+      "impressions_10": 5,
+      "clicks_10": 0,
+      "position_10": 6.2,
+      "status_10": "OBSERVED",
+      "impressions_11": 6,
+      "clicks_11": 0,
+      "position_11": 3.833333,
+      "status_11": "OBSERVED",
+      "delta_09_to_10": -46,
+      "delta_10_to_11": 1
+    }
+  ],
+  "ownershipExactQueryPresence": [
+    {
+      "month": "2026-09",
+      "count": 0
+    },
+    {
+      "month": "2026-10",
+      "count": 0
+    },
+    {
+      "month": "2026-11",
+      "count": 0
+    }
+  ]
+}
